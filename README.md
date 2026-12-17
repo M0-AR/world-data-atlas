@@ -2,7 +2,7 @@
 
 A clear, static, local-first atlas of country data built from open World Bank World Development Indicators (WDI). It covers **217 economies**, **50 indicators**, and **109,615 yearly observations**, with no trackers, no paywall, and no client-side framework.
 
-Live site: <https://world-data-atlas.pages.dev>
+Target deployment: <https://world-data-atlas.pages.dev>
 
 ## What is included
 
