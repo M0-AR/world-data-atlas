@@ -1,0 +1,16 @@
+---
+interface Props {
+  label: string;
+  value: string;
+  meta?: string;
+  accent?: boolean;
+  href?: string;
+}
+const { label, value, meta, accent = false, href } = Astro.props;
+const Tag = href ? "a" : "div";
+---
+<Tag class:list={["stat", accent && "stat-accent"]} href={href}>
+  <div class="label">{label}</div>
+  <div class="value">{value}</div>
+  {meta && <div class="meta">{meta}</div>}
+</Tag>

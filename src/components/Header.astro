@@ -1,0 +1,63 @@
+---
+import { site } from "../lib/site";
+
+const path = Astro.url.pathname;
+const links = [
+  { href: "/countries/", label: "Countries" },
+  { href: "/indicators/", label: "Indicators" },
+  { href: "/compare/", label: "Compare" },
+  { href: "/sources/", label: "Sources" },
+  { href: "/downloads/", label: "Data" }
+];
+const isCurrent = (href: string) => path === href || (href !== "/" && path.startsWith(href));
+---
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="/">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7">
+          <circle cx="12" cy="12" r="8.5"></circle>
+          <path d="M3.7 12h16.6M12 3.5c2.2 2.3 3.3 5.1 3.3 8.5s-1.1 6.2-3.3 8.5c-2.2-2.3-3.3-5.1-3.3-8.5s1.1-6.2 3.3-8.5Z"></path>
+        </svg>
+      </span>
+      <span>
+        {site.name}
+        <small>Country data, sourced</small>
+      </span>
+    </a>
+    <nav class="site-nav" id="site-nav" aria-label="Primary" data-site-nav>
+      {links.map(link => (
+        <a href={link.href} aria-current={isCurrent(link.href) ? "page" : undefined}>{link.label}</a>
+      ))}
+      <a class="nav-search" href="/search/" aria-current={isCurrent("/search/") ? "page" : undefined}>Search</a>
+    </nav>
+    <div class="header-tools">
+      <form class="header-search" action="/search/" method="get" role="search" data-site-search>
+        <label class="sr-only" for="site-search-input">Search countries and indicators</label>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+          <circle cx="10.8" cy="10.8" r="6.8"></circle>
+          <path d="m16 16 4.5 4.5"></path>
+        </svg>
+        <input
+          id="site-search-input"
+          name="q"
+          type="search"
+          placeholder="Search…"
+          autocomplete="off"
+          spellcheck="false"
+          role="combobox"
+          aria-autocomplete="list"
+          aria-expanded="false"
+          aria-controls="site-search-list"
+        />
+        <div class="search-pop" data-search-popup hidden>
+          <ul id="site-search-list" role="listbox" aria-label="Search suggestions" data-search-list></ul>
+          <p class="search-empty" data-search-empty hidden></p>
+        </div>
+      </form>
+      <button class="button button-secondary button-small menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav" data-menu-toggle>
+        Menu
+      </button>
+    </div>
+  </div>
+</header>

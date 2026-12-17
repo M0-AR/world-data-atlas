@@ -1,0 +1,43 @@
+---
+import type { Country, Indicator, Point, Series } from "../lib/data";
+import { formatValue, formatYear, unitSuffix } from "../lib/format";
+import Sparkline from "./Sparkline.astro";
+
+interface Props {
+  country: Country;
+  indicator: Indicator;
+  series: Series;
+  point: Point | null;
+}
+const { country, indicator, series, point } = Astro.props;
+const unit = unitSuffix(indicator);
+---
+<div class="chart-card">
+  <div class="chart-head">
+    <div>
+      <h3><a href={`/indicators/${indicator.slug}/`}>{indicator.shortName}</a></h3>
+      <div class="tiny">{indicator.unit}</div>
+    </div>
+    <div class="value">
+      {formatValue(indicator, point?.[1] ?? null, { compact: true, withUnit: true })}
+      {point && <span class="tiny"> · {formatYear(point[0])}</span>}
+    </div>
+  </div>
+  <Sparkline series={series} indicator={indicator} label={`${indicator.name} in ${country.name}`} />
+  {series.length > 1 && (
+    <details class="details">
+      <summary>View yearly data</summary>
+      <div class="table-wrap">
+        <table>
+          <caption>{indicator.name} in {country.name}. Unit: {indicator.unit}.</caption>
+          <thead><tr><th scope="col">Year</th><th scope="col" class="num">Value{unit ? ` (${unit})` : ""}</th></tr></thead>
+          <tbody>
+            {[...series].reverse().map(([year, value]) => (
+              <tr><td>{year}</td><td class="num">{formatValue(indicator, value)}</td></tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+    </details>
+  )}
+</div>

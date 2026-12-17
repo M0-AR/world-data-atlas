@@ -1,0 +1,14 @@
+---
+import type { Indicator } from "../lib/data";
+interface Props { indicator: Indicator }
+const { indicator } = Astro.props;
+---
+<a class="indicator-card" href={`/indicators/${indicator.slug}/`}>
+  <span class="badge badge-accent">{indicator.category}</span>
+  <span class="name">{indicator.name}</span>
+  <span class="desc">{indicator.description}</span>
+  <span class="foot">
+    <span>{indicator.coveragePct}% country coverage</span>
+    <span>Latest {indicator.medianLatestYear ?? "—"}</span>
+  </span>
+</a>

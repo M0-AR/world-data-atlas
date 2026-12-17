@@ -1,0 +1,26 @@
+{
+  "name": "world-data-atlas",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "astro dev",
+    "build": "npm run data:validate && astro check && astro build",
+    "preview": "astro preview",
+    "check": "astro check",
+    "data:fetch": "node scripts/fetch-world-bank.mjs",
+    "data:validate": "node scripts/validate-data.mjs",
+    "test:a11y": "node tests/a11y.mjs",
+    "test:interactions": "node tests/interactions.mjs"
+  },
+  "dependencies": {
+    "@astrojs/sitemap": "3.7.8",
+    "astro": "7.5.2"
+  },
+  "devDependencies": {
+    "@astrojs/check": "0.9.12",
+    "@axe-core/playwright": "4.14.1",
+    "playwright": "1.66.0",
+    "typescript": "6.0.3"
+  }
+}

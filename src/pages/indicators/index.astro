@@ -1,0 +1,43 @@
+---
+import BaseLayout from "../../layouts/BaseLayout.astro";
+import Breadcrumbs from "../../components/Breadcrumbs.astro";
+import IndicatorDirectory from "../../components/IndicatorDirectory.astro";
+import { site } from "../../lib/site";
+import { categories, indicators, meta } from "../../lib/data";
+
+const schema = {
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  name: "Indicators",
+  description: `Explore ${meta.indicatorCount} population, economy, health, education, environment and connectivity indicators from the World Bank.`,
+  url: `${site.url}/indicators/`,
+  isPartOf: { "@type": "WebSite", name: site.name, url: site.url }
+};
+---
+<BaseLayout title="Indicators" description={`Explore ${meta.indicatorCount} sourced indicators on population, economy, health, education, environment and connectivity.`} schema={schema}>
+  <section class="page-head">
+    <div class="container">
+      <Breadcrumbs items={[{ href: "/", label: "Home" }, { label: "Indicators" }]} />
+      <p class="eyebrow">Indicator catalogue</p>
+      <h1>{meta.indicatorCount} indicators, chosen for coverage and usefulness.</h1>
+      <p class="lede">
+        Instead of hundreds of partial series, this atlas keeps a focused set with strong country coverage.
+        Every indicator includes its definition, unit, source, latest year and a full country ranking.
+      </p>
+      <div style="display: flex; flex-wrap: wrap; gap: 0.4rem; margin-top: 1rem;">
+        {categories.map(category => (
+          <a class="badge badge-outline" href={`/indicators/?category=${category.slug}`}>{category.name} · {category.count}</a>
+        ))}
+      </div>
+    </div>
+  </section>
+  <section class="section-tight">
+    <div class="container">
+      <IndicatorDirectory indicators={indicators} />
+      <p class="tiny" style="margin-top: 1rem;">
+        Coverage is the share of the {meta.countryCount} countries with at least one value for the indicator.
+        All {meta.indicatorCount} indicators cover at least 88% of countries.
+      </p>
+    </div>
+  </section>
+</BaseLayout>

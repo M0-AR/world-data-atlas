@@ -1,0 +1,238 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import WorldClock from "../components/WorldClock.astro";
+import StatCard from "../components/StatCard.astro";
+import { site } from "../lib/site";
+import { categories, countries, getIndicatorByCode, getLatest, getLatestValueCount, getRegionStats, getWorldStats, meta } from "../lib/data";
+import { formatDate, formatNumber, formatValue } from "../lib/format";
+
+const world = getWorldStats();
+const population = getIndicatorByCode("SP.POP.TOTL")!;
+const gdp = getIndicatorByCode("NY.GDP.MKTP.CD")!;
+const lifeExpectancy = getIndicatorByCode("SP.DYN.LE00.IN")!;
+const internet = getIndicatorByCode("IT.NET.USER.ZS")!;
+const gdpPerCapita = getIndicatorByCode("NY.GDP.PCAP.CD")!;
+const regions = getRegionStats();
+const latestValueCount = getLatestValueCount();
+
+const spotlightCodes = ["USA", "CHN", "IND", "NGA", "BRA", "DEU"];
+const spotlight = spotlightCodes
+  .map(code => countries.find(country => country.code === code))
+  .filter((country): country is NonNullable<typeof country> => Boolean(country))
+  .map(country => ({
+    country,
+    population: getLatest("SP.POP.TOTL", country.code),
+    life: getLatest("SP.DYN.LE00.IN", country.code),
+    gdpPerCapita: getLatest("NY.GDP.PCAP.CD", country.code)
+  }));
+
+const categoryBlurbs: Record<string, string> = {
+  population: "Who lives where, how populations change, and what age and fertility mean for the future.",
+  economy: "Output, income, growth, prices and the structure of national economies.",
+  health: "Longevity, child and maternal health, disease, spending and access to care.",
+  education: "Participation from primary school through university, and what countries spend on it.",
+  environment: "Land, energy, emissions, air quality and exposure to environmental risk.",
+  connectivity: "Internet use, mobile subscriptions and fixed broadband access."
+};
+
+const schema = {
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  name: site.name,
+  url: site.url,
+  description: site.description,
+  potentialAction: {
+    "@type": "SearchAction",
+    target: `${site.url}/search/?q={search_term_string}`,
+    "query-input": "required name=search_term_string"
+  }
+};
+---
+<BaseLayout title={site.name} description={site.description} schema={schema}>
+  <section class="hero">
+    <div class="container hero-grid">
+      <div>
+        <p class="eyebrow">Open data · {meta.countryCount} countries · {meta.indicatorCount} indicators</p>
+        <h1>The world, <em>in context.</em></h1>
+        <p class="lede">
+          Understand countries through clear, sourced data. Explore population, health, economy,
+          education, environment and connectivity — with every figure tied to its year and definition.
+        </p>
+        <div class="hero-actions">
+          <a class="button" href="/countries/">Explore countries</a>
+          <a class="button button-secondary" href="/compare/">Compare two countries</a>
+        </div>
+        <p class="hero-note tiny">
+          Built from the World Bank's World Development Indicators. No trackers, no paywall, no invented live numbers.
+          Data last updated {formatDate(meta.sourceUpdated)}.
+        </p>
+      </div>
+      <div class="hero-visual">
+        <WorldClock stats={world} />
+      </div>
+    </div>
+  </section>
+
+  <section class="section-tight">
+    <div class="container">
+      <div class="stat-grid">
+        <StatCard
+          label="World population"
+          value={formatValue(population, world.population?.[1] ?? null, { compact: true })}
+          meta={`Sum of reporting countries · ${world.populationYear ?? "—"}`}
+          accent
+        />
+        <StatCard
+          label="World GDP"
+          value={formatValue(gdp, world.gdp?.[1] ?? null, { compact: true })}
+          meta={`Current US$ · ${world.gdpYear ?? "—"}`}
+        />
+        <StatCard
+          label="Life expectancy"
+          value={formatValue(lifeExpectancy, world.lifeExpectancy?.[1] ?? null, { withUnit: true })}
+          meta={`Population-weighted average · ${world.lifeExpectancyYear ?? "—"}`}
+        />
+        <StatCard
+          label="Internet users"
+          value={formatValue(internet, world.internetUsers?.[1] ?? null, { withUnit: true })}
+          meta={`Population-weighted average · ${world.internetUsersYear ?? "—"}`}
+        />
+      </div>
+      <p class="tiny" style="margin-top: 0.8rem;">
+        Aggregates are calculated from the latest available country values. They are not official World Bank aggregates,
+        and country years can differ. <a href="/sources/#methodology">Read the method</a>.
+      </p>
+    </div>
+  </section>
+
+  <section class="section section-rule">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">Country profiles</p>
+          <h2>Start with a place.</h2>
+        </div>
+        <a class="button button-secondary button-small" href="/countries/">All {meta.countryCount} countries</a>
+      </div>
+      <div class="grid-3">
+        {spotlight.map(({ country, population: pop, life, gdpPerCapita: income }) => (
+          <a class="card card-link" href={`/countries/${country.slug}/`}>
+            <span class="badge badge-outline">{country.region}</span>
+            <h3 style="margin-top: 0.7rem;">{country.name}</h3>
+            <p class="tiny" style="margin-bottom: 0.7rem;">{country.income}</p>
+            <p class="small" style="margin-bottom: 0.2rem;">
+              <strong>{formatValue(population, pop?.[1] ?? null, { compact: true })}</strong> people
+              {pop ? ` · ${pop[0]}` : ""}
+            </p>
+            <p class="small" style="margin-bottom: 0.2rem;">
+              Life expectancy <strong>{formatValue(lifeExpectancy, life?.[1] ?? null, { withUnit: true })}</strong>
+              {life ? ` · ${life[0]}` : ""}
+            </p>
+            <p class="tiny" style="margin: 0;">
+              GDP per capita {formatValue(gdpPerCapita, income?.[1] ?? null, { compact: true })}
+              {income ? ` · ${income[0]}` : ""}
+            </p>
+          </a>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-rule">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">Themes</p>
+          <h2>Follow a question across countries.</h2>
+        </div>
+        <a class="button button-secondary button-small" href="/indicators/">All indicators</a>
+      </div>
+      <div class="grid-3">
+        {categories.map(category => (
+          <a class="card card-link" href={`/indicators/?category=${category.slug}`}>
+            <span class="badge badge-accent">{category.count} indicators</span>
+            <h3 style="margin-top: 0.7rem;">{category.name}</h3>
+            <p class="small muted" style="margin: 0;">{categoryBlurbs[category.slug]}</p>
+          </a>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-rule">
+    <div class="container split">
+      <div>
+        <p class="eyebrow">A clearer view</p>
+        <h2>Fewer numbers, better context.</h2>
+        <p class="lede">
+          Most data sites make you choose between a wall of charts and a black box. This atlas is deliberately small:
+          50 indicators chosen for coverage and usefulness, each with a definition, a source and a visible year.
+        </p>
+        <div class="grid-2" style="margin-top: 1.5rem;">
+          <div class="card">
+            <h3>One source, clearly named</h3>
+            <p class="small muted" style="margin: 0;">Every series comes from the World Bank's World Development Indicators. No blended indexes, no mystery averages.</p>
+          </div>
+          <div class="card">
+            <h3>Missing means missing</h3>
+            <p class="small muted" style="margin: 0;">Gaps are shown as gaps, never as zero. Each value carries the year it actually describes.</p>
+          </div>
+          <div class="card">
+            <h3>Charts with tables</h3>
+            <p class="small muted" style="margin: 0;">Every chart has a text summary and a yearly data table, so the numbers are available to everyone.</p>
+          </div>
+          <div class="card">
+            <h3>Open and portable</h3>
+            <p class="small muted" style="margin: 0;">Download the latest values, per-indicator series or the complete dataset. Reuse it under CC BY 4.0.</p>
+          </div>
+        </div>
+      </div>
+      <aside class="card" aria-labelledby="snapshot-heading">
+        <h2 id="snapshot-heading" style="font-size: 1.25rem;">Data snapshot</h2>
+        <p class="small muted">Last generated {formatDate(meta.generatedAt)}. World Bank source metadata updated {formatDate(meta.sourceUpdated)}.</p>
+        <dl class="snapshot-list">
+          <div><dt>Countries</dt><dd>{meta.countryCount}</dd></div>
+          <div><dt>Indicators</dt><dd>{meta.indicatorCount}</dd></div>
+          <div><dt>Yearly observations</dt><dd>{formatNumber(meta.observationCount)}</dd></div>
+          <div><dt>Series start</dt><dd>{meta.yearStart}</dd></div>
+          <div><dt>Latest country values</dt><dd>{formatNumber(latestValueCount)}</dd></div>
+          <div class="snapshot-wide"><dt>License</dt><dd>{meta.license}</dd></div>
+        </dl>
+        <p class="tiny" style="margin-top: 0.8rem;">Observation counts are series values from {meta.yearStart} onward. Latest values can come from earlier years.</p>
+      </aside>
+    </div>
+  </section>
+
+  <section class="section-tight section-rule">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">Regions</p>
+          <h2>Population by region</h2>
+        </div>
+        <p class="tiny" style="max-width: 36ch; margin: 0;">Share of the population of the 217 countries in this atlas, using each country's latest population value.</p>
+      </div>
+      <div class="region-list" role="list">
+        {regions.map(region => (
+          <div class="region-row" role="listitem">
+            <span>{region.region}</span>
+            <span class="track" aria-hidden="true"><span class="fill" style={`display:block; width:${Math.max(region.share, 1).toFixed(1)}%`}></span></span>
+            <span class="num">{formatNumber(region.population, 0, true)} · {region.share.toFixed(1)}%</span>
+          </div>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="callout">
+        <h2 style="font-size: 1.5rem;">Compare two countries, indicator by indicator.</h2>
+        <p class="small" style="margin-bottom: 1rem;">
+          Pick any two countries to see their latest values side by side, with years, gaps and differences kept visible.
+        </p>
+        <a class="button" href="/compare/">Open the comparison tool</a>
+      </div>
+    </div>
+  </section>
+</BaseLayout>

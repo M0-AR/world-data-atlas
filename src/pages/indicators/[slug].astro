@@ -1,0 +1,232 @@
+---
+import BaseLayout from "../../layouts/BaseLayout.astro";
+import Breadcrumbs from "../../components/Breadcrumbs.astro";
+import IndicatorCard from "../../components/IndicatorCard.astro";
+import Sparkline from "../../components/Sparkline.astro";
+import { site } from "../../lib/site";
+import {
+  getIndicatorRanking,
+  getIndicatorStats,
+  getRelatedIndicators,
+  getWorldSeries,
+  indicators,
+  meta
+} from "../../lib/data";
+import type { Indicator } from "../../lib/data";
+import { formatDate, formatValue } from "../../lib/format";
+
+export function getStaticPaths() {
+  return indicators.map(indicator => ({ params: { slug: indicator.slug }, props: { indicator } }));
+}
+
+interface Props { indicator: Indicator }
+const { indicator } = Astro.props;
+const stats = getIndicatorStats(indicator.code);
+const ranking = getIndicatorRanking(indicator.code);
+const worldSeries = getWorldSeries(indicator.code);
+const top = ranking.slice(0, 10);
+const highest = ranking[0];
+const lowest = ranking[ranking.length - 1];
+const related = getRelatedIndicators(indicator);
+
+const description = `${indicator.name}: definition, latest values for ${stats.count} countries, world trend, and full country ranking. Unit: ${indicator.unit}. Source: World Bank WDI.`;
+const schema = {
+  "@context": "https://schema.org",
+  "@type": "WebPage",
+  name: `${indicator.name} — ${site.name}`,
+  description,
+  url: `${site.url}/indicators/${indicator.slug}/`,
+  isPartOf: { "@type": "WebSite", name: site.name, url: site.url },
+  about: { "@type": "DefinedTerm", name: indicator.name, description: indicator.description }
+};
+---
+<BaseLayout title={indicator.name} description={description} schema={schema}>
+  <section class="page-head">
+    <div class="container">
+      <Breadcrumbs items={[{ href: "/", label: "Home" }, { href: "/indicators/", label: "Indicators" }, { label: indicator.name }]} />
+      <div style="display: flex; flex-wrap: wrap; gap: 0.4rem; margin-bottom: 0.8rem;">
+        <a class="badge badge-accent" href={`/indicators/?category=${indicator.categorySlug}`}>{indicator.category}</a>
+        <span class="badge badge-outline">{indicator.unit}</span>
+        <span class="badge badge-outline">{stats.count} of {meta.countryCount} countries</span>
+      </div>
+      <h1>{indicator.name}</h1>
+      <p class="lede">{indicator.description}</p>
+      <p class="tiny" style="margin-top: 0.8rem;">
+        Source: <a href={indicator.sourceUrl} rel="noopener">{indicator.source}</a>
+        {indicator.sourceUpdated && ` · source metadata updated ${formatDate(indicator.sourceUpdated)}`}
+        · unit: {indicator.unit}
+      </p>
+    </div>
+  </section>
+
+  <section class="section-tight">
+    <div class="container">
+      <div class="stat-grid">
+        <div class="stat stat-accent">
+          <div class="label">{stats.aggregateLabel}</div>
+          <div class="value">{formatValue(indicator, stats.aggregate, { compact: true, withUnit: true })}</div>
+          <div class="meta">Calculated from {stats.count} reporting countries</div>
+        </div>
+        <div class="stat">
+          <div class="label">Median country</div>
+          <div class="value">{formatValue(indicator, stats.median, { compact: true, withUnit: true })}</div>
+          <div class="meta">Middle value of reporting countries</div>
+        </div>
+        <div class="stat">
+          <div class="label">Highest value</div>
+          <div class="value">{highest ? formatValue(indicator, highest.point[1], { compact: true }) : "—"}</div>
+          <div class="meta">{highest ? `${highest.country.name} · ${highest.point[0]}` : "No data"}</div>
+        </div>
+        <div class="stat">
+          <div class="label">Lowest value</div>
+          <div class="value">{lowest ? formatValue(indicator, lowest.point[1], { compact: true }) : "—"}</div>
+          <div class="meta">{lowest ? `${lowest.country.name} · ${lowest.point[0]}` : "No data"}</div>
+        </div>
+      </div>
+      <p class="tiny" style="margin-top: 0.8rem;">
+        “Highest” and “lowest” are descriptive, not judgments: for some indicators a low value is the desirable one.
+        Values use each country's latest available year, which can differ by country.
+      </p>
+    </div>
+  </section>
+
+  <section class="section section-rule">
+    <div class="container split">
+      <div class="chart-card">
+        <div class="chart-head">
+          <div>
+            <h2 style="font-family: var(--font-sans); font-size: 1.05rem; margin: 0;">World trend</h2>
+            <div class="tiny">{stats.aggregateLabel} · yearly series from {meta.yearStart}</div>
+          </div>
+          <div class="value">{formatValue(indicator, worldSeries[worldSeries.length - 1]?.[1] ?? null, { compact: true, withUnit: true })}</div>
+        </div>
+        <Sparkline series={worldSeries} indicator={indicator} label={`World ${indicator.name}`} height={220} width={680} />
+        {worldSeries.length > 1 && (
+          <details class="details">
+            <summary>View world trend data</summary>
+            <div class="table-wrap" style="margin-top: 0.6rem; border: 0;">
+              <table>
+                <caption>World aggregate for {indicator.name}. {stats.aggregateLabel}. Unit: {indicator.unit}.</caption>
+                <thead><tr><th scope="col">Year</th><th scope="col" class="num">Value</th></tr></thead>
+                <tbody>
+                  {[...worldSeries].reverse().map(([year, value]) => (
+                    <tr><td>{year}</td><td class="num">{formatValue(indicator, value)}</td></tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+          </details>
+        )}
+        <p class="tiny" style="margin: 0.8rem 0 0;">
+          {stats.aggregateLabel === "Sum of reporting countries"
+            ? "World totals add the values reported by countries."
+            : stats.aggregateLabel === "Population-weighted average"
+              ? "World averages weight each country by population, using that year's population where available."
+              : "World values are the median of reporting countries."}
+        </p>
+      </div>
+      <aside class="card">
+        <h2 style="font-size: 1.25rem;">About this indicator</h2>
+        <table class="meta-table">
+          <tbody>
+            <tr><th scope="row">Code</th><td><code>{indicator.code}</code></td></tr>
+            <tr><th scope="row">Category</th><td>{indicator.category}</td></tr>
+            <tr><th scope="row">Unit</th><td>{indicator.unit}</td></tr>
+            <tr><th scope="row">Countries reporting</th><td>{stats.count} / {meta.countryCount}</td></tr>
+            <tr><th scope="row">Coverage</th><td>{indicator.coveragePct}%</td></tr>
+            <tr><th scope="row">Median latest year</th><td>{stats.medianYear ?? "—"}</td></tr>
+            <tr><th scope="row">Latest year in data</th><td>{indicator.maxYear ?? "—"}</td></tr>
+            <tr><th scope="row">Source</th><td><a href={indicator.sourceUrl} rel="noopener">World Bank WDI</a></td></tr>
+          </tbody>
+        </table>
+        <p class="tiny" style="margin: 0.8rem 0 0;">
+          Values describe the year shown. A missing value means no recent observation was reported; it is not zero.
+        </p>
+      </aside>
+    </div>
+  </section>
+
+  <section class="section section-rule">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">Country ranking</p>
+          <h2>How countries compare</h2>
+        </div>
+        <p class="tiny" style="max-width: 36ch; margin: 0;">
+          Sorted from highest to lowest latest available value. Countries with no value are not ranked.
+        </p>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <caption>Top 10 countries for {indicator.name}. Unit: {indicator.unit}. Latest available value per country.</caption>
+          <thead>
+            <tr>
+              <th scope="col">Rank</th>
+              <th scope="col">Country</th>
+              <th scope="col" class="num">Latest value</th>
+              <th scope="col" class="num">Year</th>
+            </tr>
+          </thead>
+          <tbody>
+            {top.map(row => (
+              <tr>
+                <td class="rank">{row.rank}</td>
+                <td><a href={`/countries/${row.country.slug}/`}>{row.country.name}</a></td>
+                <td class="num">{formatValue(indicator, row.point[1], { compact: true, withUnit: true })}</td>
+                <td class="num">{row.point[0]}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+      <details class="details" style="margin-top: 1rem; border-top: 0; padding-top: 0;">
+        <summary>View all {ranking.length} ranked countries</summary>
+        <div class="table-wrap" style="margin-top: 0.8rem;">
+          <table>
+            <caption>Full ranking for {indicator.name}. Values are latest available per country.</caption>
+            <thead>
+              <tr>
+                <th scope="col">Rank</th>
+                <th scope="col">Country</th>
+                <th scope="col" class="num">Latest value</th>
+                <th scope="col" class="num">Year</th>
+              </tr>
+            </thead>
+            <tbody>
+              {ranking.map(row => (
+                <tr>
+                  <td class="rank">{row.rank}</td>
+                  <td><a href={`/countries/${row.country.slug}/`}>{row.country.name}</a></td>
+                  <td class="num">{formatValue(indicator, row.point[1], { compact: true, withUnit: true })}</td>
+                  <td class="num">{row.point[0]}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+      </details>
+      <p class="tiny" style="margin-top: 0.8rem;">
+        Need two countries side by side? <a href="/compare/">Open the comparison tool</a> or download
+        <a href={`/data/indicators/${indicator.slug}.csv`}>this indicator as CSV</a>.
+      </p>
+    </div>
+  </section>
+
+  {related.length > 0 && (
+    <section class="section-tight section-rule">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">Related</p>
+            <h2>More in {indicator.category}</h2>
+          </div>
+          <a class="button button-secondary button-small" href={`/indicators/?category=${indicator.categorySlug}`}>All in this theme</a>
+        </div>
+        <div class="indicator-grid" style="list-style: none; padding: 0;">
+          {related.map(item => <IndicatorCard indicator={item} />)}
+        </div>
+      </div>
+    </section>
+  )}
+</BaseLayout>

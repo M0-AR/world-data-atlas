@@ -1,0 +1,447 @@
+{
+  "name": "world-data-atlas",
+  "title": "World Data Atlas",
+  "description": "Country-level development indicators from the World Bank World Development Indicators, prepared for a static public data atlas.",
+  "version": "0.1.0",
+  "created": "2026-12-17T11:17:49.740Z",
+  "sources": [
+    {
+      "title": "World Bank, World Development Indicators",
+      "path": "https://data.worldbank.org/",
+      "description": "World Development Indicators, last updated 2026-12-16."
+    }
+  ],
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "path": "https://creativecommons.org/licenses/by/4.0/",
+      "title": "Creative Commons Attribution 4.0"
+    }
+  ],
+  "resources": [
+    {
+      "name": "world-data-atlas",
+      "path": "/data/world-data-atlas.json",
+      "profile": "data-resource",
+      "format": "json",
+      "mediatype": "application/json",
+      "description": "Countries, indicator metadata, and yearly observations in a single JSON document."
+    },
+    {
+      "name": "latest-values",
+      "path": "/data/latest.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Most recent available value for every country and indicator, with its year."
+    },
+    {
+      "name": "compare-data",
+      "path": "/data/compare.json",
+      "profile": "data-resource",
+      "format": "json",
+      "mediatype": "application/json",
+      "description": "Country list, indicator metadata, and latest values arranged for side-by-side comparison."
+    },
+    {
+      "name": "indicator-population",
+      "path": "/data/indicators/population.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Population, total (people) — yearly values for 217 countries."
+    },
+    {
+      "name": "indicator-population-growth",
+      "path": "/data/indicators/population-growth.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Population growth (% per year) — yearly values for 217 countries."
+    },
+    {
+      "name": "indicator-population-ages-0-14",
+      "path": "/data/indicators/population-ages-0-14.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Population ages 0–14 (% of population) — yearly values for 217 countries."
+    },
+    {
+      "name": "indicator-population-ages-15-64",
+      "path": "/data/indicators/population-ages-15-64.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Population ages 15–64 (% of population) — yearly values for 217 countries."
+    },
+    {
+      "name": "indicator-population-ages-65-plus",
+      "path": "/data/indicators/population-ages-65-plus.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Population ages 65+ (% of population) — yearly values for 217 countries."
+    },
+    {
+      "name": "indicator-urban-population",
+      "path": "/data/indicators/urban-population.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Urban population (% of population) — yearly values for 217 countries."
+    },
+    {
+      "name": "indicator-birth-rate",
+      "path": "/data/indicators/birth-rate.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Birth rate (per 1,000 people) — yearly values for 217 countries."
+    },
+    {
+      "name": "indicator-death-rate",
+      "path": "/data/indicators/death-rate.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Death rate (per 1,000 people) — yearly values for 217 countries."
+    },
+    {
+      "name": "indicator-fertility-rate",
+      "path": "/data/indicators/fertility-rate.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Fertility rate (births per woman) — yearly values for 217 countries."
+    },
+    {
+      "name": "indicator-life-expectancy",
+      "path": "/data/indicators/life-expectancy.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Life expectancy at birth (years) — yearly values for 217 countries."
+    },
+    {
+      "name": "indicator-life-expectancy-female",
+      "path": "/data/indicators/life-expectancy-female.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Life expectancy, female (years) — yearly values for 217 countries."
+    },
+    {
+      "name": "indicator-life-expectancy-male",
+      "path": "/data/indicators/life-expectancy-male.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Life expectancy, male (years) — yearly values for 217 countries."
+    },
+    {
+      "name": "indicator-women-in-parliament",
+      "path": "/data/indicators/women-in-parliament.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Women in parliament (% of seats) — yearly values for 193 countries."
+    },
+    {
+      "name": "indicator-gdp",
+      "path": "/data/indicators/gdp.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "GDP (current US$) — yearly values for 214 countries."
+    },
+    {
+      "name": "indicator-gdp-growth",
+      "path": "/data/indicators/gdp-growth.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "GDP growth (% per year) — yearly values for 214 countries."
+    },
+    {
+      "name": "indicator-gdp-per-capita",
+      "path": "/data/indicators/gdp-per-capita.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "GDP per capita (current US$) — yearly values for 214 countries."
+    },
+    {
+      "name": "indicator-gdp-per-capita-growth",
+      "path": "/data/indicators/gdp-per-capita-growth.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "GDP per capita growth (% per year) — yearly values for 214 countries."
+    },
+    {
+      "name": "indicator-gni-per-capita",
+      "path": "/data/indicators/gni-per-capita.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "GNI per capita (current US$) — yearly values for 207 countries."
+    },
+    {
+      "name": "indicator-agriculture-value-added",
+      "path": "/data/indicators/agriculture-value-added.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Agriculture value added (% of GDP) — yearly values for 206 countries."
+    },
+    {
+      "name": "indicator-industry-value-added",
+      "path": "/data/indicators/industry-value-added.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Industry value added (% of GDP) — yearly values for 208 countries."
+    },
+    {
+      "name": "indicator-services-value-added",
+      "path": "/data/indicators/services-value-added.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Services value added (% of GDP) — yearly values for 205 countries."
+    },
+    {
+      "name": "indicator-exports",
+      "path": "/data/indicators/exports.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Exports of goods and services (% of GDP) — yearly values for 194 countries."
+    },
+    {
+      "name": "indicator-imports",
+      "path": "/data/indicators/imports.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Imports of goods and services (% of GDP) — yearly values for 194 countries."
+    },
+    {
+      "name": "indicator-trade",
+      "path": "/data/indicators/trade.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Trade (% of GDP) — yearly values for 194 countries."
+    },
+    {
+      "name": "indicator-inflation",
+      "path": "/data/indicators/inflation.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Inflation (% per year) — yearly values for 193 countries."
+    },
+    {
+      "name": "indicator-foreign-direct-investment",
+      "path": "/data/indicators/foreign-direct-investment.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Foreign direct investment (current US$) — yearly values for 205 countries."
+    },
+    {
+      "name": "indicator-infant-mortality",
+      "path": "/data/indicators/infant-mortality.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Infant mortality rate (per 1,000 live births) — yearly values for 196 countries."
+    },
+    {
+      "name": "indicator-under-5-mortality",
+      "path": "/data/indicators/under-5-mortality.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Under-5 mortality rate (per 1,000 live births) — yearly values for 196 countries."
+    },
+    {
+      "name": "indicator-maternal-mortality",
+      "path": "/data/indicators/maternal-mortality.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Maternal mortality ratio (per 100,000 live births) — yearly values for 194 countries."
+    },
+    {
+      "name": "indicator-tuberculosis-incidence",
+      "path": "/data/indicators/tuberculosis-incidence.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Tuberculosis incidence (per 100,000 people) — yearly values for 208 countries."
+    },
+    {
+      "name": "indicator-physicians",
+      "path": "/data/indicators/physicians.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Physicians (per 1,000 people) — yearly values for 208 countries."
+    },
+    {
+      "name": "indicator-hospital-beds",
+      "path": "/data/indicators/hospital-beds.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Hospital beds (per 1,000 people) — yearly values for 201 countries."
+    },
+    {
+      "name": "indicator-health-expenditure",
+      "path": "/data/indicators/health-expenditure.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Health expenditure (% of GDP) — yearly values for 193 countries."
+    },
+    {
+      "name": "indicator-measles-immunization",
+      "path": "/data/indicators/measles-immunization.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Measles immunization (% of children) — yearly values for 193 countries."
+    },
+    {
+      "name": "indicator-primary-school-enrollment",
+      "path": "/data/indicators/primary-school-enrollment.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Primary school enrollment (% gross) — yearly values for 209 countries."
+    },
+    {
+      "name": "indicator-secondary-school-enrollment",
+      "path": "/data/indicators/secondary-school-enrollment.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Secondary school enrollment (% gross) — yearly values for 207 countries."
+    },
+    {
+      "name": "indicator-tertiary-school-enrollment",
+      "path": "/data/indicators/tertiary-school-enrollment.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Tertiary school enrollment (% gross) — yearly values for 203 countries."
+    },
+    {
+      "name": "indicator-education-expenditure",
+      "path": "/data/indicators/education-expenditure.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Education expenditure (% of GDP) — yearly values for 202 countries."
+    },
+    {
+      "name": "indicator-electricity-access",
+      "path": "/data/indicators/electricity-access.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Access to electricity (% of population) — yearly values for 216 countries."
+    },
+    {
+      "name": "indicator-population-density",
+      "path": "/data/indicators/population-density.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Population density (people per sq. km) — yearly values for 216 countries."
+    },
+    {
+      "name": "indicator-co2-emissions",
+      "path": "/data/indicators/co2-emissions.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "CO₂ emissions (kt) — yearly values for 211 countries."
+    },
+    {
+      "name": "indicator-co2-emissions-per-capita",
+      "path": "/data/indicators/co2-emissions-per-capita.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "CO₂ emissions per capita (metric tons per person) — yearly values for 211 countries."
+    },
+    {
+      "name": "indicator-forest-area",
+      "path": "/data/indicators/forest-area.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Forest area (% of land area) — yearly values for 214 countries."
+    },
+    {
+      "name": "indicator-renewable-energy",
+      "path": "/data/indicators/renewable-energy.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Renewable energy consumption (% of final energy) — yearly values for 212 countries."
+    },
+    {
+      "name": "indicator-agricultural-land",
+      "path": "/data/indicators/agricultural-land.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Agricultural land (% of land area) — yearly values for 210 countries."
+    },
+    {
+      "name": "indicator-arable-land-per-person",
+      "path": "/data/indicators/arable-land-per-person.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Arable land per person (hectares per person) — yearly values for 206 countries."
+    },
+    {
+      "name": "indicator-pm25-air-pollution",
+      "path": "/data/indicators/pm25-air-pollution.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "PM2.5 air pollution (µg/m³) — yearly values for 200 countries."
+    },
+    {
+      "name": "indicator-internet-users",
+      "path": "/data/indicators/internet-users.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Individuals using the Internet (% of population) — yearly values for 213 countries."
+    },
+    {
+      "name": "indicator-mobile-subscriptions",
+      "path": "/data/indicators/mobile-subscriptions.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Mobile cellular subscriptions (per 100 people) — yearly values for 214 countries."
+    },
+    {
+      "name": "indicator-fixed-broadband",
+      "path": "/data/indicators/fixed-broadband.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Fixed broadband subscriptions (per 100 people) — yearly values for 208 countries."
+    }
+  ]
+}

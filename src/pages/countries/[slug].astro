@@ -1,0 +1,184 @@
+---
+import BaseLayout from "../../layouts/BaseLayout.astro";
+import Breadcrumbs from "../../components/Breadcrumbs.astro";
+import ChartCard from "../../components/ChartCard.astro";
+import StatCard from "../../components/StatCard.astro";
+import { site } from "../../lib/site";
+import {
+  categories,
+  countries,
+  getCountryAvailability,
+  getCountryIndicators,
+  getDataYearsForCountry,
+  getIndicatorByCode,
+  getLatest
+} from "../../lib/data";
+import type { Country } from "../../lib/data";
+import { formatValue } from "../../lib/format";
+
+export function getStaticPaths() {
+  return countries.map(country => ({ params: { slug: country.slug }, props: { country } }));
+}
+
+interface Props { country: Country }
+const { country } = Astro.props;
+
+const population = getIndicatorByCode("SP.POP.TOTL")!;
+const gdp = getIndicatorByCode("NY.GDP.MKTP.CD")!;
+const gdpPerCapita = getIndicatorByCode("NY.GDP.PCAP.CD")!;
+const lifeExpectancy = getIndicatorByCode("SP.DYN.LE00.IN")!;
+
+const populationPoint = getLatest(population.code, country.code);
+const gdpPoint = getLatest(gdp.code, country.code);
+const gdpPerCapitaPoint = getLatest(gdpPerCapita.code, country.code);
+const lifePoint = getLatest(lifeExpectancy.code, country.code);
+
+const countryIndicators = getCountryIndicators(country.code);
+const availability = getCountryAvailability(country.code);
+const dataYears = getDataYearsForCountry(country.code);
+
+const keyCodes = ["SP.POP.TOTL", "NY.GDP.MKTP.CD", "SP.DYN.LE00.IN", "IT.NET.USER.ZS", "SP.DYN.TFRT.IN", "EN.ATM.CO2E.PC"];
+const keyCharts = keyCodes
+  .map(code => countryIndicators.find(item => item.indicator.code === code))
+  .filter((item): item is NonNullable<typeof item> => Boolean(item));
+
+const grouped = categories
+  .map(category => ({
+    ...category,
+    rows: countryIndicators.filter(item => item.indicator.categorySlug === category.slug)
+  }))
+  .filter(group => group.rows.length > 0);
+
+const compareB = country.code === "USA" ? "china" : "united-states";
+const description = `${country.name}: latest population, GDP, life expectancy and ${availability} indicators from the World Bank, with years and definitions.`;
+const schema = {
+  "@context": "https://schema.org",
+  "@type": "WebPage",
+  name: `${country.name} — ${site.name}`,
+  description,
+  url: `${site.url}/countries/${country.slug}/`,
+  isPartOf: { "@type": "WebSite", name: site.name, url: site.url },
+  about: { "@type": "Place", name: country.name }
+};
+---
+<BaseLayout title={country.name} description={description} schema={schema}>
+  <section class="page-head">
+    <div class="container">
+      <Breadcrumbs items={[{ href: "/", label: "Home" }, { href: "/countries/", label: "Countries" }, { label: country.name }]} />
+      <div style="display: flex; flex-wrap: wrap; gap: 0.4rem; margin-bottom: 0.8rem;">
+        <span class="badge badge-accent">{country.region}</span>
+        <span class="badge badge-outline">{country.income}</span>
+        <span class="badge badge-outline">{availability} of 50 indicators</span>
+      </div>
+      <h1>{country.name}</h1>
+      <p class="lede">
+        Population, economy, health and more — latest available values from the World Bank's World Development Indicators.
+        {dataYears.max && ` Latest values cover up to ${dataYears.max}.`}
+      </p>
+      <div class="hero-actions">
+        <a class="button button-small" href={`/compare/?a=${country.slug}&b=${compareB}`}>Compare {country.name}</a>
+        <a class="button button-secondary button-small" href={`/data/indicators/population.csv`}>Download data</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section-tight">
+    <div class="container">
+      <div class="stat-grid">
+        <StatCard
+          label="Population"
+          value={formatValue(population, populationPoint?.[1] ?? null, { compact: true })}
+          meta={`${populationPoint ? populationPoint[0] : "—"} · mid-year estimate`}
+          accent
+        />
+        <StatCard
+          label="GDP"
+          value={formatValue(gdp, gdpPoint?.[1] ?? null, { compact: true })}
+          meta={`Current US$ · ${gdpPoint ? gdpPoint[0] : "—"}`}
+        />
+        <StatCard
+          label="GDP per capita"
+          value={formatValue(gdpPerCapita, gdpPerCapitaPoint?.[1] ?? null, { compact: true })}
+          meta={`Current US$ · ${gdpPerCapitaPoint ? gdpPerCapitaPoint[0] : "—"}`}
+        />
+        <StatCard
+          label="Life expectancy"
+          value={formatValue(lifeExpectancy, lifePoint?.[1] ?? null, { withUnit: true })}
+          meta={`At birth · ${lifePoint ? lifePoint[0] : "—"}`}
+        />
+      </div>
+      <p class="tiny" style="margin-top: 0.8rem;">
+        Values are shown for the latest year available for this country, which may differ by indicator.
+        Missing values are not replaced with zero.
+      </p>
+    </div>
+  </section>
+
+  <section class="section section-rule">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">Recent trends</p>
+          <h2>Six indicators to watch</h2>
+        </div>
+        <p class="tiny" style="max-width: 36ch; margin: 0;">
+          Charts show yearly series from 2014 onward. Open a chart for its data table or the indicator page for the full ranking.
+        </p>
+      </div>
+      <div class="grid-2">
+        {keyCharts.map(item => (
+          <ChartCard
+            country={country}
+            indicator={item.indicator}
+            series={item.series}
+            point={item.point}
+          />
+        ))}
+      </div>
+      {keyCharts.length === 0 && <p class="empty-state">No recent series are available for this country.</p>}
+    </div>
+  </section>
+
+  <section class="section section-rule">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">All indicators</p>
+          <h2>{country.name} at a glance</h2>
+        </div>
+        <p class="tiny" style="max-width: 38ch; margin: 0;">
+          {availability} of {countryIndicators.length} indicators have a value for {country.name}. The year column is the year the value describes.
+        </p>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <caption>Latest available values for {country.name}. Unit and year are shown for each indicator.</caption>
+          <thead>
+            <tr>
+              <th scope="col">Indicator</th>
+              <th scope="col" class="num">Latest value</th>
+              <th scope="col" class="num">Year</th>
+              <th scope="col">Unit</th>
+            </tr>
+          </thead>
+          {grouped.map(group => (
+            <tbody>
+              <tr><th colspan="4" scope="colgroup">{group.name}</th></tr>
+              {group.rows.map(({ indicator, point }) => (
+                <tr>
+                  <td><a href={`/indicators/${indicator.slug}/`}>{indicator.name}</a></td>
+                  <td class="num">{formatValue(indicator, point?.[1] ?? null, { compact: true })}</td>
+                  <td class="num">{point ? point[0] : "—"}</td>
+                  <td class="small muted">{indicator.unit}</td>
+                </tr>
+              ))}
+            </tbody>
+          ))}
+        </table>
+      </div>
+      <p class="tiny" style="margin-top: 0.8rem;">
+        Large numbers are abbreviated in this table. Open an indicator page or download the data for full-precision values.
+      </p>
+    </div>
+  </section>
+</BaseLayout>

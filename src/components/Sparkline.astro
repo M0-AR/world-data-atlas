@@ -1,0 +1,51 @@
+---
+import type { Indicator, Series } from "../lib/data";
+import { formatValue } from "../lib/format";
+
+interface Props {
+  series: Series;
+  indicator: Indicator;
+  height?: number;
+  width?: number;
+  label?: string;
+}
+const { series, indicator, height = 180, width = 560, label } = Astro.props;
+const pad = { top: 12, right: 10, bottom: 22, left: 10 };
+const plotWidth = width - pad.left - pad.right;
+const plotHeight = height - pad.top - pad.bottom;
+const values = series.map(point => point[1]);
+let min = values.length ? Math.min(...values) : 0;
+let max = values.length ? Math.max(...values) : 1;
+if (min === max) {
+  const bump = Math.max(Math.abs(min) * 0.05, 1);
+  min -= bump;
+  max += bump;
+}
+const range = max - min || 1;
+const x = (index: number) => pad.left + (series.length <= 1 ? plotWidth / 2 : (index / (series.length - 1)) * plotWidth);
+const y = (value: number) => pad.top + (1 - (value - min) / range) * plotHeight;
+const linePath = series.map((point, index) => `${index === 0 ? "M" : "L"}${x(index).toFixed(2)},${y(point[1]).toFixed(2)}`).join(" ");
+const areaPath = series.length > 1
+  ? `${linePath} L${x(series.length - 1).toFixed(2)},${(pad.top + plotHeight).toFixed(2)} L${x(0).toFixed(2)},${(pad.top + plotHeight).toFixed(2)} Z`
+  : "";
+const firstYear = series[0]?.[0];
+const lastYear = series[series.length - 1]?.[0];
+const description = series.length
+  ? `${label ?? indicator.name}: ${formatValue(indicator, series[0][1], { compact: true })} in ${firstYear} to ${formatValue(indicator, series[series.length - 1][1], { compact: true })} in ${lastYear}.`
+  : `${label ?? indicator.name}: no recent series available.`;
+---
+{series.length ? (
+  <svg class="chart" viewBox={`0 0 ${width} ${height}`} role="img" aria-label={description} preserveAspectRatio="none">
+    <title>{description}</title>
+    {[0.25, 0.5, 0.75].map(fraction => (
+      <line class="grid-line" x1={pad.left} x2={width - pad.right} y1={pad.top + plotHeight * fraction} y2={pad.top + plotHeight * fraction} />
+    ))}
+    {areaPath && <path class="area" d={areaPath}></path>}
+    {series.length > 1 && <path class="line" d={linePath}></path>}
+    {series.length === 1 && <circle class="point" cx={x(0)} cy={y(series[0][1])} r="4"></circle>}
+    <text class="axis-label" x={pad.left} y={height - 4}>{firstYear}</text>
+    <text class="axis-label" x={width - pad.right} y={height - 4} text-anchor="end">{lastYear}</text>
+  </svg>
+) : (
+  <div class="chart-empty">No recent yearly series available.</div>
+)}

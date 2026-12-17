@@ -1,0 +1,209 @@
+---
+import type { Country } from "../lib/data";
+
+interface Props {
+  countries: Country[];
+  initialA: string;
+  initialB: string;
+}
+const { countries, initialA, initialB } = Astro.props;
+---
+<div class="toolbar compare-picker" data-compare-tool>
+  <div class="field">
+    <label for="compare-a">Country A</label>
+    <select id="compare-a" data-compare-a>
+      {countries.map(country => <option value={country.slug} selected={country.slug === initialA}>{country.name}</option>)}
+    </select>
+  </div>
+  <div class="field">
+    <label for="compare-b">Country B</label>
+    <select id="compare-b" data-compare-b>
+      {countries.map(country => <option value={country.slug} selected={country.slug === initialB}>{country.name}</option>)}
+    </select>
+  </div>
+  <div style="display: flex; flex-wrap: wrap; gap: 0.5rem; align-items: center;">
+    <button class="button button-secondary button-small" type="button" data-compare-swap>Swap</button>
+    <button class="button button-secondary button-small" type="button" data-compare-download disabled>Download CSV</button>
+  </div>
+</div>
+<p class="tiny" style="margin: 0.8rem 0 1rem;" aria-live="polite" data-compare-status>Loading comparison…</p>
+<div class="table-wrap" data-compare-output>
+  <p class="empty-state">Loading comparison…</p>
+</div>
+<noscript>
+  <p class="note">Comparison needs JavaScript. You can still browse individual <a href="/countries/">country profiles</a> and <a href="/indicators/">indicator rankings</a>.</p>
+</noscript>
+<script>
+  import type { Country, Indicator, Point } from "../lib/data";
+  import { formatDifference, formatValue, formatYear } from "../lib/format";
+
+  type CompareData = {
+    countries: Country[];
+    indicators: Indicator[];
+    latest: Record<string, Record<string, Point | null>>;
+  };
+
+  const tool = document.querySelector<HTMLElement>("[data-compare-tool]");
+  const output = document.querySelector<HTMLElement>("[data-compare-output]");
+  const status = document.querySelector<HTMLElement>("[data-compare-status]");
+  const downloadButton = document.querySelector<HTMLButtonElement>("[data-compare-download]");
+  const swapButton = document.querySelector<HTMLButtonElement>("[data-compare-swap]");
+
+  if (tool && output) {
+    const aSelect = tool.querySelector<HTMLSelectElement>("[data-compare-a]");
+    const bSelect = tool.querySelector<HTMLSelectElement>("[data-compare-b]");
+    let data: CompareData | null = null;
+    let currentA: Country | null = null;
+    let currentB: Country | null = null;
+
+    const el = <K extends keyof HTMLElementTagNameMap>(tag: K, text?: string, className?: string) => {
+      const node = document.createElement(tag);
+      if (text !== undefined) node.textContent = text;
+      if (className) node.className = className;
+      return node;
+    };
+
+    const csvEscape = (value: string | number | null) => {
+      const text = value === null || value === undefined ? "" : String(value);
+      return /[",\n]/.test(text) ? `"${text.replace(/"/g, '""')}"` : text;
+    };
+
+    const render = () => {
+      if (!data || !aSelect || !bSelect) return;
+      const a = data.countries.find(country => country.slug === aSelect.value);
+      const b = data.countries.find(country => country.slug === bSelect.value);
+      if (!a || !b) return;
+      currentA = a;
+      currentB = b;
+
+      const table = document.createElement("table");
+      table.className = "compare-table";
+      const caption = el("caption", `Latest available values: ${a.name} and ${b.name}. Data years differ by indicator.`);
+      const thead = document.createElement("thead");
+      const headRow = document.createElement("tr");
+      for (const heading of ["Indicator", a.name, b.name, b.name + " − " + a.name]) {
+        const th = el("th", heading);
+        th.scope = "col";
+        if (heading !== "Indicator") th.className = "num";
+        headRow.append(th);
+      }
+      thead.append(headRow);
+      table.append(caption, thead);
+      const tbody = document.createElement("tbody");
+
+      const categories = [...new Set(data.indicators.map(indicator => indicator.category))];
+      for (const category of categories) {
+        const categoryRow = document.createElement("tr");
+        const categoryCell = el("th", category);
+        categoryCell.colSpan = 4;
+        categoryCell.scope = "colgroup";
+        categoryRow.append(categoryCell);
+        tbody.append(categoryRow);
+        for (const indicator of data.indicators.filter(item => item.category === category)) {
+          const row = document.createElement("tr");
+          const nameCell = document.createElement("td");
+          const link = el("a", indicator.name);
+          link.href = `/indicators/${indicator.slug}/`;
+          const unit = el("div", indicator.unit, "tiny");
+          nameCell.append(link, unit);
+
+          const aPoint = data.latest[indicator.code]?.[a.code] ?? null;
+          const bPoint = data.latest[indicator.code]?.[b.code] ?? null;
+
+          const aCell = document.createElement("td");
+          aCell.className = "num";
+          const aValue = el("span", formatValue(indicator, aPoint?.[1] ?? null, { compact: true }));
+          const aYear = el("span", aPoint ? ` ${formatYear(aPoint[0])}` : "", "tiny");
+          aCell.append(aValue, aYear);
+
+          const bCell = document.createElement("td");
+          bCell.className = "num";
+          const bValue = el("span", formatValue(indicator, bPoint?.[1] ?? null, { compact: true }));
+          const bYear = el("span", bPoint ? ` ${formatYear(bPoint[0])}` : "", "tiny");
+          bCell.append(bValue, bYear);
+
+          const diffCell = el("td", formatDifference(indicator, aPoint, bPoint), "num");
+
+          row.append(nameCell, aCell, bCell, diffCell);
+          tbody.append(row);
+        }
+      }
+      table.append(tbody);
+      output.replaceChildren(table);
+
+      if (status) {
+        status.textContent = a.code === b.code
+          ? "You are comparing the same country. Choose a different country to see differences."
+          : "Showing latest available values. Data years differ by indicator; missing values are shown as —.";
+      }
+      if (downloadButton) downloadButton.disabled = false;
+      const url = new URL(window.location.href);
+      url.searchParams.set("a", a.slug);
+      url.searchParams.set("b", b.slug);
+      window.history.replaceState(null, "", url);
+    };
+
+    const downloadCsv = () => {
+      if (!data || !currentA || !currentB) return;
+      const rows: string[][] = [["category", "indicator", "unit", "country_a", "year_a", "value_a", "country_b", "year_b", "value_b", "difference_b_minus_a"]];
+      for (const indicator of data.indicators) {
+        const aPoint = data.latest[indicator.code]?.[currentA.code] ?? null;
+        const bPoint = data.latest[indicator.code]?.[currentB.code] ?? null;
+        const difference = aPoint && bPoint ? bPoint[1] - aPoint[1] : null;
+        rows.push([
+          indicator.category,
+          indicator.name,
+          indicator.unit,
+          currentA.name,
+          aPoint ? String(aPoint[0]) : "",
+          aPoint ? String(aPoint[1]) : "",
+          currentB.name,
+          bPoint ? String(bPoint[0]) : "",
+          bPoint ? String(bPoint[1]) : "",
+          difference === null ? "" : String(difference)
+        ]);
+      }
+      const csv = rows.map(row => row.map(csvEscape).join(",")).join("\n") + "\n";
+      const blob = new Blob([csv], { type: "text/csv;charset=utf-8" });
+      const url = URL.createObjectURL(blob);
+      const link = document.createElement("a");
+      link.href = url;
+      link.download = `compare-${currentA.slug}-${currentB.slug}.csv`;
+      document.body.append(link);
+      link.click();
+      link.remove();
+      URL.revokeObjectURL(url);
+    };
+
+    aSelect?.addEventListener("change", render);
+    bSelect?.addEventListener("change", render);
+    swapButton?.addEventListener("click", () => {
+      if (!aSelect || !bSelect) return;
+      const a = aSelect.value;
+      aSelect.value = bSelect.value;
+      bSelect.value = a;
+      render();
+    });
+    downloadButton?.addEventListener("click", downloadCsv);
+
+    fetch("/data/compare.json")
+      .then(response => {
+        if (!response.ok) throw new Error(`HTTP ${response.status}`);
+        return response.json() as Promise<CompareData>;
+      })
+      .then(payload => {
+        data = payload;
+        const params = new URLSearchParams(window.location.search);
+        const requestedA = params.get("a");
+        const requestedB = params.get("b");
+        const valid = (slug: string | null): slug is string => Boolean(slug && payload.countries.some(country => country.slug === slug));
+        if (aSelect && valid(requestedA)) aSelect.value = requestedA;
+        if (bSelect && valid(requestedB)) bSelect.value = requestedB;
+        render();
+      })
+      .catch(() => {
+        if (status) status.textContent = "The comparison data could not be loaded. Try refreshing the page.";
+        output.replaceChildren(el("p", "The comparison data could not be loaded.", "empty-state"));
+      });
+  }
+</script>

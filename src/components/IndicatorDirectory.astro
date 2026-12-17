@@ -1,0 +1,70 @@
+---
+import type { Indicator } from "../lib/data";
+import IndicatorCard from "./IndicatorCard.astro";
+
+interface Props { indicators: Indicator[] }
+const { indicators } = Astro.props;
+const categories = Array.from(
+  new Map(indicators.map(indicator => [indicator.categorySlug, indicator.category])).entries()
+)
+  .map(([slug, name]) => ({ slug, name }))
+  .sort((a, b) => a.name.localeCompare(b.name));
+---
+<div class="toolbar" data-indicator-toolbar>
+  <div class="field field-grow">
+    <label for="indicator-filter">Search indicators</label>
+    <input id="indicator-filter" type="search" placeholder="Population, health, GDP…" autocomplete="off" data-indicator-filter />
+  </div>
+  <div class="field">
+    <label for="indicator-category">Theme</label>
+    <select id="indicator-category" data-indicator-category>
+      <option value="">All themes</option>
+      {categories.map(category => <option value={category.slug}>{category.name}</option>)}
+    </select>
+  </div>
+  <div class="filter-count" aria-live="polite" data-indicator-count>{indicators.length} indicators</div>
+</div>
+<ul class="indicator-grid" data-indicator-list style="list-style: none; padding: 0; margin: 1rem 0 0;">
+  {indicators.map(indicator => (
+    <li
+      data-indicator-row
+      data-search={`${indicator.name} ${indicator.shortName} ${indicator.slug} ${indicator.code} ${indicator.category} ${indicator.description}`.toLowerCase()}
+      data-category={indicator.categorySlug}
+    >
+      <IndicatorCard indicator={indicator} />
+    </li>
+  ))}
+</ul>
+<p class="empty-state" data-indicator-empty hidden>No indicators match those filters.</p>
+<script>
+  const toolbar = document.querySelector<HTMLElement>("[data-indicator-toolbar]");
+  const list = document.querySelector<HTMLElement>("[data-indicator-list]");
+  if (toolbar && list) {
+    const input = toolbar.querySelector<HTMLInputElement>("[data-indicator-filter]");
+    const category = toolbar.querySelector<HTMLSelectElement>("[data-indicator-category]");
+    const count = toolbar.querySelector<HTMLElement>("[data-indicator-count]");
+    const empty = document.querySelector<HTMLElement>("[data-indicator-empty]");
+    const rows = Array.from(list.querySelectorAll<HTMLElement>("[data-indicator-row]"));
+    const apply = () => {
+      const query = (input?.value ?? "").trim().toLowerCase();
+      const selectedCategory = category?.value ?? "";
+      let visible = 0;
+      for (const row of rows) {
+        const matchesQuery = !query || (row.dataset.search ?? "").includes(query);
+        const matchesCategory = !selectedCategory || row.dataset.category === selectedCategory;
+        const show = matchesQuery && matchesCategory;
+        row.hidden = !show;
+        if (show) visible++;
+      }
+      if (count) count.textContent = `${visible} ${visible === 1 ? "indicator" : "indicators"}`;
+      if (empty) empty.hidden = visible !== 0;
+    };
+    input?.addEventListener("input", apply);
+    category?.addEventListener("change", apply);
+    const requested = new URLSearchParams(window.location.search).get("category");
+    if (requested && category && Array.from(category.options).some(option => option.value === requested)) {
+      category.value = requested;
+    }
+    apply();
+  }
+</script>

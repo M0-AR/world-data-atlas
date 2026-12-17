@@ -1,0 +1,80 @@
+---
+import type { WorldStats } from "../lib/data";
+import { formatNumber, formatValue } from "../lib/format";
+import { getIndicatorByCode } from "../lib/data";
+
+interface Props { stats: WorldStats }
+const { stats } = Astro.props;
+const populationIndicator = getIndicatorByCode("SP.POP.TOTL")!;
+const birthsPerDay = stats.birthsPerYear !== null ? stats.birthsPerYear / 365.25 : null;
+const deathsPerDay = stats.deathsPerYear !== null ? stats.deathsPerYear / 365.25 : null;
+---
+<div
+  class="clock-card"
+  data-world-clock
+  data-population={stats.population?.[1] ?? ""}
+  data-growth={stats.annualGrowthRate ?? ""}
+  data-population-year={stats.populationYear ?? ""}
+>
+  <div class="clock-label"><span class="dot" aria-hidden="true"></span> World population estimate</div>
+  <div class="clock-value" data-clock-value>{formatValue(populationIndicator, stats.population?.[1] ?? null)}</div>
+  <div class="clock-meta">
+    <span class="tiny">Mid-{stats.populationYear ?? "—"} estimate · {stats.countriesReporting} countries</span>
+    <div class="clock-controls">
+      <button class="button button-secondary button-small" type="button" data-clock-toggle>Pause clock</button>
+    </div>
+  </div>
+  <div class="clock-facts">
+    <div>
+      <b>{formatNumber(birthsPerDay, 0)}</b>
+      <span>Births per day, modelled</span>
+    </div>
+    <div>
+      <b>{formatNumber(deathsPerDay, 0)}</b>
+      <span>Deaths per day, modelled</span>
+    </div>
+  </div>
+  <p class="tiny" style="margin: 1rem 0 0; max-width: 42ch;">
+    A live projection from the latest World Bank population and growth estimates. It is not a real-time census.
+  </p>
+</div>
+<script>
+  const clock = document.querySelector<HTMLElement>("[data-world-clock]");
+  if (clock) {
+    const value = clock.querySelector<HTMLElement>("[data-clock-value]");
+    const button = clock.querySelector<HTMLButtonElement>("[data-clock-toggle]");
+    const basePopulation = Number(clock.dataset.population);
+    const growthRate = Number(clock.dataset.growth);
+    const baseTime = Date.now();
+    const formatter = new Intl.NumberFormat("en-US", { maximumFractionDigits: 0 });
+    let timer: number | null = null;
+    let running = false;
+    const render = () => {
+      if (!value || !Number.isFinite(basePopulation)) return;
+      const years = (Date.now() - baseTime) / (365.25 * 24 * 60 * 60 * 1000);
+      const current = basePopulation * Math.pow(1 + growthRate / 100, years);
+      value.textContent = formatter.format(Math.round(current));
+    };
+    const setRunning = (next: boolean) => {
+      running = next;
+      if (button) {
+        button.textContent = running ? "Pause clock" : "Resume clock";
+      }
+      if (timer !== null) {
+        window.clearInterval(timer);
+        timer = null;
+      }
+      if (running) {
+        render();
+        timer = window.setInterval(render, 1000);
+      }
+    };
+    button?.addEventListener("click", () => setRunning(!running));
+    const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    if (!reduceMotion && Number.isFinite(basePopulation) && Number.isFinite(growthRate)) {
+      setRunning(true);
+    } else {
+      setRunning(false);
+    }
+  }
+</script>

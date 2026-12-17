@@ -1,0 +1,173 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import Breadcrumbs from "../components/Breadcrumbs.astro";
+import { site } from "../lib/site";
+import { meta } from "../lib/data";
+
+const description = `Search ${meta.countryCount} country profiles and ${meta.indicatorCount} indicators in the World Data Atlas.`;
+const schema = {
+  "@context": "https://schema.org",
+  "@type": "WebPage",
+  name: `Search — ${site.name}`,
+  description,
+  url: `${site.url}/search/`,
+  isPartOf: { "@type": "WebSite", name: site.name, url: site.url }
+};
+---
+<BaseLayout title="Search" description={description} schema={schema}>
+  <section class="page-head">
+    <div class="container">
+      <Breadcrumbs items={[{ href: "/", label: "Home" }, { label: "Search" }]} />
+      <p class="eyebrow">Search the atlas</p>
+      <h1>Find a country or indicator.</h1>
+      <p class="lede">
+        Search {meta.countryCount} country profiles, {meta.indicatorCount} indicators, themes and site pages.
+        Results update as you type.
+      </p>
+    </div>
+  </section>
+  <section class="section-tight">
+    <div class="container" style="max-width: 860px;">
+      <form class="search-page-form" action="/search/" method="get" role="search" data-search-form>
+        <label class="sr-only" for="page-search-input">Search countries and indicators</label>
+        <input id="page-search-input" name="q" type="search" placeholder="Try “Japan”, “life expectancy” or “health”…" autocomplete="off" spellcheck="false" />
+        <button class="button" type="submit">Search</button>
+      </form>
+      <p class="tiny" aria-live="polite" data-search-status>Search {meta.countryCount} countries, {meta.indicatorCount} indicators and 6 themes.</p>
+      <ul class="search-results" data-search-page-results></ul>
+      <noscript>
+        <p class="note">Search needs JavaScript. You can also browse <a href="/countries/">all countries</a> or <a href="/indicators/">all indicators</a>.</p>
+      </noscript>
+      <div style="margin-top: 2rem;">
+        <p class="eyebrow">Popular searches</p>
+        <div style="display: flex; flex-wrap: wrap; gap: 0.5rem;">
+          {["population", "life expectancy", "gdp per capita", "internet", "health", "japan", "nigeria", "brazil"].map(term => (
+            <a class="badge badge-outline" href={`/search/?q=${encodeURIComponent(term)}`}>{term}</a>
+          ))}
+        </div>
+      </div>
+    </div>
+  </section>
+</BaseLayout>
+<script>
+  type Entry = { title: string; subtitle: string; url: string; type: string; keywords?: string };
+  const form = document.querySelector<HTMLFormElement>("[data-search-form]");
+  const input = document.querySelector<HTMLInputElement>("#page-search-input");
+  const status = document.querySelector<HTMLElement>("[data-search-status]");
+  const results = document.querySelector<HTMLUListElement>("[data-search-page-results]");
+
+  if (form && input && status && results) {
+    let entries: Entry[] = [];
+    let loaded = false;
+    let pendingQuery: string | null = null;
+
+    const normalize = (value: string) =>
+      value.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().trim();
+
+    const score = (entry: Entry, query: string, tokens: string[]) => {
+      const title = normalize(entry.title);
+      const subtitle = normalize(entry.subtitle ?? "");
+      const keywords = normalize(entry.keywords ?? "");
+      const haystack = `${title} ${subtitle} ${keywords}`;
+      if (!tokens.every(token => haystack.includes(token))) return 0;
+      if (title === query) return 120;
+      if (title.startsWith(query)) return 80;
+      if (title.includes(query)) return 60;
+      if (subtitle.startsWith(query)) return 40;
+      if (subtitle.includes(query)) return 25;
+      let partial = 0;
+      for (const token of tokens) {
+        if (title.includes(token)) partial += 8;
+        if (keywords.includes(token)) partial += 3;
+      }
+      return partial;
+    };
+
+    const render = (value: string) => {
+      const query = normalize(value);
+      results.replaceChildren();
+      if (!query) {
+        status.textContent = "Search countries, indicators and themes.";
+        return;
+      }
+      if (!loaded) {
+        status.textContent = "Loading search index…";
+        return;
+      }
+      const tokens = query.split(/\s+/).filter(Boolean);
+      const matches = entries
+        .map(entry => ({ entry, rank: score(entry, query, tokens) }))
+        .filter(item => item.rank > 0)
+        .sort((a, b) => b.rank - a.rank || a.entry.title.localeCompare(b.entry.title))
+        .slice(0, 80)
+        .map(item => item.entry);
+      status.textContent = matches.length
+        ? `${matches.length}${matches.length === 80 ? "+" : ""} ${matches.length === 1 ? "result" : "results"} for “${value.trim()}”.`
+        : `No results for “${value.trim()}”. Try a country name, indicator or theme.`;
+      for (const entry of matches) {
+        const item = document.createElement("li");
+        const link = document.createElement("a");
+        link.href = entry.url;
+        const title = document.createElement("strong");
+        title.textContent = entry.title;
+        const detail = document.createElement("span");
+        detail.textContent = `${entry.type} · ${entry.subtitle}`;
+        link.append(title, detail);
+        item.append(link);
+        results.append(item);
+      }
+    };
+
+    fetch("/search-index.json")
+      .then(response => {
+        if (!response.ok) throw new Error(`HTTP ${response.status}`);
+        return response.json() as Promise<Entry[]>;
+      })
+      .then(payload => {
+        entries = payload;
+        loaded = true;
+        const initial = pendingQuery ?? new URLSearchParams(window.location.search).get("q") ?? "";
+        if (initial && input.value !== initial) input.value = initial;
+        render(initial);
+      })
+      .catch(() => {
+        loaded = true;
+        status.textContent = "The search index could not be loaded. Try refreshing the page.";
+      });
+
+    form.addEventListener("submit", event => {
+      event.preventDefault();
+      const value = input.value.trim();
+      const url = new URL(window.location.href);
+      if (value) url.searchParams.set("q", value);
+      else url.searchParams.delete("q");
+      window.history.replaceState(null, "", url);
+      if (loaded) render(value);
+      else pendingQuery = value;
+    });
+
+    let timer: number | null = null;
+    input.addEventListener("input", () => {
+      if (timer !== null) window.clearTimeout(timer);
+      timer = window.setTimeout(() => {
+        const value = input.value;
+        if (loaded) {
+          const url = new URL(window.location.href);
+          if (value.trim()) url.searchParams.set("q", value.trim());
+          else url.searchParams.delete("q");
+          window.history.replaceState(null, "", url);
+          render(value);
+        } else {
+          pendingQuery = value;
+        }
+      }, 160);
+    });
+
+    const initial = new URLSearchParams(window.location.search).get("q") ?? "";
+    if (initial) {
+      input.value = initial;
+      pendingQuery = initial;
+      render(initial);
+    }
+  }
+</script>

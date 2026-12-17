@@ -1,0 +1,575 @@
+export const indicators = [
+  // Population and society
+  {
+    code: "SP.POP.TOTL",
+    slug: "population",
+    name: "Population, total",
+    shortName: "Population",
+    category: "Population & society",
+    categorySlug: "population",
+    unit: "people",
+    decimals: 0,
+    description: "Mid-year estimate of the total number of residents in a country, regardless of legal status or citizenship.",
+    featured: true,
+    aggregation: "sum"
+  },
+  {
+    code: "SP.POP.GROW",
+    slug: "population-growth",
+    name: "Population growth",
+    shortName: "Population growth",
+    category: "Population & society",
+    categorySlug: "population",
+    unit: "% per year",
+    decimals: 2,
+    description: "Annual change in population, expressed as a percentage of the previous year's population."
+  },
+  {
+    code: "SP.POP.0014.TO.ZS",
+    slug: "population-ages-0-14",
+    name: "Population ages 0–14",
+    shortName: "Children (0–14)",
+    category: "Population & society",
+    categorySlug: "population",
+    unit: "% of population",
+    decimals: 1,
+    description: "Share of the population between 0 and 14 years old."
+  },
+  {
+    code: "SP.POP.1564.TO.ZS",
+    slug: "population-ages-15-64",
+    name: "Population ages 15–64",
+    shortName: "Working age (15–64)",
+    category: "Population & society",
+    categorySlug: "population",
+    unit: "% of population",
+    decimals: 1,
+    description: "Share of the population between 15 and 64 years old."
+  },
+  {
+    code: "SP.POP.65UP.TO.ZS",
+    slug: "population-ages-65-plus",
+    name: "Population ages 65+",
+    shortName: "Older people (65+)",
+    category: "Population & society",
+    categorySlug: "population",
+    unit: "% of population",
+    decimals: 1,
+    description: "Share of the population aged 65 and older."
+  },
+  {
+    code: "SP.URB.TOTL.IN.ZS",
+    slug: "urban-population",
+    name: "Urban population",
+    shortName: "Urban population",
+    category: "Population & society",
+    categorySlug: "population",
+    unit: "% of population",
+    decimals: 1,
+    description: "Share of the population living in urban areas, based on national definitions of urban."
+  },
+  {
+    code: "SP.DYN.CBRT.IN",
+    slug: "birth-rate",
+    name: "Birth rate",
+    shortName: "Birth rate",
+    category: "Population & society",
+    categorySlug: "population",
+    unit: "per 1,000 people",
+    decimals: 1,
+    description: "Annual number of live births per 1,000 people in the population."
+  },
+  {
+    code: "SP.DYN.CDRT.IN",
+    slug: "death-rate",
+    name: "Death rate",
+    shortName: "Death rate",
+    category: "Population & society",
+    categorySlug: "population",
+    unit: "per 1,000 people",
+    decimals: 1,
+    description: "Annual number of deaths per 1,000 people in the population."
+  },
+  {
+    code: "SP.DYN.TFRT.IN",
+    slug: "fertility-rate",
+    name: "Fertility rate",
+    shortName: "Fertility rate",
+    category: "Population & society",
+    categorySlug: "population",
+    unit: "births per woman",
+    decimals: 2,
+    description: "Average number of children a woman would have over her lifetime at current age-specific fertility rates."
+  },
+  {
+    code: "SP.DYN.LE00.IN",
+    slug: "life-expectancy",
+    name: "Life expectancy at birth",
+    shortName: "Life expectancy",
+    category: "Population & society",
+    categorySlug: "population",
+    unit: "years",
+    decimals: 1,
+    description: "Average number of years a newborn would live if current age-specific mortality patterns stayed the same.",
+    featured: true,
+    aggregation: "weighted"
+  },
+  {
+    code: "SP.DYN.LE00.FE.IN",
+    slug: "life-expectancy-female",
+    name: "Life expectancy, female",
+    shortName: "Female life expectancy",
+    category: "Population & society",
+    categorySlug: "population",
+    unit: "years",
+    decimals: 1,
+    description: "Average number of years a newborn girl would live if current age-specific mortality patterns stayed the same."
+  },
+  {
+    code: "SP.DYN.LE00.MA.IN",
+    slug: "life-expectancy-male",
+    name: "Life expectancy, male",
+    shortName: "Male life expectancy",
+    category: "Population & society",
+    categorySlug: "population",
+    unit: "years",
+    decimals: 1,
+    description: "Average number of years a newborn boy would live if current age-specific mortality patterns stayed the same."
+  },
+  {
+    code: "SG.GEN.PARL.ZS",
+    slug: "women-in-parliament",
+    name: "Women in parliament",
+    shortName: "Women in parliament",
+    category: "Population & society",
+    categorySlug: "population",
+    unit: "% of seats",
+    decimals: 1,
+    description: "Share of seats held by women in the national parliament."
+  },
+
+  // Economy
+  {
+    code: "NY.GDP.MKTP.CD",
+    slug: "gdp",
+    name: "GDP",
+    shortName: "GDP",
+    category: "Economy",
+    categorySlug: "economy",
+    unit: "current US$",
+    decimals: 0,
+    description: "Gross domestic product at current market prices, converted to US dollars at official exchange rates.",
+    featured: true,
+    aggregation: "sum"
+  },
+  {
+    code: "NY.GDP.MKTP.KD.ZG",
+    slug: "gdp-growth",
+    name: "GDP growth",
+    shortName: "GDP growth",
+    category: "Economy",
+    categorySlug: "economy",
+    unit: "% per year",
+    decimals: 1,
+    description: "Annual growth rate of gross domestic product at constant prices."
+  },
+  {
+    code: "NY.GDP.PCAP.CD",
+    slug: "gdp-per-capita",
+    name: "GDP per capita",
+    shortName: "GDP per capita",
+    category: "Economy",
+    categorySlug: "economy",
+    unit: "current US$",
+    decimals: 0,
+    description: "Gross domestic product divided by mid-year population, in current US dollars."
+  },
+  {
+    code: "NY.GDP.PCAP.KD.ZG",
+    slug: "gdp-per-capita-growth",
+    name: "GDP per capita growth",
+    shortName: "Income growth",
+    category: "Economy",
+    categorySlug: "economy",
+    unit: "% per year",
+    decimals: 1,
+    description: "Annual growth rate of GDP per capita at constant prices."
+  },
+  {
+    code: "NY.GNP.PCAP.CD",
+    slug: "gni-per-capita",
+    name: "GNI per capita",
+    shortName: "GNI per capita",
+    category: "Economy",
+    categorySlug: "economy",
+    unit: "current US$",
+    decimals: 0,
+    description: "Gross national income per person, converted to US dollars using the Atlas method."
+  },
+  {
+    code: "NV.AGR.TOTL.ZS",
+    slug: "agriculture-value-added",
+    name: "Agriculture value added",
+    shortName: "Agriculture",
+    category: "Economy",
+    categorySlug: "economy",
+    unit: "% of GDP",
+    decimals: 1,
+    description: "Value added by agriculture, forestry and fishing as a share of GDP."
+  },
+  {
+    code: "NV.IND.TOTL.ZS",
+    slug: "industry-value-added",
+    name: "Industry value added",
+    shortName: "Industry",
+    category: "Economy",
+    categorySlug: "economy",
+    unit: "% of GDP",
+    decimals: 1,
+    description: "Value added by industry, including construction, as a share of GDP."
+  },
+  {
+    code: "NV.SRV.TOTL.ZS",
+    slug: "services-value-added",
+    name: "Services value added",
+    shortName: "Services",
+    category: "Economy",
+    categorySlug: "economy",
+    unit: "% of GDP",
+    decimals: 1,
+    description: "Value added by services as a share of GDP."
+  },
+  {
+    code: "NE.EXP.GNFS.ZS",
+    slug: "exports",
+    name: "Exports of goods and services",
+    shortName: "Exports",
+    category: "Economy",
+    categorySlug: "economy",
+    unit: "% of GDP",
+    decimals: 1,
+    description: "Value of exported goods and services as a share of GDP."
+  },
+  {
+    code: "NE.IMP.GNFS.ZS",
+    slug: "imports",
+    name: "Imports of goods and services",
+    shortName: "Imports",
+    category: "Economy",
+    categorySlug: "economy",
+    unit: "% of GDP",
+    decimals: 1,
+    description: "Value of imported goods and services as a share of GDP."
+  },
+  {
+    code: "NE.TRD.GNFS.ZS",
+    slug: "trade",
+    name: "Trade",
+    shortName: "Trade",
+    category: "Economy",
+    categorySlug: "economy",
+    unit: "% of GDP",
+    decimals: 1,
+    description: "Sum of exports and imports of goods and services as a share of GDP."
+  },
+  {
+    code: "FP.CPI.TOTL.ZG",
+    slug: "inflation",
+    name: "Inflation",
+    shortName: "Inflation",
+    category: "Economy",
+    categorySlug: "economy",
+    unit: "% per year",
+    decimals: 2,
+    description: "Annual change in consumer prices, measured by the consumer price index."
+  },
+  {
+    code: "BX.KLT.DINV.CD.WD",
+    slug: "foreign-direct-investment",
+    name: "Foreign direct investment",
+    shortName: "FDI inflows",
+    category: "Economy",
+    categorySlug: "economy",
+    unit: "current US$",
+    decimals: 0,
+    description: "Net inflows of foreign direct investment recorded in the balance of payments, in current US dollars."
+  },
+
+  // Health
+  {
+    code: "SP.DYN.IMRT.IN",
+    slug: "infant-mortality",
+    name: "Infant mortality rate",
+    shortName: "Infant mortality",
+    category: "Health",
+    categorySlug: "health",
+    unit: "per 1,000 live births",
+    decimals: 1,
+    description: "Number of infants dying before reaching one year of age per 1,000 live births."
+  },
+  {
+    code: "SH.DYN.MORT",
+    slug: "under-5-mortality",
+    name: "Under-5 mortality rate",
+    shortName: "Under-5 mortality",
+    category: "Health",
+    categorySlug: "health",
+    unit: "per 1,000 live births",
+    decimals: 1,
+    description: "Probability that a child born today will die before reaching age five, per 1,000 live births."
+  },
+  {
+    code: "SH.STA.MMRT",
+    slug: "maternal-mortality",
+    name: "Maternal mortality ratio",
+    shortName: "Maternal mortality",
+    category: "Health",
+    categorySlug: "health",
+    unit: "per 100,000 live births",
+    decimals: 0,
+    description: "Number of women who die from pregnancy-related causes during pregnancy and childbirth per 100,000 live births."
+  },
+  {
+    code: "SH.TBS.INCD",
+    slug: "tuberculosis-incidence",
+    name: "Tuberculosis incidence",
+    shortName: "Tuberculosis",
+    category: "Health",
+    categorySlug: "health",
+    unit: "per 100,000 people",
+    decimals: 1,
+    description: "Estimated number of new and relapse tuberculosis cases per 100,000 people per year."
+  },
+  {
+    code: "SH.MED.PHYS.ZS",
+    slug: "physicians",
+    name: "Physicians",
+    shortName: "Physicians",
+    category: "Health",
+    categorySlug: "health",
+    unit: "per 1,000 people",
+    decimals: 2,
+    description: "Number of medical doctors, including general practitioners and specialists, per 1,000 people."
+  },
+  {
+    code: "SH.MED.BEDS.ZS",
+    slug: "hospital-beds",
+    name: "Hospital beds",
+    shortName: "Hospital beds",
+    category: "Health",
+    categorySlug: "health",
+    unit: "per 1,000 people",
+    decimals: 1,
+    description: "Number of inpatient hospital beds per 1,000 people."
+  },
+  {
+    code: "SH.XPD.CHEX.GD.ZS",
+    slug: "health-expenditure",
+    name: "Health expenditure",
+    shortName: "Health spending",
+    category: "Health",
+    categorySlug: "health",
+    unit: "% of GDP",
+    decimals: 1,
+    description: "Current health expenditure as a share of GDP, including public and private spending."
+  },
+  {
+    code: "SH.IMM.MEAS",
+    slug: "measles-immunization",
+    name: "Measles immunization",
+    shortName: "Measles immunization",
+    category: "Health",
+    categorySlug: "health",
+    unit: "% of children",
+    decimals: 0,
+    description: "Share of children aged 12–23 months who have received a measles-containing vaccine."
+  },
+
+  // Education
+  {
+    code: "SE.PRM.ENRR",
+    slug: "primary-school-enrollment",
+    name: "Primary school enrollment",
+    shortName: "Primary enrollment",
+    category: "Education",
+    categorySlug: "education",
+    unit: "% gross",
+    decimals: 1,
+    description: "Gross enrollment ratio for primary education: total enrollment, regardless of age, divided by the population of official primary school age."
+  },
+  {
+    code: "SE.SEC.ENRR",
+    slug: "secondary-school-enrollment",
+    name: "Secondary school enrollment",
+    shortName: "Secondary enrollment",
+    category: "Education",
+    categorySlug: "education",
+    unit: "% gross",
+    decimals: 1,
+    description: "Gross enrollment ratio for secondary education: total enrollment, regardless of age, divided by the population of official secondary school age."
+  },
+  {
+    code: "SE.TER.ENRR",
+    slug: "tertiary-school-enrollment",
+    name: "Tertiary school enrollment",
+    shortName: "Tertiary enrollment",
+    category: "Education",
+    categorySlug: "education",
+    unit: "% gross",
+    decimals: 1,
+    description: "Gross enrollment ratio for tertiary education: total enrollment, regardless of age, divided by the population of official tertiary school age."
+  },
+  {
+    code: "SE.XPD.TOTL.GD.ZS",
+    slug: "education-expenditure",
+    name: "Education expenditure",
+    shortName: "Education spending",
+    category: "Education",
+    categorySlug: "education",
+    unit: "% of GDP",
+    decimals: 1,
+    description: "Government expenditure on education as a share of GDP."
+  },
+
+  // Environment and infrastructure
+  {
+    code: "EG.ELC.ACCS.ZS",
+    slug: "electricity-access",
+    name: "Access to electricity",
+    shortName: "Electricity access",
+    category: "Environment & infrastructure",
+    categorySlug: "environment",
+    unit: "% of population",
+    decimals: 1,
+    description: "Share of the population with access to electricity."
+  },
+  {
+    code: "EN.POP.DNST",
+    slug: "population-density",
+    name: "Population density",
+    shortName: "Population density",
+    category: "Environment & infrastructure",
+    categorySlug: "environment",
+    unit: "people per sq. km",
+    decimals: 1,
+    description: "Mid-year population divided by land area in square kilometres."
+  },
+  {
+    code: "EN.ATM.CO2E.KT",
+    slug: "co2-emissions",
+    name: "CO₂ emissions",
+    shortName: "CO₂ emissions",
+    category: "Environment & infrastructure",
+    categorySlug: "environment",
+    unit: "kt",
+    decimals: 0,
+    description: "Total carbon dioxide emissions from fossil fuels and industrial processes, in kilotonnes.",
+    aggregation: "sum"
+  },
+  {
+    code: "EN.ATM.CO2E.PC",
+    slug: "co2-emissions-per-capita",
+    name: "CO₂ emissions per capita",
+    shortName: "CO₂ per person",
+    category: "Environment & infrastructure",
+    categorySlug: "environment",
+    unit: "metric tons per person",
+    decimals: 2,
+    description: "Carbon dioxide emissions from fossil fuels and industrial processes per person.",
+    featured: true,
+    aggregation: "weighted"
+  },
+  {
+    code: "AG.LND.FRST.ZS",
+    slug: "forest-area",
+    name: "Forest area",
+    shortName: "Forest area",
+    category: "Environment & infrastructure",
+    categorySlug: "environment",
+    unit: "% of land area",
+    decimals: 1,
+    description: "Land covered by natural or planted forests as a share of total land area.",
+    featured: true
+  },
+  {
+    code: "EG.FEC.RNEW.ZS",
+    slug: "renewable-energy",
+    name: "Renewable energy consumption",
+    shortName: "Renewable energy",
+    category: "Environment & infrastructure",
+    categorySlug: "environment",
+    unit: "% of final energy",
+    decimals: 1,
+    description: "Share of final energy consumption that comes from renewable sources."
+  },
+  {
+    code: "AG.LND.AGRI.ZS",
+    slug: "agricultural-land",
+    name: "Agricultural land",
+    shortName: "Agricultural land",
+    category: "Environment & infrastructure",
+    categorySlug: "environment",
+    unit: "% of land area",
+    decimals: 1,
+    description: "Share of land area used for agriculture, including cropland and permanent meadows and pastures."
+  },
+  {
+    code: "AG.LND.ARBL.HA.PC",
+    slug: "arable-land-per-person",
+    name: "Arable land per person",
+    shortName: "Arable land per person",
+    category: "Environment & infrastructure",
+    categorySlug: "environment",
+    unit: "hectares per person",
+    decimals: 3,
+    description: "Land under temporary crops, temporary meadows and market gardens per person."
+  },
+  {
+    code: "EN.ATM.PM25.MC.M3",
+    slug: "pm25-air-pollution",
+    name: "PM2.5 air pollution",
+    shortName: "PM2.5 exposure",
+    category: "Environment & infrastructure",
+    categorySlug: "environment",
+    unit: "µg/m³",
+    decimals: 1,
+    description: "Population-weighted mean annual exposure to fine particulate matter smaller than 2.5 micrometres."
+  },
+
+  // Connectivity
+  {
+    code: "IT.NET.USER.ZS",
+    slug: "internet-users",
+    name: "Individuals using the Internet",
+    shortName: "Internet users",
+    category: "Connectivity",
+    categorySlug: "connectivity",
+    unit: "% of population",
+    decimals: 1,
+    description: "Share of the population who used the Internet in the last three months.",
+    featured: true,
+    aggregation: "weighted"
+  },
+  {
+    code: "IT.CEL.SETS.P2",
+    slug: "mobile-subscriptions",
+    name: "Mobile cellular subscriptions",
+    shortName: "Mobile subscriptions",
+    category: "Connectivity",
+    categorySlug: "connectivity",
+    unit: "per 100 people",
+    decimals: 1,
+    description: "Number of mobile cellular telephone subscriptions per 100 people."
+  },
+  {
+    code: "IT.NET.BBND.P2",
+    slug: "fixed-broadband",
+    name: "Fixed broadband subscriptions",
+    shortName: "Fixed broadband",
+    category: "Connectivity",
+    categorySlug: "connectivity",
+    unit: "per 100 people",
+    decimals: 1,
+    description: "Number of fixed broadband subscriptions per 100 people."
+  }
+];

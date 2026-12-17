@@ -1,0 +1,1521 @@
+[
+  {
+    "code": "AFG",
+    "name": "Afghanistan",
+    "slug": "afghanistan",
+    "region": "Middle East & North Africa",
+    "income": "Low income"
+  },
+  {
+    "code": "ALB",
+    "name": "Albania",
+    "slug": "albania",
+    "region": "Europe & Central Asia",
+    "income": "Upper middle income"
+  },
+  {
+    "code": "DZA",
+    "name": "Algeria",
+    "slug": "algeria",
+    "region": "Middle East & North Africa",
+    "income": "Upper middle income"
+  },
+  {
+    "code": "ASM",
+    "name": "American Samoa",
+    "slug": "american-samoa",
+    "region": "East Asia & Pacific",
+    "income": "High income"
+  },
+  {
+    "code": "AND",
+    "name": "Andorra",
+    "slug": "andorra",
+    "region": "Europe & Central Asia",
+    "income": "High income"
+  },
+  {
+    "code": "AGO",
+    "name": "Angola",
+    "slug": "angola",
+    "region": "Sub-Saharan Africa",
+    "income": "Lower middle income"
+  },
+  {
+    "code": "ATG",
+    "name": "Antigua and Barbuda",
+    "slug": "antigua-and-barbuda",
+    "region": "Latin America & Caribbean",
+    "income": "High income"
+  },
+  {
+    "code": "ARG",
+    "name": "Argentina",
+    "slug": "argentina",
+    "region": "Latin America & Caribbean",
+    "income": "Upper middle income"
+  },
+  {
+    "code": "ARM",
+    "name": "Armenia",
+    "slug": "armenia",
+    "region": "Europe & Central Asia",
+    "income": "Upper middle income"
+  },
+  {
+    "code": "ABW",
+    "name": "Aruba",
+    "slug": "aruba",
+    "region": "Latin America & Caribbean",
+    "income": "High income"
+  },
+  {
+    "code": "AUS",
+    "name": "Australia",
+    "slug": "australia",
+    "region": "East Asia & Pacific",
+    "income": "High income"
+  },
+  {
+    "code": "AUT",
+    "name": "Austria",
+    "slug": "austria",
+    "region": "Europe & Central Asia",
+    "income": "High income"
+  },
+  {
+    "code": "AZE",
+    "name": "Azerbaijan",
+    "slug": "azerbaijan",
+    "region": "Europe & Central Asia",
+    "income": "Upper middle income"
+  },
+  {
+    "code": "BHS",
+    "name": "Bahamas, The",
+    "slug": "bahamas-the",
+    "region": "Latin America & Caribbean",
+    "income": "High income"
+  },
+  {
+    "code": "BHR",
+    "name": "Bahrain",
+    "slug": "bahrain",
+    "region": "Middle East & North Africa",
+    "income": "High income"
+  },
+  {
+    "code": "BGD",
+    "name": "Bangladesh",
+    "slug": "bangladesh",
+    "region": "South Asia",
+    "income": "Lower middle income"
+  },
+  {
+    "code": "BRB",
+    "name": "Barbados",
+    "slug": "barbados",
+    "region": "Latin America & Caribbean",
+    "income": "High income"
+  },
+  {
+    "code": "BLR",
+    "name": "Belarus",
+    "slug": "belarus",
+    "region": "Europe & Central Asia",
+    "income": "Upper middle income"
+  },
+  {
+    "code": "BEL",
+    "name": "Belgium",
+    "slug": "belgium",
+    "region": "Europe & Central Asia",
+    "income": "High income"
+  },
+  {
+    "code": "BLZ",
+    "name": "Belize",
+    "slug": "belize",
+    "region": "Latin America & Caribbean",
+    "income": "Upper middle income"
+  },
+  {
+    "code": "BEN",
+    "name": "Benin",
+    "slug": "benin",
+    "region": "Sub-Saharan Africa",
+    "income": "Lower middle income"
+  },
+  {
+    "code": "BMU",
+    "name": "Bermuda",
+    "slug": "bermuda",
+    "region": "North America",
+    "income": "High income"
+  },
+  {
+    "code": "BTN",
+    "name": "Bhutan",
+    "slug": "bhutan",
+    "region": "South Asia",
+    "income": "Lower middle income"
+  },
+  {
+    "code": "BOL",
+    "name": "Bolivia",
+    "slug": "bolivia",
+    "region": "Latin America & Caribbean",
+    "income": "Lower middle income"
+  },
+  {
+    "code": "BIH",
+    "name": "Bosnia and Herzegovina",
+    "slug": "bosnia-and-herzegovina",
+    "region": "Europe & Central Asia",
+    "income": "Upper middle income"
+  },
+  {
+    "code": "BWA",
+    "name": "Botswana",
+    "slug": "botswana",
+    "region": "Sub-Saharan Africa",
+    "income": "Upper middle income"
+  },
+  {
+    "code": "BRA",
+    "name": "Brazil",
+    "slug": "brazil",
+    "region": "Latin America & Caribbean",
+    "income": "Upper middle income"
+  },
+  {
+    "code": "VGB",
+    "name": "British Virgin Islands",
+    "slug": "british-virgin-islands",
+    "region": "Latin America & Caribbean",
+    "income": "High income"
+  },
+  {
+    "code": "BRN",
+    "name": "Brunei Darussalam",
+    "slug": "brunei-darussalam",
+    "region": "East Asia & Pacific",
+    "income": "High income"
+  },
+  {
+    "code": "BGR",
+    "name": "Bulgaria",
+    "slug": "bulgaria",
+    "region": "Europe & Central Asia",
+    "income": "High income"
+  },
+  {
+    "code": "BFA",
+    "name": "Burkina Faso",
+    "slug": "burkina-faso",
+    "region": "Sub-Saharan Africa",
+    "income": "Low income"
+  },
+  {
+    "code": "BDI",
+    "name": "Burundi",
+    "slug": "burundi",
+    "region": "Sub-Saharan Africa",
+    "income": "Low income"
+  },
+  {
+    "code": "CPV",
+    "name": "Cabo Verde",
+    "slug": "cabo-verde",
+    "region": "Sub-Saharan Africa",
+    "income": "Upper middle income"
+  },
+  {
+    "code": "KHM",
+    "name": "Cambodia",
+    "slug": "cambodia",
+    "region": "East Asia & Pacific",
+    "income": "Lower middle income"
+  },
+  {
+    "code": "CMR",
+    "name": "Cameroon",
+    "slug": "cameroon",
+    "region": "Sub-Saharan Africa",
+    "income": "Lower middle income"
+  },
+  {
+    "code": "CAN",
+    "name": "Canada",
+    "slug": "canada",
+    "region": "North America",
+    "income": "High income"
+  },
+  {
+    "code": "CYM",
+    "name": "Cayman Islands",
+    "slug": "cayman-islands",
+    "region": "Latin America & Caribbean",
+    "income": "High income"
+  },
+  {
+    "code": "CAF",
+    "name": "Central African Republic",
+    "slug": "central-african-republic",
+    "region": "Sub-Saharan Africa",
+    "income": "Low income"
+  },
+  {
+    "code": "TCD",
+    "name": "Chad",
+    "slug": "chad",
+    "region": "Sub-Saharan Africa",
+    "income": "Low income"
+  },
+  {
+    "code": "CHI",
+    "name": "Channel Islands",
+    "slug": "channel-islands",
+    "region": "Europe & Central Asia",
+    "income": "High income"
+  },
+  {
+    "code": "CHL",
+    "name": "Chile",
+    "slug": "chile",
+    "region": "Latin America & Caribbean",
+    "income": "High income"
+  },
+  {
+    "code": "CHN",
+    "name": "China",
+    "slug": "china",
+    "region": "East Asia & Pacific",
+    "income": "Upper middle income"
+  },
+  {
+    "code": "COL",
+    "name": "Colombia",
+    "slug": "colombia",
+    "region": "Latin America & Caribbean",
+    "income": "Upper middle income"
+  },
+  {
+    "code": "COM",
+    "name": "Comoros",
+    "slug": "comoros",
+    "region": "Sub-Saharan Africa",
+    "income": "Lower middle income"
+  },
+  {
+    "code": "COD",
+    "name": "Congo, Dem. Rep.",
+    "slug": "congo-dem-rep",
+    "region": "Sub-Saharan Africa",
+    "income": "Low income"
+  },
+  {
+    "code": "COG",
+    "name": "Congo, Rep.",
+    "slug": "congo-rep",
+    "region": "Sub-Saharan Africa",
+    "income": "Lower middle income"
+  },
+  {
+    "code": "CRI",
+    "name": "Costa Rica",
+    "slug": "costa-rica",
+    "region": "Latin America & Caribbean",
+    "income": "High income"
+  },
+  {
+    "code": "CIV",
+    "name": "Côte d'Ivoire",
+    "slug": "cote-divoire",
+    "region": "Sub-Saharan Africa",
+    "income": "Lower middle income"
+  },
+  {
+    "code": "HRV",
+    "name": "Croatia",
+    "slug": "croatia",
+    "region": "Europe & Central Asia",
+    "income": "High income"
+  },
+  {
+    "code": "CUB",
+    "name": "Cuba",
+    "slug": "cuba",
+    "region": "Latin America & Caribbean",
+    "income": "Upper middle income"
+  },
+  {
+    "code": "CUW",
+    "name": "Curaçao",
+    "slug": "curacao",
+    "region": "Latin America & Caribbean",
+    "income": "High income"
+  },
+  {
+    "code": "CYP",
+    "name": "Cyprus",
+    "slug": "cyprus",
+    "region": "Europe & Central Asia",
+    "income": "High income"
+  },
+  {
+    "code": "CZE",
+    "name": "Czechia",
+    "slug": "czechia",
+    "region": "Europe & Central Asia",
+    "income": "High income"
+  },
+  {
+    "code": "DNK",
+    "name": "Denmark",
+    "slug": "denmark",
+    "region": "Europe & Central Asia",
+    "income": "High income"
+  },
+  {
+    "code": "DJI",
+    "name": "Djibouti",
+    "slug": "djibouti",
+    "region": "Middle East & North Africa",
+    "income": "Lower middle income"
+  },
+  {
+    "code": "DMA",
+    "name": "Dominica",
+    "slug": "dominica",
+    "region": "Latin America & Caribbean",
+    "income": "Upper middle income"
+  },
+  {
+    "code": "DOM",
+    "name": "Dominican Republic",
+    "slug": "dominican-republic",
+    "region": "Latin America & Caribbean",
+    "income": "Upper middle income"
+  },
+  {
+    "code": "ECU",
+    "name": "Ecuador",
+    "slug": "ecuador",
+    "region": "Latin America & Caribbean",
+    "income": "Upper middle income"
+  },
+  {
+    "code": "EGY",
+    "name": "Egypt, Arab Rep.",
+    "slug": "egypt-arab-rep",
+    "region": "Middle East & North Africa",
+    "income": "Lower middle income"
+  },
+  {
+    "code": "SLV",
+    "name": "El Salvador",
+    "slug": "el-salvador",
+    "region": "Latin America & Caribbean",
+    "income": "Upper middle income"
+  },
+  {
+    "code": "GNQ",
+    "name": "Equatorial Guinea",
+    "slug": "equatorial-guinea",
+    "region": "Sub-Saharan Africa",
+    "income": "Upper middle income"
+  },
+  {
+    "code": "ERI",
+    "name": "Eritrea",
+    "slug": "eritrea",
+    "region": "Sub-Saharan Africa",
+    "income": "Low income"
+  },
+  {
+    "code": "EST",
+    "name": "Estonia",
+    "slug": "estonia",
+    "region": "Europe & Central Asia",
+    "income": "High income"
+  },
+  {
+    "code": "SWZ",
+    "name": "Eswatini",
+    "slug": "eswatini",
+    "region": "Sub-Saharan Africa",
+    "income": "Lower middle income"
+  },
+  {
+    "code": "ETH",
+    "name": "Ethiopia",
+    "slug": "ethiopia",
+    "region": "Sub-Saharan Africa",
+    "income": "Low income"
+  },
+  {
+    "code": "FRO",
+    "name": "Faroe Islands",
+    "slug": "faroe-islands",
+    "region": "Europe & Central Asia",
+    "income": "High income"
+  },
+  {
+    "code": "FJI",
+    "name": "Fiji",
+    "slug": "fiji",
+    "region": "East Asia & Pacific",
+    "income": "Upper middle income"
+  },
+  {
+    "code": "FIN",
+    "name": "Finland",
+    "slug": "finland",
+    "region": "Europe & Central Asia",
+    "income": "High income"
+  },
+  {
+    "code": "FRA",
+    "name": "France",
+    "slug": "france",
+    "region": "Europe & Central Asia",
+    "income": "High income"
+  },
+  {
+    "code": "PYF",
+    "name": "French Polynesia",
+    "slug": "french-polynesia",
+    "region": "East Asia & Pacific",
+    "income": "High income"
+  },
+  {
+    "code": "GAB",
+    "name": "Gabon",
+    "slug": "gabon",
+    "region": "Sub-Saharan Africa",
+    "income": "Upper middle income"
+  },
+  {
+    "code": "GMB",
+    "name": "Gambia, The",
+    "slug": "gambia-the",
+    "region": "Sub-Saharan Africa",
+    "income": "Low income"
+  },
+  {
+    "code": "GEO",
+    "name": "Georgia",
+    "slug": "georgia",
+    "region": "Europe & Central Asia",
+    "income": "Upper middle income"
+  },
+  {
+    "code": "DEU",
+    "name": "Germany",
+    "slug": "germany",
+    "region": "Europe & Central Asia",
+    "income": "High income"
+  },
+  {
+    "code": "GHA",
+    "name": "Ghana",
+    "slug": "ghana",
+    "region": "Sub-Saharan Africa",
+    "income": "Lower middle income"
+  },
+  {
+    "code": "GIB",
+    "name": "Gibraltar",
+    "slug": "gibraltar",
+    "region": "Europe & Central Asia",
+    "income": "High income"
+  },
+  {
+    "code": "GRC",
+    "name": "Greece",
+    "slug": "greece",
+    "region": "Europe & Central Asia",
+    "income": "High income"
+  },
+  {
+    "code": "GRL",
+    "name": "Greenland",
+    "slug": "greenland",
+    "region": "Europe & Central Asia",
+    "income": "High income"
+  },
+  {
+    "code": "GRD",
+    "name": "Grenada",
+    "slug": "grenada",
+    "region": "Latin America & Caribbean",
+    "income": "Upper middle income"
+  },
+  {
+    "code": "GUM",
+    "name": "Guam",
+    "slug": "guam",
+    "region": "East Asia & Pacific",
+    "income": "High income"
+  },
+  {
+    "code": "GTM",
+    "name": "Guatemala",
+    "slug": "guatemala",
+    "region": "Latin America & Caribbean",
+    "income": "Upper middle income"
+  },
+  {
+    "code": "GIN",
+    "name": "Guinea",
+    "slug": "guinea",
+    "region": "Sub-Saharan Africa",
+    "income": "Lower middle income"
+  },
+  {
+    "code": "GNB",
+    "name": "Guinea-Bissau",
+    "slug": "guinea-bissau",
+    "region": "Sub-Saharan Africa",
+    "income": "Low income"
+  },
+  {
+    "code": "GUY",
+    "name": "Guyana",
+    "slug": "guyana",
+    "region": "Latin America & Caribbean",
+    "income": "High income"
+  },
+  {
+    "code": "HTI",
+    "name": "Haiti",
+    "slug": "haiti",
+    "region": "Latin America & Caribbean",
+    "income": "Lower middle income"
+  },
+  {
+    "code": "HND",
+    "name": "Honduras",
+    "slug": "honduras",
+    "region": "Latin America & Caribbean",
+    "income": "Lower middle income"
+  },
+  {
+    "code": "HKG",
+    "name": "Hong Kong SAR, China",
+    "slug": "hong-kong-sar-china",
+    "region": "East Asia & Pacific",
+    "income": "High income"
+  },
+  {
+    "code": "HUN",
+    "name": "Hungary",
+    "slug": "hungary",
+    "region": "Europe & Central Asia",
+    "income": "High income"
+  },
+  {
+    "code": "ISL",
+    "name": "Iceland",
+    "slug": "iceland",
+    "region": "Europe & Central Asia",
+    "income": "High income"
+  },
+  {
+    "code": "IND",
+    "name": "India",
+    "slug": "india",
+    "region": "South Asia",
+    "income": "Lower middle income"
+  },
+  {
+    "code": "IDN",
+    "name": "Indonesia",
+    "slug": "indonesia",
+    "region": "East Asia & Pacific",
+    "income": "Upper middle income"
+  },
+  {
+    "code": "IRN",
+    "name": "Iran, Islamic Rep.",
+    "slug": "iran-islamic-rep",
+    "region": "Middle East & North Africa",
+    "income": "Upper middle income"
+  },
+  {
+    "code": "IRQ",
+    "name": "Iraq",
+    "slug": "iraq",
+    "region": "Middle East & North Africa",
+    "income": "Upper middle income"
+  },
+  {
+    "code": "IRL",
+    "name": "Ireland",
+    "slug": "ireland",
+    "region": "Europe & Central Asia",
+    "income": "High income"
+  },
+  {
+    "code": "IMN",
+    "name": "Isle of Man",
+    "slug": "isle-of-man",
+    "region": "Europe & Central Asia",
+    "income": "High income"
+  },
+  {
+    "code": "ISR",
+    "name": "Israel",
+    "slug": "israel",
+    "region": "Middle East & North Africa",
+    "income": "High income"
+  },
+  {
+    "code": "ITA",
+    "name": "Italy",
+    "slug": "italy",
+    "region": "Europe & Central Asia",
+    "income": "High income"
+  },
+  {
+    "code": "JAM",
+    "name": "Jamaica",
+    "slug": "jamaica",
+    "region": "Latin America & Caribbean",
+    "income": "Upper middle income"
+  },
+  {
+    "code": "JPN",
+    "name": "Japan",
+    "slug": "japan",
+    "region": "East Asia & Pacific",
+    "income": "High income"
+  },
+  {
+    "code": "JOR",
+    "name": "Jordan",
+    "slug": "jordan",
+    "region": "Middle East & North Africa",
+    "income": "Upper middle income"
+  },
+  {
+    "code": "KAZ",
+    "name": "Kazakhstan",
+    "slug": "kazakhstan",
+    "region": "Europe & Central Asia",
+    "income": "Upper middle income"
+  },
+  {
+    "code": "KEN",
+    "name": "Kenya",
+    "slug": "kenya",
+    "region": "Sub-Saharan Africa",
+    "income": "Lower middle income"
+  },
+  {
+    "code": "KIR",
+    "name": "Kiribati",
+    "slug": "kiribati",
+    "region": "East Asia & Pacific",
+    "income": "Lower middle income"
+  },
+  {
+    "code": "PRK",
+    "name": "Korea, Dem. People's Rep.",
+    "slug": "korea-dem-peoples-rep",
+    "region": "East Asia & Pacific",
+    "income": "Low income"
+  },
+  {
+    "code": "KOR",
+    "name": "Korea, Rep.",
+    "slug": "korea-rep",
+    "region": "East Asia & Pacific",
+    "income": "High income"
+  },
+  {
+    "code": "XKX",
+    "name": "Kosovo",
+    "slug": "kosovo",
+    "region": "Europe & Central Asia",
+    "income": "Upper middle income"
+  },
+  {
+    "code": "KWT",
+    "name": "Kuwait",
+    "slug": "kuwait",
+    "region": "Middle East & North Africa",
+    "income": "High income"
+  },
+  {
+    "code": "KGZ",
+    "name": "Kyrgyz Republic",
+    "slug": "kyrgyz-republic",
+    "region": "Europe & Central Asia",
+    "income": "Lower middle income"
+  },
+  {
+    "code": "LAO",
+    "name": "Lao PDR",
+    "slug": "lao-pdr",
+    "region": "East Asia & Pacific",
+    "income": "Lower middle income"
+  },
+  {
+    "code": "LVA",
+    "name": "Latvia",
+    "slug": "latvia",
+    "region": "Europe & Central Asia",
+    "income": "High income"
+  },
+  {
+    "code": "LBN",
+    "name": "Lebanon",
+    "slug": "lebanon",
+    "region": "Middle East & North Africa",
+    "income": "Lower middle income"
+  },
+  {
+    "code": "LSO",
+    "name": "Lesotho",
+    "slug": "lesotho",
+    "region": "Sub-Saharan Africa",
+    "income": "Lower middle income"
+  },
+  {
+    "code": "LBR",
+    "name": "Liberia",
+    "slug": "liberia",
+    "region": "Sub-Saharan Africa",
+    "income": "Low income"
+  },
+  {
+    "code": "LBY",
+    "name": "Libya",
+    "slug": "libya",
+    "region": "Middle East & North Africa",
+    "income": "Upper middle income"
+  },
+  {
+    "code": "LIE",
+    "name": "Liechtenstein",
+    "slug": "liechtenstein",
+    "region": "Europe & Central Asia",
+    "income": "High income"
+  },
+  {
+    "code": "LTU",
+    "name": "Lithuania",
+    "slug": "lithuania",
+    "region": "Europe & Central Asia",
+    "income": "High income"
+  },
+  {
+    "code": "LUX",
+    "name": "Luxembourg",
+    "slug": "luxembourg",
+    "region": "Europe & Central Asia",
+    "income": "High income"
+  },
+  {
+    "code": "MAC",
+    "name": "Macao SAR, China",
+    "slug": "macao-sar-china",
+    "region": "East Asia & Pacific",
+    "income": "High income"
+  },
+  {
+    "code": "MDG",
+    "name": "Madagascar",
+    "slug": "madagascar",
+    "region": "Sub-Saharan Africa",
+    "income": "Low income"
+  },
+  {
+    "code": "MWI",
+    "name": "Malawi",
+    "slug": "malawi",
+    "region": "Sub-Saharan Africa",
+    "income": "Low income"
+  },
+  {
+    "code": "MYS",
+    "name": "Malaysia",
+    "slug": "malaysia",
+    "region": "East Asia & Pacific",
+    "income": "Upper middle income"
+  },
+  {
+    "code": "MDV",
+    "name": "Maldives",
+    "slug": "maldives",
+    "region": "South Asia",
+    "income": "Upper middle income"
+  },
+  {
+    "code": "MLI",
+    "name": "Mali",
+    "slug": "mali",
+    "region": "Sub-Saharan Africa",
+    "income": "Low income"
+  },
+  {
+    "code": "MLT",
+    "name": "Malta",
+    "slug": "malta",
+    "region": "Middle East & North Africa",
+    "income": "High income"
+  },
+  {
+    "code": "MHL",
+    "name": "Marshall Islands",
+    "slug": "marshall-islands",
+    "region": "East Asia & Pacific",
+    "income": "Upper middle income"
+  },
+  {
+    "code": "MRT",
+    "name": "Mauritania",
+    "slug": "mauritania",
+    "region": "Sub-Saharan Africa",
+    "income": "Lower middle income"
+  },
+  {
+    "code": "MUS",
+    "name": "Mauritius",
+    "slug": "mauritius",
+    "region": "Sub-Saharan Africa",
+    "income": "Upper middle income"
+  },
+  {
+    "code": "MEX",
+    "name": "Mexico",
+    "slug": "mexico",
+    "region": "Latin America & Caribbean",
+    "income": "Upper middle income"
+  },
+  {
+    "code": "FSM",
+    "name": "Micronesia, Fed. Sts.",
+    "slug": "micronesia-fed-sts",
+    "region": "East Asia & Pacific",
+    "income": "Upper middle income"
+  },
+  {
+    "code": "MDA",
+    "name": "Moldova",
+    "slug": "moldova",
+    "region": "Europe & Central Asia",
+    "income": "Upper middle income"
+  },
+  {
+    "code": "MCO",
+    "name": "Monaco",
+    "slug": "monaco",
+    "region": "Europe & Central Asia",
+    "income": "High income"
+  },
+  {
+    "code": "MNG",
+    "name": "Mongolia",
+    "slug": "mongolia",
+    "region": "East Asia & Pacific",
+    "income": "Upper middle income"
+  },
+  {
+    "code": "MNE",
+    "name": "Montenegro",
+    "slug": "montenegro",
+    "region": "Europe & Central Asia",
+    "income": "Upper middle income"
+  },
+  {
+    "code": "MAR",
+    "name": "Morocco",
+    "slug": "morocco",
+    "region": "Middle East & North Africa",
+    "income": "Lower middle income"
+  },
+  {
+    "code": "MOZ",
+    "name": "Mozambique",
+    "slug": "mozambique",
+    "region": "Sub-Saharan Africa",
+    "income": "Low income"
+  },
+  {
+    "code": "MMR",
+    "name": "Myanmar",
+    "slug": "myanmar",
+    "region": "East Asia & Pacific",
+    "income": "Lower middle income"
+  },
+  {
+    "code": "NAM",
+    "name": "Namibia",
+    "slug": "namibia",
+    "region": "Sub-Saharan Africa",
+    "income": "Lower middle income"
+  },
+  {
+    "code": "NRU",
+    "name": "Naoero",
+    "slug": "naoero",
+    "region": "East Asia & Pacific",
+    "income": "High income"
+  },
+  {
+    "code": "NPL",
+    "name": "Nepal",
+    "slug": "nepal",
+    "region": "South Asia",
+    "income": "Lower middle income"
+  },
+  {
+    "code": "NLD",
+    "name": "Netherlands",
+    "slug": "netherlands",
+    "region": "Europe & Central Asia",
+    "income": "High income"
+  },
+  {
+    "code": "NCL",
+    "name": "New Caledonia",
+    "slug": "new-caledonia",
+    "region": "East Asia & Pacific",
+    "income": "High income"
+  },
+  {
+    "code": "NZL",
+    "name": "New Zealand",
+    "slug": "new-zealand",
+    "region": "East Asia & Pacific",
+    "income": "High income"
+  },
+  {
+    "code": "NIC",
+    "name": "Nicaragua",
+    "slug": "nicaragua",
+    "region": "Latin America & Caribbean",
+    "income": "Lower middle income"
+  },
+  {
+    "code": "NER",
+    "name": "Niger",
+    "slug": "niger",
+    "region": "Sub-Saharan Africa",
+    "income": "Low income"
+  },
+  {
+    "code": "NGA",
+    "name": "Nigeria",
+    "slug": "nigeria",
+    "region": "Sub-Saharan Africa",
+    "income": "Lower middle income"
+  },
+  {
+    "code": "MKD",
+    "name": "North Macedonia",
+    "slug": "north-macedonia",
+    "region": "Europe & Central Asia",
+    "income": "Upper middle income"
+  },
+  {
+    "code": "MNP",
+    "name": "Northern Mariana Islands",
+    "slug": "northern-mariana-islands",
+    "region": "East Asia & Pacific",
+    "income": "High income"
+  },
+  {
+    "code": "NOR",
+    "name": "Norway",
+    "slug": "norway",
+    "region": "Europe & Central Asia",
+    "income": "High income"
+  },
+  {
+    "code": "OMN",
+    "name": "Oman",
+    "slug": "oman",
+    "region": "Middle East & North Africa",
+    "income": "High income"
+  },
+  {
+    "code": "PAK",
+    "name": "Pakistan",
+    "slug": "pakistan",
+    "region": "Middle East & North Africa",
+    "income": "Lower middle income"
+  },
+  {
+    "code": "PLW",
+    "name": "Palau",
+    "slug": "palau",
+    "region": "East Asia & Pacific",
+    "income": "High income"
+  },
+  {
+    "code": "PAN",
+    "name": "Panama",
+    "slug": "panama",
+    "region": "Latin America & Caribbean",
+    "income": "High income"
+  },
+  {
+    "code": "PNG",
+    "name": "Papua New Guinea",
+    "slug": "papua-new-guinea",
+    "region": "East Asia & Pacific",
+    "income": "Lower middle income"
+  },
+  {
+    "code": "PRY",
+    "name": "Paraguay",
+    "slug": "paraguay",
+    "region": "Latin America & Caribbean",
+    "income": "Upper middle income"
+  },
+  {
+    "code": "PER",
+    "name": "Peru",
+    "slug": "peru",
+    "region": "Latin America & Caribbean",
+    "income": "Upper middle income"
+  },
+  {
+    "code": "PHL",
+    "name": "Philippines",
+    "slug": "philippines",
+    "region": "East Asia & Pacific",
+    "income": "Upper middle income"
+  },
+  {
+    "code": "POL",
+    "name": "Poland",
+    "slug": "poland",
+    "region": "Europe & Central Asia",
+    "income": "High income"
+  },
+  {
+    "code": "PRT",
+    "name": "Portugal",
+    "slug": "portugal",
+    "region": "Europe & Central Asia",
+    "income": "High income"
+  },
+  {
+    "code": "PRI",
+    "name": "Puerto Rico (US)",
+    "slug": "puerto-rico-us",
+    "region": "Latin America & Caribbean",
+    "income": "High income"
+  },
+  {
+    "code": "QAT",
+    "name": "Qatar",
+    "slug": "qatar",
+    "region": "Middle East & North Africa",
+    "income": "High income"
+  },
+  {
+    "code": "ROU",
+    "name": "Romania",
+    "slug": "romania",
+    "region": "Europe & Central Asia",
+    "income": "High income"
+  },
+  {
+    "code": "RUS",
+    "name": "Russian Federation",
+    "slug": "russian-federation",
+    "region": "Europe & Central Asia",
+    "income": "High income"
+  },
+  {
+    "code": "RWA",
+    "name": "Rwanda",
+    "slug": "rwanda",
+    "region": "Sub-Saharan Africa",
+    "income": "Low income"
+  },
+  {
+    "code": "WSM",
+    "name": "Samoa",
+    "slug": "samoa",
+    "region": "East Asia & Pacific",
+    "income": "Upper middle income"
+  },
+  {
+    "code": "SMR",
+    "name": "San Marino",
+    "slug": "san-marino",
+    "region": "Europe & Central Asia",
+    "income": "High income"
+  },
+  {
+    "code": "STP",
+    "name": "São Tomé and Principe",
+    "slug": "sao-tome-and-principe",
+    "region": "Sub-Saharan Africa",
+    "income": "Lower middle income"
+  },
+  {
+    "code": "SAU",
+    "name": "Saudi Arabia",
+    "slug": "saudi-arabia",
+    "region": "Middle East & North Africa",
+    "income": "High income"
+  },
+  {
+    "code": "SEN",
+    "name": "Senegal",
+    "slug": "senegal",
+    "region": "Sub-Saharan Africa",
+    "income": "Lower middle income"
+  },
+  {
+    "code": "SRB",
+    "name": "Serbia",
+    "slug": "serbia",
+    "region": "Europe & Central Asia",
+    "income": "Upper middle income"
+  },
+  {
+    "code": "SYC",
+    "name": "Seychelles",
+    "slug": "seychelles",
+    "region": "Sub-Saharan Africa",
+    "income": "High income"
+  },
+  {
+    "code": "SLE",
+    "name": "Sierra Leone",
+    "slug": "sierra-leone",
+    "region": "Sub-Saharan Africa",
+    "income": "Low income"
+  },
+  {
+    "code": "SGP",
+    "name": "Singapore",
+    "slug": "singapore",
+    "region": "East Asia & Pacific",
+    "income": "High income"
+  },
+  {
+    "code": "SXM",
+    "name": "Sint Maarten (Dutch part)",
+    "slug": "sint-maarten-dutch-part",
+    "region": "Latin America & Caribbean",
+    "income": "High income"
+  },
+  {
+    "code": "SVK",
+    "name": "Slovak Republic",
+    "slug": "slovak-republic",
+    "region": "Europe & Central Asia",
+    "income": "High income"
+  },
+  {
+    "code": "SVN",
+    "name": "Slovenia",
+    "slug": "slovenia",
+    "region": "Europe & Central Asia",
+    "income": "High income"
+  },
+  {
+    "code": "SLB",
+    "name": "Solomon Islands",
+    "slug": "solomon-islands",
+    "region": "East Asia & Pacific",
+    "income": "Lower middle income"
+  },
+  {
+    "code": "SOM",
+    "name": "Somalia, Fed. Rep.",
+    "slug": "somalia-fed-rep",
+    "region": "Sub-Saharan Africa",
+    "income": "Low income"
+  },
+  {
+    "code": "ZAF",
+    "name": "South Africa",
+    "slug": "south-africa",
+    "region": "Sub-Saharan Africa",
+    "income": "Upper middle income"
+  },
+  {
+    "code": "SSD",
+    "name": "South Sudan",
+    "slug": "south-sudan",
+    "region": "Sub-Saharan Africa",
+    "income": "Low income"
+  },
+  {
+    "code": "ESP",
+    "name": "Spain",
+    "slug": "spain",
+    "region": "Europe & Central Asia",
+    "income": "High income"
+  },
+  {
+    "code": "LKA",
+    "name": "Sri Lanka",
+    "slug": "sri-lanka",
+    "region": "South Asia",
+    "income": "Upper middle income"
+  },
+  {
+    "code": "KNA",
+    "name": "St. Kitts and Nevis",
+    "slug": "st-kitts-and-nevis",
+    "region": "Latin America & Caribbean",
+    "income": "High income"
+  },
+  {
+    "code": "LCA",
+    "name": "St. Lucia",
+    "slug": "st-lucia",
+    "region": "Latin America & Caribbean",
+    "income": "Upper middle income"
+  },
+  {
+    "code": "MAF",
+    "name": "St. Martin (French part)",
+    "slug": "st-martin-french-part",
+    "region": "Latin America & Caribbean",
+    "income": "High income"
+  },
+  {
+    "code": "VCT",
+    "name": "St. Vincent and the Grenadines",
+    "slug": "st-vincent-and-the-grenadines",
+    "region": "Latin America & Caribbean",
+    "income": "Upper middle income"
+  },
+  {
+    "code": "SDN",
+    "name": "Sudan",
+    "slug": "sudan",
+    "region": "Sub-Saharan Africa",
+    "income": "Low income"
+  },
+  {
+    "code": "SUR",
+    "name": "Suriname",
+    "slug": "suriname",
+    "region": "Latin America & Caribbean",
+    "income": "Upper middle income"
+  },
+  {
+    "code": "SWE",
+    "name": "Sweden",
+    "slug": "sweden",
+    "region": "Europe & Central Asia",
+    "income": "High income"
+  },
+  {
+    "code": "CHE",
+    "name": "Switzerland",
+    "slug": "switzerland",
+    "region": "Europe & Central Asia",
+    "income": "High income"
+  },
+  {
+    "code": "SYR",
+    "name": "Syrian Arab Republic",
+    "slug": "syrian-arab-republic",
+    "region": "Middle East & North Africa",
+    "income": "Low income"
+  },
+  {
+    "code": "TJK",
+    "name": "Tajikistan",
+    "slug": "tajikistan",
+    "region": "Europe & Central Asia",
+    "income": "Lower middle income"
+  },
+  {
+    "code": "TZA",
+    "name": "Tanzania",
+    "slug": "tanzania",
+    "region": "Sub-Saharan Africa",
+    "income": "Lower middle income"
+  },
+  {
+    "code": "THA",
+    "name": "Thailand",
+    "slug": "thailand",
+    "region": "East Asia & Pacific",
+    "income": "Upper middle income"
+  },
+  {
+    "code": "TLS",
+    "name": "Timor-Leste",
+    "slug": "timor-leste",
+    "region": "East Asia & Pacific",
+    "income": "Lower middle income"
+  },
+  {
+    "code": "TGO",
+    "name": "Togo",
+    "slug": "togo",
+    "region": "Sub-Saharan Africa",
+    "income": "Lower middle income"
+  },
+  {
+    "code": "TON",
+    "name": "Tonga",
+    "slug": "tonga",
+    "region": "East Asia & Pacific",
+    "income": "Upper middle income"
+  },
+  {
+    "code": "TTO",
+    "name": "Trinidad and Tobago",
+    "slug": "trinidad-and-tobago",
+    "region": "Latin America & Caribbean",
+    "income": "High income"
+  },
+  {
+    "code": "TUN",
+    "name": "Tunisia",
+    "slug": "tunisia",
+    "region": "Middle East & North Africa",
+    "income": "Lower middle income"
+  },
+  {
+    "code": "TUR",
+    "name": "Türkiye",
+    "slug": "turkiye",
+    "region": "Europe & Central Asia",
+    "income": "Upper middle income"
+  },
+  {
+    "code": "TKM",
+    "name": "Turkmenistan",
+    "slug": "turkmenistan",
+    "region": "Europe & Central Asia",
+    "income": "Upper middle income"
+  },
+  {
+    "code": "TCA",
+    "name": "Turks and Caicos Islands",
+    "slug": "turks-and-caicos-islands",
+    "region": "Latin America & Caribbean",
+    "income": "High income"
+  },
+  {
+    "code": "TUV",
+    "name": "Tuvalu",
+    "slug": "tuvalu",
+    "region": "East Asia & Pacific",
+    "income": "Upper middle income"
+  },
+  {
+    "code": "UGA",
+    "name": "Uganda",
+    "slug": "uganda",
+    "region": "Sub-Saharan Africa",
+    "income": "Low income"
+  },
+  {
+    "code": "UKR",
+    "name": "Ukraine",
+    "slug": "ukraine",
+    "region": "Europe & Central Asia",
+    "income": "Upper middle income"
+  },
+  {
+    "code": "ARE",
+    "name": "United Arab Emirates",
+    "slug": "united-arab-emirates",
+    "region": "Middle East & North Africa",
+    "income": "High income"
+  },
+  {
+    "code": "GBR",
+    "name": "United Kingdom",
+    "slug": "united-kingdom",
+    "region": "Europe & Central Asia",
+    "income": "High income"
+  },
+  {
+    "code": "USA",
+    "name": "United States",
+    "slug": "united-states",
+    "region": "North America",
+    "income": "High income"
+  },
+  {
+    "code": "URY",
+    "name": "Uruguay",
+    "slug": "uruguay",
+    "region": "Latin America & Caribbean",
+    "income": "High income"
+  },
+  {
+    "code": "UZB",
+    "name": "Uzbekistan",
+    "slug": "uzbekistan",
+    "region": "Europe & Central Asia",
+    "income": "Lower middle income"
+  },
+  {
+    "code": "VUT",
+    "name": "Vanuatu",
+    "slug": "vanuatu",
+    "region": "East Asia & Pacific",
+    "income": "Lower middle income"
+  },
+  {
+    "code": "VEN",
+    "name": "Venezuela, RB",
+    "slug": "venezuela-rb",
+    "region": "Latin America & Caribbean",
+    "income": "Lower middle income"
+  },
+  {
+    "code": "VNM",
+    "name": "Viet Nam",
+    "slug": "viet-nam",
+    "region": "East Asia & Pacific",
+    "income": "Upper middle income"
+  },
+  {
+    "code": "VIR",
+    "name": "Virgin Islands (US)",
+    "slug": "virgin-islands-us",
+    "region": "Latin America & Caribbean",
+    "income": "High income"
+  },
+  {
+    "code": "PSE",
+    "name": "West Bank and Gaza",
+    "slug": "west-bank-and-gaza",
+    "region": "Middle East & North Africa",
+    "income": "Lower middle income"
+  },
+  {
+    "code": "YEM",
+    "name": "Yemen, Rep.",
+    "slug": "yemen-rep",
+    "region": "Middle East & North Africa",
+    "income": "Low income"
+  },
+  {
+    "code": "ZMB",
+    "name": "Zambia",
+    "slug": "zambia",
+    "region": "Sub-Saharan Africa",
+    "income": "Lower middle income"
+  },
+  {
+    "code": "ZWE",
+    "name": "Zimbabwe",
+    "slug": "zimbabwe",
+    "region": "Sub-Saharan Africa",
+    "income": "Lower middle income"
+  }
+]

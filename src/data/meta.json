@@ -1,0 +1,16 @@
+{
+  "title": "World Data Atlas",
+  "tagline": "A clear, local-first atlas of country data.",
+  "generatedAt": "2026-12-17T11:17:49.740Z",
+  "source": "World Bank, World Development Indicators",
+  "sourceUrl": "https://data.worldbank.org/",
+  "sourceUpdated": "2026-12-16",
+  "license": "World Bank Open Data, generally CC BY 4.0; some series have third-party terms.",
+  "licenseUrl": "https://www.worldbank.org/en/about/legal/terms-of-use-for-datasets",
+  "yearStart": 2014,
+  "yearEnd": 2027,
+  "countryCount": 217,
+  "indicatorCount": 50,
+  "observationCount": 109615,
+  "notes": "Values are shown as published by the World Bank. Missing values are not zero. Country coverage and data years differ by indicator. Charts use yearly series from 2014 onward; the latest available value may be older."
+}

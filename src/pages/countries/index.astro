@@ -1,0 +1,38 @@
+---
+import BaseLayout from "../../layouts/BaseLayout.astro";
+import Breadcrumbs from "../../components/Breadcrumbs.astro";
+import CountryDirectory from "../../components/CountryDirectory.astro";
+import { site } from "../../lib/site";
+import { countries, meta } from "../../lib/data";
+
+const schema = {
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  name: "Countries",
+  description: `Browse ${meta.countryCount} country profiles with population, economy, health, education, environment and connectivity data from the World Bank.`,
+  url: `${site.url}/countries/`,
+  isPartOf: { "@type": "WebSite", name: site.name, url: site.url }
+};
+---
+<BaseLayout title="Countries" description={`Browse ${meta.countryCount} country profiles with sourced data on population, economy, health, education, environment and connectivity.`} schema={schema}>
+  <section class="page-head">
+    <div class="container">
+      <Breadcrumbs items={[{ href: "/", label: "Home" }, { label: "Countries" }]} />
+      <p class="eyebrow">Country profiles</p>
+      <h1>{meta.countryCount} countries, one clear profile each.</h1>
+      <p class="lede">
+        Search by name or filter by region. Each profile shows the latest available values, recent trends and the full
+        set of indicators for that country — with the year attached to every number.
+      </p>
+    </div>
+  </section>
+  <section class="section-tight">
+    <div class="container">
+      <CountryDirectory countries={countries} />
+      <p class="tiny" style="margin-top: 1rem;">
+        The population column uses each country's latest available value. Some countries have older data than others;
+        open a profile to see the exact year.
+      </p>
+    </div>
+  </section>
+</BaseLayout>

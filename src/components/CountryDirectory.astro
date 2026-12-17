@@ -1,0 +1,96 @@
+---
+import type { Country } from "../lib/data";
+import { getLatest } from "../lib/data";
+import { formatNumber } from "../lib/format";
+
+interface Props { countries: Country[] }
+const { countries } = Astro.props;
+const regions = [...new Set(countries.map(country => country.region))].sort();
+const populationCode = "SP.POP.TOTL";
+const rows = [...countries].sort((a, b) => a.name.localeCompare(b.name));
+---
+<div class="toolbar" data-country-toolbar>
+  <div class="field field-grow">
+    <label for="country-filter">Search countries</label>
+    <input id="country-filter" type="search" placeholder="Name, region or code…" autocomplete="off" data-country-filter />
+  </div>
+  <div class="field">
+    <label for="country-region">Region</label>
+    <select id="country-region" data-country-region>
+      <option value="">All regions</option>
+      {regions.map(region => <option value={region}>{region}</option>)}
+    </select>
+  </div>
+  <div class="field">
+    <label for="country-sort">Sort by</label>
+    <select id="country-sort" data-country-sort>
+      <option value="name">Name A–Z</option>
+      <option value="population-desc">Population, high to low</option>
+      <option value="population-asc">Population, low to high</option>
+    </select>
+  </div>
+  <div class="filter-count" aria-live="polite" data-country-count>{rows.length} countries</div>
+</div>
+<ul class="country-list" data-country-list style="margin-top: 1rem;">
+  {rows.map(country => {
+    const point = getLatest(populationCode, country.code);
+    return (
+      <li
+        data-country-row
+        data-search={`${country.name} ${country.region} ${country.income} ${country.code}`.toLowerCase()}
+        data-name={country.name.toLowerCase()}
+        data-region={country.region}
+        data-population={point?.[1] ?? 0}
+      >
+        <a href={`/countries/${country.slug}/`}>
+          <span>
+            <span class="name">{country.name}</span>
+            <span class="region">{country.region} · {country.income}</span>
+          </span>
+          <span class="value">{point ? formatNumber(point[1], 0, true) : "—"}</span>
+        </a>
+      </li>
+    );
+  })}
+</ul>
+<p class="empty-state" data-country-empty hidden>No countries match those filters.</p>
+<script>
+  const toolbar = document.querySelector<HTMLElement>("[data-country-toolbar]");
+  const list = document.querySelector<HTMLElement>("[data-country-list]");
+  if (toolbar && list) {
+    const input = toolbar.querySelector<HTMLInputElement>("[data-country-filter]");
+    const region = toolbar.querySelector<HTMLSelectElement>("[data-country-region]");
+    const sort = toolbar.querySelector<HTMLSelectElement>("[data-country-sort]");
+    const count = toolbar.querySelector<HTMLElement>("[data-country-count]");
+    const empty = document.querySelector<HTMLElement>("[data-country-empty]");
+    const rows = Array.from(list.querySelectorAll<HTMLElement>("[data-country-row]"));
+    const apply = () => {
+      const query = (input?.value ?? "").trim().toLowerCase();
+      const selectedRegion = region?.value ?? "";
+      let visible = 0;
+      for (const row of rows) {
+        const matchesQuery = !query || (row.dataset.search ?? "").includes(query);
+        const matchesRegion = !selectedRegion || row.dataset.region === selectedRegion;
+        const show = matchesQuery && matchesRegion;
+        row.hidden = !show;
+        if (show) visible++;
+      }
+      if (count) count.textContent = `${visible} ${visible === 1 ? "country" : "countries"}`;
+      if (empty) empty.hidden = visible !== 0;
+    };
+    const applySort = () => {
+      const mode = sort?.value ?? "name";
+      const sorted = [...rows].sort((a, b) => {
+        if (mode === "population-desc") return Number(b.dataset.population ?? 0) - Number(a.dataset.population ?? 0);
+        if (mode === "population-asc") return Number(a.dataset.population ?? 0) - Number(b.dataset.population ?? 0);
+        return (a.dataset.name ?? "").localeCompare(b.dataset.name ?? "");
+      });
+      list.append(...sorted);
+      apply();
+    };
+    input?.addEventListener("input", apply);
+    region?.addEventListener("change", apply);
+    sort?.addEventListener("change", applySort);
+    applySort();
+  }
+</script>

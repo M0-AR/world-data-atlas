@@ -1,0 +1,43 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import Breadcrumbs from "../components/Breadcrumbs.astro";
+import CompareTool from "../components/CompareTool.astro";
+import { site } from "../lib/site";
+import { countries, indicators } from "../lib/data";
+
+const sortedCountries = [...countries].sort((a, b) => a.name.localeCompare(b.name));
+const initialA = sortedCountries.find(country => country.slug === "united-states")?.slug ?? sortedCountries[0].slug;
+const initialB = sortedCountries.find(country => country.slug === "china")?.slug ?? sortedCountries[1]?.slug ?? sortedCountries[0].slug;
+
+const description = "Compare two countries across 50 population, economy, health, education, environment and connectivity indicators, with years and differences shown.";
+const schema = {
+  "@context": "https://schema.org",
+  "@type": "WebPage",
+  name: `Compare countries — ${site.name}`,
+  description,
+  url: `${site.url}/compare/`,
+  isPartOf: { "@type": "WebSite", name: site.name, url: site.url }
+};
+---
+<BaseLayout title="Compare countries" description={description} schema={schema}>
+  <section class="page-head">
+    <div class="container">
+      <Breadcrumbs items={[{ href: "/", label: "Home" }, { label: "Compare" }]} />
+      <p class="eyebrow">Side by side</p>
+      <h1>Compare two countries.</h1>
+      <p class="lede">
+        Pick any two countries to see their latest values across all {indicators.length} indicators. Years and gaps
+        stay visible, so you can see what is comparable and what is not.
+      </p>
+    </div>
+  </section>
+  <section class="section-tight">
+    <div class="container">
+      <CompareTool countries={sortedCountries} initialA={initialA} initialB={initialB} />
+      <div class="note" style="margin-top: 1.2rem;">
+        <p class="small" style="margin-bottom: 0.4rem;"><strong>How to read the difference column.</strong> The difference is country B minus country A, using each country's latest available value. If the year differs, the gap is still shown, with both years visible in the table.</p>
+        <p class="tiny" style="margin: 0;">Values are not adjusted for inflation, population size or purchasing power unless the indicator name says so. The comparison is descriptive, not a ranking of better or worse.</p>
+      </div>
+    </div>
+  </section>
+</BaseLayout>

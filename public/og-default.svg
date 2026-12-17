@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="#f5f3ec"/>
+  <rect x="0" y="0" width="1200" height="12" fill="#0b6759"/>
+  <g transform="translate(88 104)">
+    <rect width="70" height="70" rx="17" fill="#0b6759"/>
+    <g fill="none" stroke="#fffdf8" stroke-width="3.2" stroke-linecap="round">
+      <circle cx="35" cy="35" r="21"/>
+      <path d="M14 35h42M35 14c5.5 5.7 8.3 12.6 8.3 21s-2.8 15.3-8.3 21c-5.5-5.7-8.3-12.6-8.3-21s2.8-15.3 8.3-21Z"/>
+    </g>
+    <text x="94" y="34" font-family="Georgia, 'Times New Roman', serif" font-size="34" font-weight="600" fill="#17211b">World Data Atlas</text>
+    <text x="94" y="66" font-family="Helvetica, Arial, sans-serif" font-size="19" fill="#59665e" letter-spacing="1.2">COUNTRY DATA, SOURCED</text>
+  </g>
+  <text x="88" y="330" font-family="Georgia, 'Times New Roman', serif" font-size="74" font-weight="600" fill="#17211b" letter-spacing="-1.5">The world, in context.</text>
+  <text x="88" y="392" font-family="Helvetica, Arial, sans-serif" font-size="26" fill="#59665e">217 countries. 50 indicators. One clear source.</text>
+  <g transform="translate(88 466)">
+    <rect width="270" height="58" rx="12" fill="#dcefe9"/>
+    <text x="135" y="37" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="20" font-weight="700" fill="#0b6759">Population · Economy · Health</text>
+  </g>
+  <g transform="translate(374 466)">
+    <rect width="298" height="58" rx="12" fill="#eeece3"/>
+    <text x="149" y="37" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="20" font-weight="700" fill="#59665e">Education · Environment · Connectivity</text>
+  </g>
+  <circle cx="1060" cy="490" r="170" fill="none" stroke="#0b6759" stroke-width="1.5" opacity="0.35"/>
+  <circle cx="1060" cy="490" r="118" fill="none" stroke="#0b6759" stroke-width="1.5" opacity="0.25"/>
+  <path d="M890 490h340M1060 320c36 38 54 85 54 170s-18 132-54 170c-36-38-54-85-54-170s18-132 54-170Z" fill="none" stroke="#0b6759" stroke-width="1.5" opacity="0.3"/>
+</svg>

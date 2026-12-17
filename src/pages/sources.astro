@@ -1,0 +1,145 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import Breadcrumbs from "../components/Breadcrumbs.astro";
+import { site } from "../lib/site";
+import { categories, indicators, meta } from "../lib/data";
+import { formatDate, formatNumber } from "../lib/format";
+
+const minCoverage = Math.min(...indicators.map(indicator => indicator.coveragePct));
+const maxLatestYear = Math.max(...indicators.map(indicator => indicator.maxYear ?? 0));
+const description = "Where World Data Atlas data comes from, how aggregates are calculated, what the license allows, and how to cite the dataset.";
+const schema = {
+  "@context": "https://schema.org",
+  "@type": "Dataset",
+  name: `${site.name} dataset`,
+  description: site.description,
+  url: `${site.url}/sources/`,
+  creator: { "@type": "Organization", name: "World Bank", url: "https://www.worldbank.org/" },
+  isBasedOn: "https://datacatalog.worldbank.org/dataset/world-development-indicators",
+  license: "https://creativecommons.org/licenses/by/4.0/",
+  spatialCoverage: { "@type": "Place", name: `${meta.countryCount} countries and territories` },
+  temporalCoverage: `${meta.yearStart}/${maxLatestYear}`,
+  dateModified: meta.sourceUpdated,
+  variableMeasured: categories.map(category => ({ "@type": "DefinedTerm", name: category.name })),
+  distribution: [
+    { "@type": "DataDownload", encodingFormat: "application/json", contentUrl: `${site.url}/data/world-data-atlas.json` },
+    { "@type": "DataDownload", encodingFormat: "text/csv", contentUrl: `${site.url}/data/latest.csv` },
+    { "@type": "DataDownload", encodingFormat: "application/json", contentUrl: `${site.url}/datapackage.json` }
+  ]
+};
+---
+<BaseLayout title="Sources & methods" description={description} schema={schema}>
+  <section class="page-head">
+    <div class="container">
+      <Breadcrumbs items={[{ href: "/", label: "Home" }, { label: "Sources & methods" }]} />
+      <p class="eyebrow">Transparency</p>
+      <h1>Where the numbers come from.</h1>
+      <p class="lede">
+        One source, a small set of indicators, and a method you can inspect. This page explains the data, the
+        calculations, the license and the limits.
+      </p>
+    </div>
+  </section>
+  <section class="section-tight">
+    <div class="container prose">
+      <h2 id="source">Source</h2>
+      <p>
+        Every country series in this atlas comes from the World Bank's
+        <a href="https://datacatalog.worldbank.org/dataset/world-development-indicators" rel="noopener">World Development Indicators</a>
+        (WDI), downloaded in bulk from the <a href={meta.sourceUrl} rel="noopener">World Bank Data API</a>.
+        WDI compiles official national statistics and international estimates from many agencies; the indicator
+        code on each page is the World Bank's code, so you can trace it directly.
+      </p>
+      <p>
+        The dataset snapshot was generated on {formatDate(meta.generatedAt)}. The source metadata reported a last update of
+        {formatDate(meta.sourceUpdated)}. World Bank figures are often revised, so a value you see here may differ from a
+        later WDI release or from a national statistical office.
+      </p>
+      <p>
+        This is an independent project and is not affiliated with, endorsed by, or sponsored by the World Bank or any
+        other data provider.
+      </p>
+
+      <h2 id="methodology">How the data is compiled</h2>
+      <ul>
+        <li><strong>Countries:</strong> {meta.countryCount} economies and territories with WDI country metadata. Regional and income groups are World Bank classifications.</li>
+        <li><strong>Indicators:</strong> {meta.indicatorCount} indicators across {categories.length} themes, chosen for usefulness and strong country coverage.</li>
+        <li><strong>Yearly series:</strong> observations from {meta.yearStart} onward, stored as year–value pairs. Older observations are not included in trend charts or CSVs.</li>
+        <li><strong>Latest values:</strong> the most recent available observation for each country and indicator. If a country has no value from {meta.yearStart} onward, the latest older value is used, and its year is shown.</li>
+        <li><strong>Missing values:</strong> left missing. They are never converted to zero. A dash means no usable observation was found.</li>
+      </ul>
+      <p>
+        The current snapshot contains {formatNumber(meta.observationCount)} yearly observations and
+        {formatNumber(indicators.reduce((total, indicator) => total + indicator.coverage, 0))} latest country values.
+        Coverage is the share of countries with at least one latest value; it ranges from {minCoverage.toFixed(1)}% to 100% across the
+        {meta.indicatorCount} indicators.
+      </p>
+
+      <h2 id="aggregates">Aggregates and rankings</h2>
+      <p>
+        World figures on this site are calculated from the selected countries, not copied from official World Bank
+        aggregates. The method depends on the indicator:
+      </p>
+      <ul>
+        <li><strong>Sum:</strong> for totals such as population and GDP, we add the latest values of reporting countries.</li>
+        <li><strong>Population-weighted average:</strong> for rates such as life expectancy and internet use, we weight each country by its population. World trend values use that year's population where available.</li>
+        <li><strong>Median:</strong> for indicators where a simple average would be misleading, we show the middle country value. Rankings and the “highest” and “lowest” figures are also based on country values.</li>
+      </ul>
+      <p>
+        Rankings use each country's latest available value. Because years differ, a ranking is a comparison of the most
+        recent reported data, not a snapshot of a single calendar year. A high or low rank is descriptive; it does not
+        mean the value is good or bad.
+      </p>
+      <p>
+        The world population clock is a projection, not a census. It applies the latest world population and annual
+        growth rate to the moment you open the page. It is paused automatically when your device requests reduced
+        motion, and you can pause it at any time.
+      </p>
+
+      <h2 id="coverage">Coverage and limits</h2>
+      <p>
+        All {meta.indicatorCount} indicators cover at least {minCoverage.toFixed(1)}% of the {meta.countryCount} countries. That is stronger
+        than many larger data portals, but it does not mean every country has recent data. Small states and territories
+        are more likely to have gaps, and some indicators are published with a two- or three-year lag.
+      </p>
+      <ul>
+        <li>Values are not adjusted for inflation or purchasing power unless the indicator definition says so.</li>
+        <li>Country borders, names and classifications do not express any opinion about legal status.</li>
+        <li>World Bank estimates can change when agencies revise their methods or back-cast new data.</li>
+        <li>Indicator definitions on this site are short summaries. Follow the World Bank code and metadata link for the full definition and footnotes.</li>
+      </ul>
+
+      <h2 id="license">License and attribution</h2>
+      <p>
+        World Bank WDI data is generally published under the
+        <a href="https://creativecommons.org/licenses/by/4.0/" rel="noopener">Creative Commons Attribution 4.0 International license (CC BY 4.0)</a>.
+        The World Bank's <a href={site.licenseUrl} rel="noopener">terms of use for datasets</a> govern the source data and may
+        include exceptions for specific indicators or third-party content.
+      </p>
+      <p>When reusing this dataset, please attribute it clearly. A suitable citation is:</p>
+      <div class="callout">
+        <p class="small" style="margin: 0;">
+          World Data Atlas ({meta.generatedAt.slice(0, 4)}). Country data from the World Bank, World Development Indicators,
+          accessed {formatDate(meta.sourceUpdated)}. Licensed under CC BY 4.0.
+        </p>
+      </div>
+      <p>
+        The site's code and original text are separate from the source data. The data is provided as-is, without
+        warranty. If you find an error, please check the original WDI record first, then
+        {site.githubUrl ? <a href={site.githubUrl} rel="noopener">open an issue</a> : <a href="https://github.com/" rel="noopener">open an issue</a>} if the problem is in this site's
+        processing.
+      </p>
+
+      <h2 id="privacy">Privacy</h2>
+      <p>
+        This is a static site. There are no analytics scripts, cookies, advertising pixels, third-party embeds or
+        server-side user accounts. Page assets are served from the same origin, and the only outbound requests are links
+        you choose to follow. The header search loads a local JSON file once and keeps it in memory.
+      </p>
+      <p class="tiny" style="margin-top: 2rem;">
+        Dataset generated {formatDate(meta.generatedAt)} · {meta.indicatorCount} indicators · {meta.countryCount} countries ·
+        {formatNumber(meta.observationCount)} yearly observations.
+      </p>
+    </div>
+  </section>
+</BaseLayout>

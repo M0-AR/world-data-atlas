@@ -1,0 +1,24 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+---
+<BaseLayout title="Page not found" description="The page you were looking for is not here." noindex>
+  <section class="section">
+    <div class="container" style="max-width: 720px;">
+      <p class="eyebrow">Error 404</p>
+      <h1>That page is not in the atlas.</h1>
+      <p class="lede">
+        The address may have changed, or the page may never have existed. Try the country and indicator directories,
+        or search for what you need.
+      </p>
+      <div class="hero-actions">
+        <a class="button" href="/">Go to the home page</a>
+        <a class="button button-secondary" href="/search/">Search the site</a>
+      </div>
+      <div class="grid-3" style="margin-top: 2rem;">
+        <a class="card card-link" href="/countries/"><h3>Countries</h3><p class="small muted" style="margin: 0;">217 country profiles.</p></a>
+        <a class="card card-link" href="/indicators/"><h3>Indicators</h3><p class="small muted" style="margin: 0;">50 sourced indicators.</p></a>
+        <a class="card card-link" href="/sources/"><h3>Sources</h3><p class="small muted" style="margin: 0;">Methods and license.</p></a>
+      </div>
+    </div>
+  </section>
+</BaseLayout>
