@@ -1,0 +1,2001 @@
+﻿indicator_code,indicator_name,unit,country_code,country_name,country_slug,year,value
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,AFG,Afghanistan,afghanistan,2014,35.9811583111996
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,AFG,Afghanistan,afghanistan,2015,36.4857340459184
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,AFG,Afghanistan,afghanistan,2016,36.8725270986265
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,AFG,Afghanistan,afghanistan,2017,37.0667978834846
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,AFG,Afghanistan,afghanistan,2018,40.8384893577725
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,AFG,Afghanistan,afghanistan,2019,34.7952135471867
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,AFG,Afghanistan,afghanistan,2020,34.1641257733592
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,AFG,Afghanistan,afghanistan,2021,39.7388328758413
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,AFG,Afghanistan,afghanistan,2022,40.2067792804569
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,AFG,Afghanistan,afghanistan,2023,37.9483109911724
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,ALB,Albania,albania,2014,16.6949201821752
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,ALB,Albania,albania,2015,18.6786335737453
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,ALB,Albania,albania,2016,16.5118382060405
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,ALB,Albania,albania,2017,17.2674048084392
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,ALB,Albania,albania,2018,17.9552347660824
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,ALB,Albania,albania,2019,17.2950261740093
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,ALB,Albania,albania,2020,15.7141751458801
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,ALB,Albania,albania,2021,15.8337516349214
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,ALB,Albania,albania,2022,16.4538233724819
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,ALB,Albania,albania,2023,15.5141032036885
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,DZA,Algeria,algeria,2014,16.1165663291136
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,DZA,Algeria,algeria,2015,16.0318389714709
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,DZA,Algeria,algeria,2016,16.7302943332799
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,DZA,Algeria,algeria,2017,15.3884102993683
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,DZA,Algeria,algeria,2018,16.0599697647705
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,DZA,Algeria,algeria,2019,16.0043837868398
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,DZA,Algeria,algeria,2020,15.3457911307566
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,DZA,Algeria,algeria,2021,16.8669275134746
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,DZA,Algeria,algeria,2022,19.1821741766237
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,DZA,Algeria,algeria,2023,16.5394687279881
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,ASM,American Samoa,american-samoa,2014,4.29679944206415
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,ASM,American Samoa,american-samoa,2015,4.80346129180255
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,ASM,American Samoa,american-samoa,2016,4.36966847130404
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,ASM,American Samoa,american-samoa,2017,4.41481834826019
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,ASM,American Samoa,american-samoa,2018,4.21045281260761
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,ASM,American Samoa,american-samoa,2019,4.39741986831472
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,ASM,American Samoa,american-samoa,2020,4.16338006013942
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,ASM,American Samoa,american-samoa,2021,3.44788729126219
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,ASM,American Samoa,american-samoa,2022,4.93764089552049
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,ASM,American Samoa,american-samoa,2023,4.32593683167305
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,AND,Andorra,andorra,2014,8.8843864780387
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,AND,Andorra,andorra,2015,10.5752672419823
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,AND,Andorra,andorra,2016,8.29214112193156
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,AND,Andorra,andorra,2017,9.76834551376592
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,AND,Andorra,andorra,2018,9.37766491513792
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,AND,Andorra,andorra,2019,9.16802805222713
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,AND,Andorra,andorra,2020,8.50701783669627
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,AND,Andorra,andorra,2021,9.25302038744399
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,AND,Andorra,andorra,2022,11.4677282320292
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,AND,Andorra,andorra,2023,8.88302187970813
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,AGO,Angola,angola,2014,19.3563913804903
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,AGO,Angola,angola,2015,21.2324508850665
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,AGO,Angola,angola,2016,20.9967960289148
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,AGO,Angola,angola,2017,18.2261589534262
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,AGO,Angola,angola,2018,19.9275654157599
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,AGO,Angola,angola,2019,22.1743439472758
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,AGO,Angola,angola,2020,19.5706484135285
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,AGO,Angola,angola,2021,18.4908414693325
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,AGO,Angola,angola,2022,22.5172239045117
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,AGO,Angola,angola,2023,19.9075690536367
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,ATG,Antigua and Barbuda,antigua-and-barbuda,2014,7.35833432193136
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,ATG,Antigua and Barbuda,antigua-and-barbuda,2015,9.93555627724521
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,ATG,Antigua and Barbuda,antigua-and-barbuda,2016,9.32751354768073
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,ATG,Antigua and Barbuda,antigua-and-barbuda,2017,9.4074769261878
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,ATG,Antigua and Barbuda,antigua-and-barbuda,2018,8.77740530406974
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,ATG,Antigua and Barbuda,antigua-and-barbuda,2019,8.34453999917169
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,ATG,Antigua and Barbuda,antigua-and-barbuda,2020,8.63405896462972
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,ATG,Antigua and Barbuda,antigua-and-barbuda,2021,9.34508100191775
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,ATG,Antigua and Barbuda,antigua-and-barbuda,2022,7.94265413166136
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,ATG,Antigua and Barbuda,antigua-and-barbuda,2023,8.4161129524253
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,ARG,Argentina,argentina,2014,13.534008457628
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,ARG,Argentina,argentina,2015,13.8006524258903
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,ARG,Argentina,argentina,2016,14.1434158723716
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,ARG,Argentina,argentina,2017,13.2987334804339
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,ARG,Argentina,argentina,2018,13.5371363799976
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,ARG,Argentina,argentina,2019,14.7246348007331
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,ARG,Argentina,argentina,2020,16.0292286761716
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,ARG,Argentina,argentina,2021,13.9190749120157
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,ARG,Argentina,argentina,2022,15.8656062718096
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,ARG,Argentina,argentina,2023,14.3465949932455
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,ARM,Armenia,armenia,2014,28.478768503414
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,ARM,Armenia,armenia,2015,28.2872611000725
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,ARM,Armenia,armenia,2016,25.352291625061
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,ARM,Armenia,armenia,2017,27.1407235472997
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,ARM,Armenia,armenia,2018,27.6903289992915
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,ARM,Armenia,armenia,2019,29.3192994071172
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,ARM,Armenia,armenia,2020,27.1586984360582
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,ARM,Armenia,armenia,2021,30.5313936417254
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,ARM,Armenia,armenia,2022,29.3633535061781
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,ARM,Armenia,armenia,2023,28.5532304553511
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,AUS,Australia,australia,2014,6.04064376240177
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,AUS,Australia,australia,2015,5.89199209300085
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,AUS,Australia,australia,2016,5.82493790294975
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,AUS,Australia,australia,2017,5.82431330571029
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,AUS,Australia,australia,2018,6.05401225103758
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,AUS,Australia,australia,2019,9.32733932375095
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,AUS,Australia,australia,2020,6.81304835611171
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,AUS,Australia,australia,2021,5.4818683964456
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,AUS,Australia,australia,2022,5.30273651659332
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,AUS,Australia,australia,2023,6.41473930057816
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,AUT,Austria,austria,2014,13.6682418765719
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,AUT,Austria,austria,2015,13.4993565061975
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,AUT,Austria,austria,2016,12.7813357929748
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,AUT,Austria,austria,2017,12.8820472788083
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,AUT,Austria,austria,2018,13.8481763510534
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,AUT,Austria,austria,2019,11.0526066543986
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,AUT,Austria,austria,2020,10.2641161409981
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,AUT,Austria,austria,2021,10.7703740394321
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,AUT,Austria,austria,2022,10.6275168759367
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,AUT,Austria,austria,2023,10.0337620235066
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,AZE,Azerbaijan,azerbaijan,2014,27.8735839715851
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,AZE,Azerbaijan,azerbaijan,2015,23.4359645146502
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,AZE,Azerbaijan,azerbaijan,2016,21.1210652999916
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,AZE,Azerbaijan,azerbaijan,2017,24.6961165262549
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,AZE,Azerbaijan,azerbaijan,2018,24.2110829954808
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,AZE,Azerbaijan,azerbaijan,2019,23.6069727557806
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,AZE,Azerbaijan,azerbaijan,2020,24.5574389862394
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,AZE,Azerbaijan,azerbaijan,2021,27.2242211332911
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,AZE,Azerbaijan,azerbaijan,2022,24.1942721597719
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,AZE,Azerbaijan,azerbaijan,2023,23.7138875571912
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,BHS,"Bahamas, The",bahamas-the,2014,5.30154777870129
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,BHS,"Bahamas, The",bahamas-the,2015,5.23962361576105
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,BHS,"Bahamas, The",bahamas-the,2016,5.36371146236856
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,BHS,"Bahamas, The",bahamas-the,2017,6.05904855335275
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,BHS,"Bahamas, The",bahamas-the,2018,5.43874757916624
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,BHS,"Bahamas, The",bahamas-the,2019,5.0272257747929
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,BHS,"Bahamas, The",bahamas-the,2020,5.25103377045855
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,BHS,"Bahamas, The",bahamas-the,2021,5.76047860913552
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,BHS,"Bahamas, The",bahamas-the,2022,5.17940611031709
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,BHS,"Bahamas, The",bahamas-the,2023,5.28191362280586
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,BHR,Bahrain,bahrain,2014,49.8530353704297
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,BHR,Bahrain,bahrain,2015,59.1026648910356
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,BHR,Bahrain,bahrain,2016,55.8298463546878
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,BHR,Bahrain,bahrain,2017,55.7929970849719
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,BHR,Bahrain,bahrain,2018,60.1158397824297
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,BHR,Bahrain,bahrain,2019,55.3164475014708
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,BHR,Bahrain,bahrain,2020,51.222597367969
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,BHR,Bahrain,bahrain,2021,57.5337113311962
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,BHR,Bahrain,bahrain,2022,62.6696652208807
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,BHR,Bahrain,bahrain,2023,56.5654845582004
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,BGD,Bangladesh,bangladesh,2014,68.7428624015006
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,BGD,Bangladesh,bangladesh,2015,65.5167318093513
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,BGD,Bangladesh,bangladesh,2016,64.2366339904364
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,BGD,Bangladesh,bangladesh,2017,63.8347510665769
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,BGD,Bangladesh,bangladesh,2018,79.2984145312804
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,BGD,Bangladesh,bangladesh,2019,66.7938254643287
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,BGD,Bangladesh,bangladesh,2020,72.109680405827
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,BGD,Bangladesh,bangladesh,2021,73.1105267513781
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,BGD,Bangladesh,bangladesh,2022,63.2199514017555
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,BGD,Bangladesh,bangladesh,2023,69.2525518340174
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,BRB,Barbados,barbados,2014,9.35795525195581
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,BRB,Barbados,barbados,2015,12.3869427333054
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,BRB,Barbados,barbados,2016,11.2755775315277
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,BRB,Barbados,barbados,2017,12.1588381483651
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,BRB,Barbados,barbados,2018,10.5931989797172
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,BRB,Barbados,barbados,2019,10.4750386956747
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,BRB,Barbados,barbados,2020,11.3474194945729
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,BRB,Barbados,barbados,2021,12.1711043025916
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,BRB,Barbados,barbados,2022,10.7984053903982
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,BRB,Barbados,barbados,2023,10.9080492042776
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,BLR,Belarus,belarus,2014,18.3859366839528
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,BLR,Belarus,belarus,2015,15.5038696838771
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,BLR,Belarus,belarus,2016,14.6025888523524
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,BLR,Belarus,belarus,2017,14.6870404841654
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,BLR,Belarus,belarus,2018,16.1066672532807
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,BLR,Belarus,belarus,2019,13.3493316188904
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,BLR,Belarus,belarus,2020,12.6488078774925
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,BLR,Belarus,belarus,2021,13.8648907796671
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,BLR,Belarus,belarus,2022,11.3970306974406
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,BLR,Belarus,belarus,2023,11.9843753055171
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,BEL,Belgium,belgium,2014,12.9420206201963
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,BEL,Belgium,belgium,2015,12.4882300200128
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,BEL,Belgium,belgium,2016,12.1316484677594
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,BEL,Belgium,belgium,2017,11.8142228651313
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,BEL,Belgium,belgium,2018,12.2060188213467
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,BEL,Belgium,belgium,2019,10.4433980360673
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,BEL,Belgium,belgium,2020,9.1455522668212
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,BEL,Belgium,belgium,2021,10.7283609930744
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,BEL,Belgium,belgium,2022,10.074123834212
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,BEL,Belgium,belgium,2023,8.44918716609445
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,BLZ,Belize,belize,2014,16.8336459242248
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,BLZ,Belize,belize,2015,16.4566914159076
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,BLZ,Belize,belize,2016,14.4491201016593
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,BLZ,Belize,belize,2017,14.8736345924849
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,BLZ,Belize,belize,2018,17.2078639082203
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,BLZ,Belize,belize,2019,15.6755582216661
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,BLZ,Belize,belize,2020,20.1063464402887
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,BLZ,Belize,belize,2021,15.8517350969341
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,BLZ,Belize,belize,2022,16.0563950590085
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,BLZ,Belize,belize,2023,16.7646615164655
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,BEN,Benin,benin,2014,32.0556801866944
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,BEN,Benin,benin,2015,46.10419617173
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,BEN,Benin,benin,2016,41.3645051855967
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,BEN,Benin,benin,2017,40.9902705675967
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,BEN,Benin,benin,2018,35.0618319233165
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,BEN,Benin,benin,2019,33.2793211323522
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,BEN,Benin,benin,2020,41.5093042158764
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,BEN,Benin,benin,2021,40.8353843252766
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,BEN,Benin,benin,2022,41.496929120914
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,BEN,Benin,benin,2023,39.6565559870988
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,BMU,Bermuda,bermuda,2014,5.02432813328673
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,BMU,Bermuda,bermuda,2015,5.19596346375175
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,BMU,Bermuda,bermuda,2016,5.07487478947819
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,BMU,Bermuda,bermuda,2017,4.66817806511424
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,BMU,Bermuda,bermuda,2018,4.26666041503996
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,BMU,Bermuda,bermuda,2019,4.61313731822298
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,BMU,Bermuda,bermuda,2020,4.83550443231108
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,BMU,Bermuda,bermuda,2021,5.41726938273909
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,BMU,Bermuda,bermuda,2022,4.67916643603767
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,BMU,Bermuda,bermuda,2023,4.6349320219719
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,BTN,Bhutan,bhutan,2014,32.4826578122473
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,BTN,Bhutan,bhutan,2015,32.2583535475829
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,BTN,Bhutan,bhutan,2016,29.8733212662531
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,BTN,Bhutan,bhutan,2017,30.7307674989193
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,BTN,Bhutan,bhutan,2018,33.6414162416309
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,BTN,Bhutan,bhutan,2019,31.729326241531
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,BTN,Bhutan,bhutan,2020,32.0956306761484
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,BTN,Bhutan,bhutan,2021,32.476862028065
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,BTN,Bhutan,bhutan,2022,25.657638995936
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,BTN,Bhutan,bhutan,2023,30.0727424508173
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,BOL,Bolivia,bolivia,2014,26.2919232240248
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,BOL,Bolivia,bolivia,2015,27.1504403241606
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,BOL,Bolivia,bolivia,2016,28.6713882052018
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,BOL,Bolivia,bolivia,2017,27.7238355089629
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,BOL,Bolivia,bolivia,2018,26.4642569469127
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,BOL,Bolivia,bolivia,2019,28.9239915164101
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,BOL,Bolivia,bolivia,2020,31.3573420977687
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,BOL,Bolivia,bolivia,2021,28.1172356323428
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,BOL,Bolivia,bolivia,2022,30.5651114620926
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,BOL,Bolivia,bolivia,2023,28.1374394437756
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,BIH,Bosnia and Herzegovina,bosnia-and-herzegovina,2014,28.3747836629907
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,BIH,Bosnia and Herzegovina,bosnia-and-herzegovina,2015,31.686057116213
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,BIH,Bosnia and Herzegovina,bosnia-and-herzegovina,2016,30.7944873808796
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,BIH,Bosnia and Herzegovina,bosnia-and-herzegovina,2017,29.5143111711294
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,BIH,Bosnia and Herzegovina,bosnia-and-herzegovina,2018,30.020148190921
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,BIH,Bosnia and Herzegovina,bosnia-and-herzegovina,2019,25.9044315955196
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,BIH,Bosnia and Herzegovina,bosnia-and-herzegovina,2020,26.8199216959582
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,BIH,Bosnia and Herzegovina,bosnia-and-herzegovina,2021,25.6011826273789
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,BIH,Bosnia and Herzegovina,bosnia-and-herzegovina,2022,27.1094617563555
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,BIH,Bosnia and Herzegovina,bosnia-and-herzegovina,2023,26.0886959562752
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,BWA,Botswana,botswana,2014,12.6783006490467
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,BWA,Botswana,botswana,2015,16.628762454879
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,BWA,Botswana,botswana,2016,14.8575911976175
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,BWA,Botswana,botswana,2017,14.3253324202465
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,BWA,Botswana,botswana,2018,16.024262643929
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,BWA,Botswana,botswana,2019,15.0050545912724
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,BWA,Botswana,botswana,2020,13.3194834274843
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,BWA,Botswana,botswana,2021,13.9720494964628
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,BWA,Botswana,botswana,2022,13.3955374058688
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,BWA,Botswana,botswana,2023,13.2435593608353
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,BRA,Brazil,brazil,2014,13.1579344238856
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,BRA,Brazil,brazil,2015,14.1057649860703
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,BRA,Brazil,brazil,2016,13.4895823334815
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,BRA,Brazil,brazil,2017,13.6049599824881
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,BRA,Brazil,brazil,2018,13.3316911366538
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,BRA,Brazil,brazil,2019,13.813142449647
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,BRA,Brazil,brazil,2020,13.6658296866126
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,BRA,Brazil,brazil,2021,13.6869644159129
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,BRA,Brazil,brazil,2022,14.946073685839
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,BRA,Brazil,brazil,2023,13.3827173243912
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,BRN,Brunei Darussalam,brunei-darussalam,2014,8.92712980084173
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,BRN,Brunei Darussalam,brunei-darussalam,2015,12.9042976845405
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,BRN,Brunei Darussalam,brunei-darussalam,2016,9.30298736230634
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,BRN,Brunei Darussalam,brunei-darussalam,2017,6.42034684060506
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,BRN,Brunei Darussalam,brunei-darussalam,2018,8.47475429120961
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,BRN,Brunei Darussalam,brunei-darussalam,2019,11.5487388591874
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,BRN,Brunei Darussalam,brunei-darussalam,2020,6.77369728885737
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,BRN,Brunei Darussalam,brunei-darussalam,2021,7.41473381939997
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,BRN,Brunei Darussalam,brunei-darussalam,2022,7.47961376576273
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,BRN,Brunei Darussalam,brunei-darussalam,2023,7.56922294285959
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,BGR,Bulgaria,bulgaria,2014,24.5644186833641
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,BGR,Bulgaria,bulgaria,2015,21.898677985146
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,BGR,Bulgaria,bulgaria,2016,21.3967799774618
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,BGR,Bulgaria,bulgaria,2017,22.0031777604192
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,BGR,Bulgaria,bulgaria,2018,22.433444950167
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,BGR,Bulgaria,bulgaria,2019,21.9039450440062
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,BGR,Bulgaria,bulgaria,2020,20.4975477456356
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,BGR,Bulgaria,bulgaria,2021,20.3137843906143
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,BGR,Bulgaria,bulgaria,2022,22.8155719307165
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,BGR,Bulgaria,bulgaria,2023,19.6823426211069
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,BFA,Burkina Faso,burkina-faso,2014,37.4453908399316
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,BFA,Burkina Faso,burkina-faso,2015,48.7105219514513
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,BFA,Burkina Faso,burkina-faso,2016,43.2939002203779
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,BFA,Burkina Faso,burkina-faso,2017,41.2767834293187
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,BFA,Burkina Faso,burkina-faso,2018,35.9160885050934
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,BFA,Burkina Faso,burkina-faso,2019,34.0812487151047
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,BFA,Burkina Faso,burkina-faso,2020,38.7317658994725
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,BFA,Burkina Faso,burkina-faso,2021,37.330661427955
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,BFA,Burkina Faso,burkina-faso,2022,41.5553296753411
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,BFA,Burkina Faso,burkina-faso,2023,37.3246424541393
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,BDI,Burundi,burundi,2014,36.8085564374889
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,BDI,Burundi,burundi,2015,39.653487426017
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,BDI,Burundi,burundi,2016,39.0270703043027
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,BDI,Burundi,burundi,2017,32.5449134508741
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,BDI,Burundi,burundi,2018,32.1232894818729
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,BDI,Burundi,burundi,2019,39.9184588505278
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,BDI,Burundi,burundi,2020,37.9559631020333
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,BDI,Burundi,burundi,2021,36.847841947951
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,BDI,Burundi,burundi,2022,36.3050025944922
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,BDI,Burundi,burundi,2023,35.6918123934643
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,CPV,Cabo Verde,cabo-verde,2014,16.0402763102499
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,CPV,Cabo Verde,cabo-verde,2015,25.5086332896691
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,CPV,Cabo Verde,cabo-verde,2016,20.611163574451
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,CPV,Cabo Verde,cabo-verde,2017,24.3758036180723
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,CPV,Cabo Verde,cabo-verde,2018,16.9218338124847
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,CPV,Cabo Verde,cabo-verde,2019,18.5113624137073
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,CPV,Cabo Verde,cabo-verde,2020,20.3307780284102
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,CPV,Cabo Verde,cabo-verde,2021,19.0896305382384
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,CPV,Cabo Verde,cabo-verde,2022,18.2851088230149
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,CPV,Cabo Verde,cabo-verde,2023,20.1930112407691
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,KHM,Cambodia,cambodia,2014,19.6285216111346
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,KHM,Cambodia,cambodia,2015,17.7693037351423
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,KHM,Cambodia,cambodia,2016,19.305757078537
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,KHM,Cambodia,cambodia,2017,18.4255983697634
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,KHM,Cambodia,cambodia,2018,21.5126916390994
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,KHM,Cambodia,cambodia,2019,18.9755795340346
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,KHM,Cambodia,cambodia,2020,20.9367755079912
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,KHM,Cambodia,cambodia,2021,19.5777877942962
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,KHM,Cambodia,cambodia,2022,19.8334520389805
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,KHM,Cambodia,cambodia,2023,19.4262068786841
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,CMR,Cameroon,cameroon,2014,51.6391324257464
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,CMR,Cameroon,cameroon,2015,61.726915605535
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,CMR,Cameroon,cameroon,2016,58.1477649076233
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,CMR,Cameroon,cameroon,2017,58.3584411446034
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,CMR,Cameroon,cameroon,2018,54.4021990256544
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,CMR,Cameroon,cameroon,2019,52.8612394449312
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,CMR,Cameroon,cameroon,2020,53.4777342537613
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,CMR,Cameroon,cameroon,2021,53.1474397977025
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,CMR,Cameroon,cameroon,2022,56.6299237952112
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,CMR,Cameroon,cameroon,2023,55.603592684544
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,CAN,Canada,canada,2014,7.45981587623436
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,CAN,Canada,canada,2015,7.38952733509424
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,CAN,Canada,canada,2016,6.17415187643932
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,CAN,Canada,canada,2017,6.91213506169854
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,CAN,Canada,canada,2018,7.13787719799952
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,CAN,Canada,canada,2019,6.44637527905843
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,CAN,Canada,canada,2020,6.02639529210685
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,CAN,Canada,canada,2021,7.83769210708607
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,CAN,Canada,canada,2022,6.38948485769886
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,CAN,Canada,canada,2023,6.55039237938261
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,CAF,Central African Republic,central-african-republic,2014,33.7465914342482
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,CAF,Central African Republic,central-african-republic,2015,37.4065427747097
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,CAF,Central African Republic,central-african-republic,2016,36.2453628561802
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,CAF,Central African Republic,central-african-republic,2017,35.1467368749208
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,CAF,Central African Republic,central-african-republic,2018,35.0601954658141
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,CAF,Central African Republic,central-african-republic,2019,34.0493204346223
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,CAF,Central African Republic,central-african-republic,2020,35.2422763767659
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,CAF,Central African Republic,central-african-republic,2021,33.2577447153042
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,CAF,Central African Republic,central-african-republic,2022,32.636811446638
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,CAF,Central African Republic,central-african-republic,2023,33.2858847106909
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,TCD,Chad,chad,2014,42.6394518129785
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,TCD,Chad,chad,2015,53.0105305702736
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,TCD,Chad,chad,2016,49.5472301007339
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,TCD,Chad,chad,2017,47.8355260289369
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,TCD,Chad,chad,2018,43.8716744847779
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,TCD,Chad,chad,2019,41.5536418024184
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,TCD,Chad,chad,2020,41.4493480107205
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,TCD,Chad,chad,2021,40.2491809011673
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,TCD,Chad,chad,2022,42.4135112395066
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,TCD,Chad,chad,2023,42.9595249298994
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,CHL,Chile,chile,2014,21.8087186705955
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,CHL,Chile,chile,2015,22.6210355943474
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,CHL,Chile,chile,2016,22.4649726847552
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,CHL,Chile,chile,2017,21.6603146283732
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,CHL,Chile,chile,2018,20.5997873103713
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,CHL,Chile,chile,2019,20.755448395943
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,CHL,Chile,chile,2020,20.0102686850355
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,CHL,Chile,chile,2021,22.0634868594571
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,CHL,Chile,chile,2022,29.1705232939256
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,CHL,Chile,chile,2023,23.1032480114662
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,CHN,China,china,2014,52.5096572089248
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,CHN,China,china,2015,49.4732216422362
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,CHN,China,china,2016,45.2806085850562
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,CHN,China,china,2017,43.0911018824937
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,CHN,China,china,2018,38.5057526966035
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,CHN,China,china,2019,37.20244673057
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,CHN,China,china,2020,33.6907047751319
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,CHN,China,china,2021,31.918522723712
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,CHN,China,china,2022,31.8957749766111
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,CHN,China,china,2023,31.991575365069
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,COL,Colombia,colombia,2014,19.1389877563514
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,COL,Colombia,colombia,2015,19.2348570604901
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,COL,Colombia,colombia,2016,19.6738712609183
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,COL,Colombia,colombia,2017,18.4571577570909
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,COL,Colombia,colombia,2018,18.3860185548236
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,COL,Colombia,colombia,2019,19.7067243599727
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,COL,Colombia,colombia,2020,19.1676132940414
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,COL,Colombia,colombia,2021,16.6640289062553
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,COL,Colombia,colombia,2022,18.8527177779036
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,COL,Colombia,colombia,2023,18.3566187713727
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,COM,Comoros,comoros,2014,9.17841752128082
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,COM,Comoros,comoros,2015,9.36739731128001
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,COM,Comoros,comoros,2016,9.67411149363712
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,COM,Comoros,comoros,2017,10.9465748190486
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,COM,Comoros,comoros,2018,10.6970500460844
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,COM,Comoros,comoros,2019,10.5966922774077
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,COM,Comoros,comoros,2020,10.2209724654924
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,COM,Comoros,comoros,2021,9.93169178429907
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,COM,Comoros,comoros,2022,12.0356986217286
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,COM,Comoros,comoros,2023,10.1727579725379
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,COD,"Congo, Dem. Rep.",congo-dem-rep,2014,36.3611333515498
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,COD,"Congo, Dem. Rep.",congo-dem-rep,2015,40.4942987380625
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,COD,"Congo, Dem. Rep.",congo-dem-rep,2016,36.9606619986288
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,COD,"Congo, Dem. Rep.",congo-dem-rep,2017,32.7366232154118
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,COD,"Congo, Dem. Rep.",congo-dem-rep,2018,33.4946328460436
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,COD,"Congo, Dem. Rep.",congo-dem-rep,2019,37.4094009247605
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,COD,"Congo, Dem. Rep.",congo-dem-rep,2020,36.2422937513799
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,COD,"Congo, Dem. Rep.",congo-dem-rep,2021,36.8463421764002
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,COD,"Congo, Dem. Rep.",congo-dem-rep,2022,36.8333103350476
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,COD,"Congo, Dem. Rep.",congo-dem-rep,2023,35.8125021813766
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,COG,"Congo, Rep.",congo-rep,2014,36.430610248924
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,COG,"Congo, Rep.",congo-rep,2015,37.6895651360736
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,COG,"Congo, Rep.",congo-rep,2016,36.1200303101979
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,COG,"Congo, Rep.",congo-rep,2017,32.8661466318511
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,COG,"Congo, Rep.",congo-rep,2018,35.0441860176665
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,COG,"Congo, Rep.",congo-rep,2019,35.5538905208598
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,COG,"Congo, Rep.",congo-rep,2020,37.3808909422355
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,COG,"Congo, Rep.",congo-rep,2021,36.7456736527741
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,COG,"Congo, Rep.",congo-rep,2022,37.5746809256317
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,COG,"Congo, Rep.",congo-rep,2023,36.5403519085882
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,CRI,Costa Rica,costa-rica,2014,18.3616133870552
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,CRI,Costa Rica,costa-rica,2015,19.0534276158403
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,CRI,Costa Rica,costa-rica,2016,18.2625400009976
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,CRI,Costa Rica,costa-rica,2017,18.3536882830973
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,CRI,Costa Rica,costa-rica,2018,17.6199561122599
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,CRI,Costa Rica,costa-rica,2019,17.841294618157
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,CRI,Costa Rica,costa-rica,2020,17.9677813432914
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,CRI,Costa Rica,costa-rica,2021,18.054990422746
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,CRI,Costa Rica,costa-rica,2022,18.2413082350632
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,CRI,Costa Rica,costa-rica,2023,17.6979830088429
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,CIV,Côte d'Ivoire,cote-divoire,2014,17.6747799713113
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,CIV,Côte d'Ivoire,cote-divoire,2015,26.2182381259264
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,CIV,Côte d'Ivoire,cote-divoire,2016,23.7745526064328
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,CIV,Côte d'Ivoire,cote-divoire,2017,21.4341423661948
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,CIV,Côte d'Ivoire,cote-divoire,2018,19.8798421869581
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,CIV,Côte d'Ivoire,cote-divoire,2019,18.8155812927616
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,CIV,Côte d'Ivoire,cote-divoire,2020,22.0556108824208
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,CIV,Côte d'Ivoire,cote-divoire,2021,21.3540188476971
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,CIV,Côte d'Ivoire,cote-divoire,2022,21.8306712275434
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,CIV,Côte d'Ivoire,cote-divoire,2023,20.3873194822538
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,HRV,Croatia,croatia,2014,18.2337872404571
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,HRV,Croatia,croatia,2015,20.4013318441123
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,HRV,Croatia,croatia,2016,19.5103036698958
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,HRV,Croatia,croatia,2017,18.8283911937191
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,HRV,Croatia,croatia,2018,19.6904117646471
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,HRV,Croatia,croatia,2019,16.3501847140191
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,HRV,Croatia,croatia,2020,15.5363694697733
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,HRV,Croatia,croatia,2021,15.8311978587026
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,HRV,Croatia,croatia,2022,16.8333506097167
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,HRV,Croatia,croatia,2023,15.7786705432032
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,CUB,Cuba,cuba,2014,9.11560118789653
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,CUB,Cuba,cuba,2015,9.34589569990177
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,CUB,Cuba,cuba,2016,9.08278396561925
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,CUB,Cuba,cuba,2017,9.55449911449471
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,CUB,Cuba,cuba,2018,9.73821963078965
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,CUB,Cuba,cuba,2019,9.26214510852397
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,CUB,Cuba,cuba,2020,9.97577813799501
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,CUB,Cuba,cuba,2021,9.8262445208671
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,CUB,Cuba,cuba,2022,9.40611001829951
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,CUB,Cuba,cuba,2023,9.44801581673589
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,CYP,Cyprus,cyprus,2014,18.5304214787791
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,CYP,Cyprus,cyprus,2015,17.928179292738
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,CYP,Cyprus,cyprus,2016,16.6826151228422
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,CYP,Cyprus,cyprus,2017,17.63142953281
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,CYP,Cyprus,cyprus,2018,15.843425133781
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,CYP,Cyprus,cyprus,2019,16.4888959613625
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,CYP,Cyprus,cyprus,2020,16.8829450553339
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,CYP,Cyprus,cyprus,2021,16.4064238159329
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,CYP,Cyprus,cyprus,2022,21.3967671637857
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,CYP,Cyprus,cyprus,2023,16.0691610763589
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,CZE,Czechia,czechia,2014,18.681045705784
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,CZE,Czechia,czechia,2015,16.7738010034667
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,CZE,Czechia,czechia,2016,16.5377128688549
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,CZE,Czechia,czechia,2017,16.450355211847
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,CZE,Czechia,czechia,2018,17.6889787550736
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,CZE,Czechia,czechia,2019,13.4196543528156
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,CZE,Czechia,czechia,2020,12.7679260152194
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,CZE,Czechia,czechia,2021,13.9271630754611
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,CZE,Czechia,czechia,2022,12.8501106624388
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,CZE,Czechia,czechia,2023,12.7487592084261
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,DNK,Denmark,denmark,2014,11.0323428710692
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,DNK,Denmark,denmark,2015,9.09705667522263
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,DNK,Denmark,denmark,2016,8.70010546510422
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,DNK,Denmark,denmark,2017,8.49213876400782
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,DNK,Denmark,denmark,2018,10.2999349983121
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,DNK,Denmark,denmark,2019,9.08862810353217
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,DNK,Denmark,denmark,2020,7.56699784427867
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,DNK,Denmark,denmark,2021,7.83233153264872
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,DNK,Denmark,denmark,2022,8.20415192314087
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,DNK,Denmark,denmark,2023,7.50264703002735
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,DJI,Djibouti,djibouti,2014,38.7623274866295
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,DJI,Djibouti,djibouti,2015,43.3905178532533
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,DJI,Djibouti,djibouti,2016,40.5186963242342
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,DJI,Djibouti,djibouti,2017,43.754176996288
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,DJI,Djibouti,djibouti,2018,40.9512929184603
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,DJI,Djibouti,djibouti,2019,41.1177405359462
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,DJI,Djibouti,djibouti,2020,39.8289344223707
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,DJI,Djibouti,djibouti,2021,36.2143866826732
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,DJI,Djibouti,djibouti,2022,39.044711370559
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,DJI,Djibouti,djibouti,2023,40.2974292106183
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,DMA,Dominica,dominica,2014,8.97817292355302
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,DMA,Dominica,dominica,2015,12.1140983717352
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,DMA,Dominica,dominica,2016,12.7516172073317
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,DMA,Dominica,dominica,2017,12.4069253935534
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,DMA,Dominica,dominica,2018,12.304882910342
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,DMA,Dominica,dominica,2019,11.0110870299997
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,DMA,Dominica,dominica,2020,11.470837092075
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,DMA,Dominica,dominica,2021,12.3704806638306
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,DMA,Dominica,dominica,2022,11.1561568187343
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,DMA,Dominica,dominica,2023,11.5165760747608
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,DOM,Dominican Republic,dominican-republic,2014,12.7798219156363
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,DOM,Dominican Republic,dominican-republic,2015,13.0238058465361
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,DOM,Dominican Republic,dominican-republic,2016,13.1164167913019
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,DOM,Dominican Republic,dominican-republic,2017,14.0184540517008
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,DOM,Dominican Republic,dominican-republic,2018,13.9700529917489
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,DOM,Dominican Republic,dominican-republic,2019,13.2694812112673
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,DOM,Dominican Republic,dominican-republic,2020,12.8896641072094
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,DOM,Dominican Republic,dominican-republic,2021,13.666329634232
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,DOM,Dominican Republic,dominican-republic,2022,12.8281909827094
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,DOM,Dominican Republic,dominican-republic,2023,13.5127642846618
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,ECU,Ecuador,ecuador,2014,17.78596368057
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,ECU,Ecuador,ecuador,2015,18.258248662138
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,ECU,Ecuador,ecuador,2016,18.8225928822421
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,ECU,Ecuador,ecuador,2017,18.2778953966104
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,ECU,Ecuador,ecuador,2018,18.6076444108592
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,ECU,Ecuador,ecuador,2019,18.880438766098
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,ECU,Ecuador,ecuador,2020,18.7426731318293
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,ECU,Ecuador,ecuador,2021,18.605495375963
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,ECU,Ecuador,ecuador,2022,19.8012550282051
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,ECU,Ecuador,ecuador,2023,18.6084478897872
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,EGY,"Egypt, Arab Rep.",egypt-arab-rep,2014,43.5968296522207
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,EGY,"Egypt, Arab Rep.",egypt-arab-rep,2015,45.6930204523881
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,EGY,"Egypt, Arab Rep.",egypt-arab-rep,2016,45.0345425155358
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,EGY,"Egypt, Arab Rep.",egypt-arab-rep,2017,45.0086404762345
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,EGY,"Egypt, Arab Rep.",egypt-arab-rep,2018,44.9185945189461
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,EGY,"Egypt, Arab Rep.",egypt-arab-rep,2019,44.6262157169763
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,EGY,"Egypt, Arab Rep.",egypt-arab-rep,2020,39.7460127211742
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,EGY,"Egypt, Arab Rep.",egypt-arab-rep,2021,41.5138300696419
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,EGY,"Egypt, Arab Rep.",egypt-arab-rep,2022,42.2068092839445
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,EGY,"Egypt, Arab Rep.",egypt-arab-rep,2023,43.1460553382462
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,SLV,El Salvador,el-salvador,2014,28.6814966208416
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,SLV,El Salvador,el-salvador,2015,28.9006916656434
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,SLV,El Salvador,el-salvador,2016,28.3272714755679
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,SLV,El Salvador,el-salvador,2017,29.3256740475719
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,SLV,El Salvador,el-salvador,2018,29.9494969253266
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,SLV,El Salvador,el-salvador,2019,30.6138770514804
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,SLV,El Salvador,el-salvador,2020,31.1858574816377
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,SLV,El Salvador,el-salvador,2021,28.6065883877576
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,SLV,El Salvador,el-salvador,2022,29.793836814941
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,SLV,El Salvador,el-salvador,2023,29.5862475987305
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,GNQ,Equatorial Guinea,equatorial-guinea,2014,35.0158524363488
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,GNQ,Equatorial Guinea,equatorial-guinea,2015,42.6313082715495
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,GNQ,Equatorial Guinea,equatorial-guinea,2016,42.1042110612561
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,GNQ,Equatorial Guinea,equatorial-guinea,2017,38.1294600944499
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,GNQ,Equatorial Guinea,equatorial-guinea,2018,36.147736606932
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,GNQ,Equatorial Guinea,equatorial-guinea,2019,37.8649097138022
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,GNQ,Equatorial Guinea,equatorial-guinea,2020,40.9192263288473
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,GNQ,Equatorial Guinea,equatorial-guinea,2021,41.5933457698159
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,GNQ,Equatorial Guinea,equatorial-guinea,2022,43.625828851518
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,GNQ,Equatorial Guinea,equatorial-guinea,2023,42.2208052713627
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,ERI,Eritrea,eritrea,2014,29.1416815998873
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,ERI,Eritrea,eritrea,2015,34.9353641229294
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,ERI,Eritrea,eritrea,2016,33.3373349598182
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,ERI,Eritrea,eritrea,2017,37.9107669008953
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,ERI,Eritrea,eritrea,2018,35.0966959431985
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,ERI,Eritrea,eritrea,2019,33.2391304848551
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,ERI,Eritrea,eritrea,2020,30.9060475098208
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,ERI,Eritrea,eritrea,2021,30.3260485663662
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,ERI,Eritrea,eritrea,2022,33.1651240199448
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,ERI,Eritrea,eritrea,2023,33.6567997168068
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,EST,Estonia,estonia,2014,9.37028815022363
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,EST,Estonia,estonia,2015,7.28547055171491
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,EST,Estonia,estonia,2016,6.97215671810955
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,EST,Estonia,estonia,2017,6.23825781218917
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,EST,Estonia,estonia,2018,8.13925854793547
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,EST,Estonia,estonia,2019,6.48539152857741
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,EST,Estonia,estonia,2020,6.38391649561802
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,EST,Estonia,estonia,2021,7.22114742755663
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,EST,Estonia,estonia,2022,6.63187069919039
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,EST,Estonia,estonia,2023,5.91844561892566
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,SWZ,Eswatini,eswatini,2014,15.9087117241071
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,SWZ,Eswatini,eswatini,2015,16.8745830387072
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,SWZ,Eswatini,eswatini,2016,15.327424452852
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,SWZ,Eswatini,eswatini,2017,16.4706183501307
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,SWZ,Eswatini,eswatini,2018,16.2451695573096
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,SWZ,Eswatini,eswatini,2019,18.240858269705
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,SWZ,Eswatini,eswatini,2020,16.7356915533242
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,SWZ,Eswatini,eswatini,2021,17.8762333514337
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,SWZ,Eswatini,eswatini,2022,18.4190593206
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,SWZ,Eswatini,eswatini,2023,16.7458644287773
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,ETH,Ethiopia,ethiopia,2014,21.7734035744035
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,ETH,Ethiopia,ethiopia,2015,24.819463870742
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,ETH,Ethiopia,ethiopia,2016,23.6646171631837
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,ETH,Ethiopia,ethiopia,2017,25.1283378535126
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,ETH,Ethiopia,ethiopia,2018,23.9359544258576
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,ETH,Ethiopia,ethiopia,2019,22.7924418312934
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,ETH,Ethiopia,ethiopia,2020,23.9067499898344
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,ETH,Ethiopia,ethiopia,2021,23.7887266123944
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,ETH,Ethiopia,ethiopia,2022,23.5261339843168
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,ETH,Ethiopia,ethiopia,2023,23.8032820424199
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,FJI,Fiji,fiji,2014,5.49433926170456
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,FJI,Fiji,fiji,2015,6.11755232294273
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,FJI,Fiji,fiji,2016,5.85147973844489
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,FJI,Fiji,fiji,2017,7.18621241301659
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,FJI,Fiji,fiji,2018,6.59012418588035
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,FJI,Fiji,fiji,2019,6.95470348686353
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,FJI,Fiji,fiji,2020,6.08382127607943
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,FJI,Fiji,fiji,2021,5.97518909759315
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,FJI,Fiji,fiji,2022,7.3625428766382
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,FJI,Fiji,fiji,2023,6.44872096526468
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,FIN,Finland,finland,2014,7.35747194919289
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,FIN,Finland,finland,2015,5.69706141683995
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,FIN,Finland,finland,2016,5.40693929358021
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,FIN,Finland,finland,2017,4.74394075141048
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,FIN,Finland,finland,2018,5.84651585707961
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,FIN,Finland,finland,2019,5.2174017815856
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,FIN,Finland,finland,2020,4.95233131104412
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,FIN,Finland,finland,2021,5.26109490666293
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,FIN,Finland,finland,2022,5.11856750896099
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,FIN,Finland,finland,2023,4.56663882609005
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,FRA,France,france,2014,11.3479530769135
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,FRA,France,france,2015,12.0481874947392
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,FRA,France,france,2016,11.0378089342511
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,FRA,France,france,2017,10.6190588228925
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,FRA,France,france,2018,10.5107824351537
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,FRA,France,france,2019,9.41824194165321
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,FRA,France,france,2020,8.77800001489545
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,FRA,France,france,2021,9.93627290816782
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,FRA,France,france,2022,10.3836622746905
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,FRA,France,france,2023,8.22738625697416
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,GAB,Gabon,gabon,2014,28.7115755077277
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,GAB,Gabon,gabon,2015,31.1583560855615
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,GAB,Gabon,gabon,2016,32.0063953887715
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,GAB,Gabon,gabon,2017,27.9987788436569
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,GAB,Gabon,gabon,2018,28.4801107651775
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,GAB,Gabon,gabon,2019,29.3305583712676
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,GAB,Gabon,gabon,2020,31.2781900678149
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,GAB,Gabon,gabon,2021,30.4548421034181
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,GAB,Gabon,gabon,2022,32.1853662714696
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,GAB,Gabon,gabon,2023,31.3215918230835
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,GMB,"Gambia, The",gambia-the,2014,35.9468890256394
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,GMB,"Gambia, The",gambia-the,2015,43.1628486924345
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,GMB,"Gambia, The",gambia-the,2016,38.1418149085044
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,GMB,"Gambia, The",gambia-the,2017,41.615274500443
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,GMB,"Gambia, The",gambia-the,2018,39.1668107364675
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,GMB,"Gambia, The",gambia-the,2019,36.7144354566029
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,GMB,"Gambia, The",gambia-the,2020,37.4272673372918
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,GMB,"Gambia, The",gambia-the,2021,38.4502793605721
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,GMB,"Gambia, The",gambia-the,2022,36.1413467657693
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,GMB,"Gambia, The",gambia-the,2023,38.265175638788
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,GEO,Georgia,georgia,2014,20.9305947312065
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,GEO,Georgia,georgia,2015,18.8538248338325
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,GEO,Georgia,georgia,2016,17.372294638664
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,GEO,Georgia,georgia,2017,19.0750865540907
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,GEO,Georgia,georgia,2018,18.6640622057354
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,GEO,Georgia,georgia,2019,18.9456214930977
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,GEO,Georgia,georgia,2020,18.9479160700645
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,GEO,Georgia,georgia,2021,19.566218652052
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,GEO,Georgia,georgia,2022,19.351565028902
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,GEO,Georgia,georgia,2023,18.5711667549529
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,DEU,Germany,germany,2014,13.4272572813693
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,DEU,Germany,germany,2015,12.1341175742131
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,DEU,Germany,germany,2016,11.7952164514446
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,DEU,Germany,germany,2017,11.9003757852207
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,DEU,Germany,germany,2018,12.2724978426028
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,DEU,Germany,germany,2019,9.95772717043857
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,DEU,Germany,germany,2020,9.06086572629572
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,DEU,Germany,germany,2021,9.90412103549472
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,DEU,Germany,germany,2022,9.64877683820048
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,DEU,Germany,germany,2023,8.81223056430691
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,GHA,Ghana,ghana,2014,23.6327809168327
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,GHA,Ghana,ghana,2015,33.8697351229232
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,GHA,Ghana,ghana,2016,31.3095383111133
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,GHA,Ghana,ghana,2017,29.3568301115867
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,GHA,Ghana,ghana,2018,25.8232291377847
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,GHA,Ghana,ghana,2019,25.0476126459012
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,GHA,Ghana,ghana,2020,30.1543666247493
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,GHA,Ghana,ghana,2021,29.2960702713952
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,GHA,Ghana,ghana,2022,30.0880306483719
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,GHA,Ghana,ghana,2023,28.143601284493
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,GRC,Greece,greece,2014,15.9602532913852
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,GRC,Greece,greece,2015,15.4961295457634
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,GRC,Greece,greece,2016,15.2863099968627
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,GRC,Greece,greece,2017,15.3860425452779
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,GRC,Greece,greece,2018,15.426827372432
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,GRC,Greece,greece,2019,15.4629284259515
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,GRC,Greece,greece,2020,14.4453432380952
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,GRC,Greece,greece,2021,15.6616318007135
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,GRC,Greece,greece,2022,16.3030538124793
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,GRC,Greece,greece,2023,14.118664022908
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,GRL,Greenland,greenland,2014,1.92791245005633
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,GRL,Greenland,greenland,2015,1.64758472228854
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,GRL,Greenland,greenland,2016,1.58205307703241
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,GRL,Greenland,greenland,2017,1.73621072946146
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,GRL,Greenland,greenland,2018,1.50600455841938
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,GRL,Greenland,greenland,2019,1.84640110547822
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,GRL,Greenland,greenland,2020,1.71134735306652
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,GRL,Greenland,greenland,2021,1.72065428953595
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,GRL,Greenland,greenland,2022,1.77327801063675
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,GRL,Greenland,greenland,2023,1.63628490009227
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,GRD,Grenada,grenada,2014,9.41749477879839
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,GRD,Grenada,grenada,2015,12.132890266003
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,GRD,Grenada,grenada,2016,11.7000306100331
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,GRD,Grenada,grenada,2017,11.8854290792897
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,GRD,Grenada,grenada,2018,10.6010898859802
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,GRD,Grenada,grenada,2019,10.7118417773225
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,GRD,Grenada,grenada,2020,11.1340867235524
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,GRD,Grenada,grenada,2021,12.3513912939514
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,GRD,Grenada,grenada,2022,10.9880658520089
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,GRD,Grenada,grenada,2023,11.0315429587203
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,GUM,Guam,guam,2014,4.58172500978383
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,GUM,Guam,guam,2015,4.93936320949332
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,GUM,Guam,guam,2016,3.89457697263485
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,GUM,Guam,guam,2017,3.79098046393077
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,GUM,Guam,guam,2018,3.52892096818836
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,GUM,Guam,guam,2019,3.27092166568972
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,GUM,Guam,guam,2020,3.05763813189896
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,GUM,Guam,guam,2021,3.41198728904722
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,GUM,Guam,guam,2022,3.72498157414215
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,GUM,Guam,guam,2023,3.47075894957671
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,GTM,Guatemala,guatemala,2014,27.4223137463517
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,GTM,Guatemala,guatemala,2015,26.8919069509211
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,GTM,Guatemala,guatemala,2016,30.3545322854983
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,GTM,Guatemala,guatemala,2017,29.9430077048577
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,GTM,Guatemala,guatemala,2018,28.1314081003981
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,GTM,Guatemala,guatemala,2019,29.3775212370689
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,GTM,Guatemala,guatemala,2020,31.9662189623904
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,GTM,Guatemala,guatemala,2021,31.1657290720303
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,GTM,Guatemala,guatemala,2022,28.3120937251037
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,GTM,Guatemala,guatemala,2023,29.6792763049113
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,GIN,Guinea,guinea,2014,25.9717238462183
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,GIN,Guinea,guinea,2015,31.4888245218172
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,GIN,Guinea,guinea,2016,30.4418199999504
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,GIN,Guinea,guinea,2017,30.5590844497077
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,GIN,Guinea,guinea,2018,28.8640174527699
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,GIN,Guinea,guinea,2019,26.5843726882957
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,GIN,Guinea,guinea,2020,27.2214398926513
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,GIN,Guinea,guinea,2021,27.0984815291413
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,GIN,Guinea,guinea,2022,27.6046011191563
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,GIN,Guinea,guinea,2023,27.2639917651602
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,GNB,Guinea-Bissau,guinea-bissau,2014,30.2524068012234
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,GNB,Guinea-Bissau,guinea-bissau,2015,36.1920659472528
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,GNB,Guinea-Bissau,guinea-bissau,2016,32.9366295828644
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,GNB,Guinea-Bissau,guinea-bissau,2017,36.4190361069168
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,GNB,Guinea-Bissau,guinea-bissau,2018,35.1487323389583
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,GNB,Guinea-Bissau,guinea-bissau,2019,30.9440705726087
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,GNB,Guinea-Bissau,guinea-bissau,2020,32.5028674212238
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,GNB,Guinea-Bissau,guinea-bissau,2021,31.7834142819936
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,GNB,Guinea-Bissau,guinea-bissau,2022,31.6464547644496
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,GNB,Guinea-Bissau,guinea-bissau,2023,32.2919342603912
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,GUY,Guyana,guyana,2014,16.0457196451689
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,GUY,Guyana,guyana,2015,18.390164178919
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,GUY,Guyana,guyana,2016,17.4574829748199
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,GUY,Guyana,guyana,2017,16.6932475618587
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,GUY,Guyana,guyana,2018,15.8697060057558
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,GUY,Guyana,guyana,2019,16.6335009904931
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,GUY,Guyana,guyana,2020,16.6207586497823
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,GUY,Guyana,guyana,2021,18.2191500248983
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,GUY,Guyana,guyana,2022,17.5047665611304
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,GUY,Guyana,guyana,2023,16.9462260034022
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,HTI,Haiti,haiti,2014,15.2557099929414
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,HTI,Haiti,haiti,2015,15.9378777812489
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,HTI,Haiti,haiti,2016,14.9184355170856
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,HTI,Haiti,haiti,2017,15.5977298868039
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,HTI,Haiti,haiti,2018,15.7261482402686
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,HTI,Haiti,haiti,2019,15.3583584553577
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,HTI,Haiti,haiti,2020,15.8597316710366
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,HTI,Haiti,haiti,2021,16.259372740045
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,HTI,Haiti,haiti,2022,14.6394225854133
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,HTI,Haiti,haiti,2023,15.8127594459366
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,HND,Honduras,honduras,2014,29.4737326253674
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,HND,Honduras,honduras,2015,29.7472774328821
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,HND,Honduras,honduras,2016,27.8161786141628
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,HND,Honduras,honduras,2017,28.7616185448399
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,HND,Honduras,honduras,2018,29.7635517651656
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,HND,Honduras,honduras,2019,29.4283957469446
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,HND,Honduras,honduras,2020,36.5355643898854
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,HND,Honduras,honduras,2021,30.2857858448489
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,HND,Honduras,honduras,2022,29.6637651594529
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,HND,Honduras,honduras,2023,30.7188969730187
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,HUN,Hungary,hungary,2014,18.1685604365167
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,HUN,Hungary,hungary,2015,19.0056518144009
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,HUN,Hungary,hungary,2016,17.0875378473983
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,HUN,Hungary,hungary,2017,18.8047015819743
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,HUN,Hungary,hungary,2018,18.2609055529635
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,HUN,Hungary,hungary,2019,14.686677071267
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,HUN,Hungary,hungary,2020,13.5188812207119
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,HUN,Hungary,hungary,2021,14.3835277703063
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,HUN,Hungary,hungary,2022,13.9643061911554
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,HUN,Hungary,hungary,2023,13.7155825810085
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,ISL,Iceland,iceland,2014,5.03924831285463
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,ISL,Iceland,iceland,2015,5.076606167753
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,ISL,Iceland,iceland,2016,4.46198952822695
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,ISL,Iceland,iceland,2017,5.19664819974767
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,ISL,Iceland,iceland,2018,4.43324754348264
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,ISL,Iceland,iceland,2019,4.92546019539672
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,ISL,Iceland,iceland,2020,4.46377481487081
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,ISL,Iceland,iceland,2021,5.81227571822743
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,ISL,Iceland,iceland,2022,4.87771243846275
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,ISL,Iceland,iceland,2023,4.93296364385632
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,IND,India,india,2014,51.6872206933655
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,IND,India,india,2015,51.4355933740253
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,IND,India,india,2016,54.4218755239322
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,IND,India,india,2017,55.1724251484484
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,IND,India,india,2018,56.6795240921875
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,IND,India,india,2019,53.5981486621548
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,IND,India,india,2020,52.1933674059995
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,IND,India,india,2021,55.6234726382873
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,IND,India,india,2022,50.6577446303517
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,IND,India,india,2023,54.0522242217331
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,IDN,Indonesia,indonesia,2014,23.9061448888613
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,IDN,Indonesia,indonesia,2015,25.6063125890807
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,IDN,Indonesia,indonesia,2016,20.9556285202781
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,IDN,Indonesia,indonesia,2017,17.8027910767602
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,IDN,Indonesia,indonesia,2018,20.3645339845943
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,IDN,Indonesia,indonesia,2019,23.9728901300149
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,IDN,Indonesia,indonesia,2020,18.8647326240401
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,IDN,Indonesia,indonesia,2021,19.9850538348218
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,IDN,Indonesia,indonesia,2022,19.7659265420197
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,IDN,Indonesia,indonesia,2023,20.8444642120249
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,IRN,"Iran, Islamic Rep.",iran-islamic-rep,2014,39.6402680545656
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,IRN,"Iran, Islamic Rep.",iran-islamic-rep,2015,40.7995075467019
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,IRN,"Iran, Islamic Rep.",iran-islamic-rep,2016,39.6507104954164
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,IRN,"Iran, Islamic Rep.",iran-islamic-rep,2017,40.0923628918798
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,IRN,"Iran, Islamic Rep.",iran-islamic-rep,2018,41.7863693968445
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,IRN,"Iran, Islamic Rep.",iran-islamic-rep,2019,39.3567217936452
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,IRN,"Iran, Islamic Rep.",iran-islamic-rep,2020,38.7645483904147
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,IRN,"Iran, Islamic Rep.",iran-islamic-rep,2021,41.088278911137
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,IRN,"Iran, Islamic Rep.",iran-islamic-rep,2022,43.8957340729139
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,IRN,"Iran, Islamic Rep.",iran-islamic-rep,2023,40.2453897732326
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,IRQ,Iraq,iraq,2014,47.4866517700349
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,IRQ,Iraq,iraq,2015,52.5324989931432
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,IRQ,Iraq,iraq,2016,49.4313239497814
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,IRQ,Iraq,iraq,2017,47.5437702256019
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,IRQ,Iraq,iraq,2018,51.717685614606
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,IRQ,Iraq,iraq,2019,45.7010021473815
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,IRQ,Iraq,iraq,2020,47.6300446099296
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,IRQ,Iraq,iraq,2021,48.7958205411035
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,IRQ,Iraq,iraq,2022,59.5284377287451
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,IRQ,Iraq,iraq,2023,49.4713662187955
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,IRL,Ireland,ireland,2014,8.36819428856524
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,IRL,Ireland,ireland,2015,7.74862352557972
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,IRL,Ireland,ireland,2016,7.86032745252486
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,IRL,Ireland,ireland,2017,7.09611700560255
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,IRL,Ireland,ireland,2018,7.79168997270246
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,IRL,Ireland,ireland,2019,8.57888040778008
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,IRL,Ireland,ireland,2020,7.81294532464159
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,IRL,Ireland,ireland,2021,8.08642354824427
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,IRL,Ireland,ireland,2022,8.10103504227002
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,IRL,Ireland,ireland,2023,7.51222073505132
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,ISR,Israel,israel,2014,20.0398989757489
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,ISR,Israel,israel,2015,22.7224413371307
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,ISR,Israel,israel,2016,19.6556791216954
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,ISR,Israel,israel,2017,20.3616024430015
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,ISR,Israel,israel,2018,22.0100927078823
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,ISR,Israel,israel,2019,22.6047775086382
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,ISR,Israel,israel,2020,21.4862164788286
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,ISR,Israel,israel,2021,21.2769390267208
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,ISR,Israel,israel,2022,23.0791533108637
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,ISR,Israel,israel,2023,21.9008483431459
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,ITA,Italy,italy,2014,15.7660884912533
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,ITA,Italy,italy,2015,18.409853261327
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,ITA,Italy,italy,2016,16.2143936050841
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,ITA,Italy,italy,2017,17.3177234438316
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,ITA,Italy,italy,2018,15.6845265296165
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,ITA,Italy,italy,2019,14.9904134967112
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,ITA,Italy,italy,2020,15.4110266691012
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,ITA,Italy,italy,2021,14.908654546733
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,ITA,Italy,italy,2022,16.2350417959884
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,ITA,Italy,italy,2023,14.291805636343
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,JAM,Jamaica,jamaica,2014,22.042085629123
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,JAM,Jamaica,jamaica,2015,21.2229913374774
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,JAM,Jamaica,jamaica,2016,20.423771755418
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,JAM,Jamaica,jamaica,2017,20.7025205567437
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,JAM,Jamaica,jamaica,2018,21.0387474845844
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,JAM,Jamaica,jamaica,2019,21.0265683890828
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,JAM,Jamaica,jamaica,2020,22.2580622432181
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,JAM,Jamaica,jamaica,2021,22.2134550045398
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,JAM,Jamaica,jamaica,2022,20.7985769822432
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,JAM,Jamaica,jamaica,2023,21.6535070203861
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,JPN,Japan,japan,2014,13.7128361071022
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,JPN,Japan,japan,2015,13.4624426415411
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,JPN,Japan,japan,2016,12.3114727897793
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,JPN,Japan,japan,2017,12.1938326247838
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,JPN,Japan,japan,2018,12.4060098636232
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,JPN,Japan,japan,2019,11.9970236725114
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,JPN,Japan,japan,2020,11.2359883823418
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,JPN,Japan,japan,2021,11.541008097897
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,JPN,Japan,japan,2022,12.4368126972419
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,JPN,Japan,japan,2023,11.4519383176575
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,JOR,Jordan,jordan,2014,28.8641500064179
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,JOR,Jordan,jordan,2015,32.905357512385
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,JOR,Jordan,jordan,2016,30.9872997293874
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,JOR,Jordan,jordan,2017,30.2565692480451
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,JOR,Jordan,jordan,2018,31.7567413179411
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,JOR,Jordan,jordan,2019,32.1645840142968
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,JOR,Jordan,jordan,2020,34.5689113833928
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,JOR,Jordan,jordan,2021,30.9456076388942
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,JOR,Jordan,jordan,2022,33.3041989417809
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,JOR,Jordan,jordan,2023,32.6320116469358
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,KAZ,Kazakhstan,kazakhstan,2014,21.0581359557609
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,KAZ,Kazakhstan,kazakhstan,2015,20.4100787212913
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,KAZ,Kazakhstan,kazakhstan,2016,19.0781512426342
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,KAZ,Kazakhstan,kazakhstan,2017,20.2247266404274
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,KAZ,Kazakhstan,kazakhstan,2018,19.3045522190598
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,KAZ,Kazakhstan,kazakhstan,2019,20.6684838968766
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,KAZ,Kazakhstan,kazakhstan,2020,20.087431214828
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,KAZ,Kazakhstan,kazakhstan,2021,20.7882543073739
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,KAZ,Kazakhstan,kazakhstan,2022,18.9935714383546
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,KAZ,Kazakhstan,kazakhstan,2023,19.5961413356991
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,KEN,Kenya,kenya,2014,18.9023424497821
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,KEN,Kenya,kenya,2015,18.820575680392
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,KEN,Kenya,kenya,2016,19.368281863389
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,KEN,Kenya,kenya,2017,18.1123098167473
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,KEN,Kenya,kenya,2018,19.831438788068
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,KEN,Kenya,kenya,2019,20.2519023152347
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,KEN,Kenya,kenya,2020,22.7039455998975
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,KEN,Kenya,kenya,2021,20.7417100078724
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,KEN,Kenya,kenya,2022,20.77459729359
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,KEN,Kenya,kenya,2023,20.252365609383
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,KIR,Kiribati,kiribati,2014,4.43339267944434
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,KIR,Kiribati,kiribati,2015,5.8238864352796
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,KIR,Kiribati,kiribati,2016,3.62047786634097
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,KIR,Kiribati,kiribati,2017,3.83877401555163
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,KIR,Kiribati,kiribati,2018,3.89362028307718
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,KIR,Kiribati,kiribati,2019,5.51550544845506
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,KIR,Kiribati,kiribati,2020,4.06232279848312
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,KIR,Kiribati,kiribati,2021,3.46098456213132
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,KIR,Kiribati,kiribati,2022,3.727212239088
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,KIR,Kiribati,kiribati,2023,3.86704654760796
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,PRK,"Korea, Dem. People's Rep.",korea-dem-peoples-rep,2014,31.4243592964002
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,PRK,"Korea, Dem. People's Rep.",korea-dem-peoples-rep,2015,30.2908673375328
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,PRK,"Korea, Dem. People's Rep.",korea-dem-peoples-rep,2016,26.6256531175516
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,PRK,"Korea, Dem. People's Rep.",korea-dem-peoples-rep,2017,25.0740426656513
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,PRK,"Korea, Dem. People's Rep.",korea-dem-peoples-rep,2018,21.2255396176557
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,PRK,"Korea, Dem. People's Rep.",korea-dem-peoples-rep,2019,21.8392501100147
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,PRK,"Korea, Dem. People's Rep.",korea-dem-peoples-rep,2020,22.4221283947159
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,PRK,"Korea, Dem. People's Rep.",korea-dem-peoples-rep,2021,22.0593942623409
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,PRK,"Korea, Dem. People's Rep.",korea-dem-peoples-rep,2022,20.8382520100041
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,PRK,"Korea, Dem. People's Rep.",korea-dem-peoples-rep,2023,21.7761196310643
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,KOR,"Korea, Rep.",korea-rep,2014,26.2180431933715
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,KOR,"Korea, Rep.",korea-rep,2015,24.4993553122383
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,KOR,"Korea, Rep.",korea-rep,2016,24.1466305141789
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,KOR,"Korea, Rep.",korea-rep,2017,22.0902582801544
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,KOR,"Korea, Rep.",korea-rep,2018,21.4879640543293
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,KOR,"Korea, Rep.",korea-rep,2019,21.9795785125884
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,KOR,"Korea, Rep.",korea-rep,2020,20.9983697877048
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,KOR,"Korea, Rep.",korea-rep,2021,21.5452573537044
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,KOR,"Korea, Rep.",korea-rep,2022,23.4407513786108
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,KOR,"Korea, Rep.",korea-rep,2023,21.8940234142942
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,KWT,Kuwait,kuwait,2014,50.584892373606
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,KWT,Kuwait,kuwait,2015,66.6114667077254
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,KWT,Kuwait,kuwait,2016,57.0433246020645
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,KWT,Kuwait,kuwait,2017,61.9128670145551
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,KWT,Kuwait,kuwait,2018,64.5155749200156
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,KWT,Kuwait,kuwait,2019,57.825909998705
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,KWT,Kuwait,kuwait,2020,56.6337832700639
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,KWT,Kuwait,kuwait,2021,61.9693860366375
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,KWT,Kuwait,kuwait,2022,74.5017071155815
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,KWT,Kuwait,kuwait,2023,62.3484361793193
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,KGZ,Kyrgyz Republic,kyrgyz-republic,2014,20.5417189685172
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,KGZ,Kyrgyz Republic,kyrgyz-republic,2015,22.0816739835326
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,KGZ,Kyrgyz Republic,kyrgyz-republic,2016,20.8230917656033
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,KGZ,Kyrgyz Republic,kyrgyz-republic,2017,20.2012847258254
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,KGZ,Kyrgyz Republic,kyrgyz-republic,2018,20.618610766176
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,KGZ,Kyrgyz Republic,kyrgyz-republic,2019,22.2787139578049
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,KGZ,Kyrgyz Republic,kyrgyz-republic,2020,19.4331133080631
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,KGZ,Kyrgyz Republic,kyrgyz-republic,2021,21.825457176683
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,KGZ,Kyrgyz Republic,kyrgyz-republic,2022,18.6929404908521
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,KGZ,Kyrgyz Republic,kyrgyz-republic,2023,20.1239014514257
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,LAO,Lao PDR,lao-pdr,2014,29.0344510411324
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,LAO,Lao PDR,lao-pdr,2015,26.3119972717968
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,LAO,Lao PDR,lao-pdr,2016,29.6997914461852
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,LAO,Lao PDR,lao-pdr,2017,26.2823859911315
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,LAO,Lao PDR,lao-pdr,2018,26.1337944720036
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,LAO,Lao PDR,lao-pdr,2019,27.8703405333604
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,LAO,Lao PDR,lao-pdr,2020,28.0509542341447
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,LAO,Lao PDR,lao-pdr,2021,26.0671819322606
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,LAO,Lao PDR,lao-pdr,2022,25.3425878362043
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,LAO,Lao PDR,lao-pdr,2023,25.9762899979383
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,LVA,Latvia,latvia,2014,18.0540062502131
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,LVA,Latvia,latvia,2015,15.6579612436511
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,LVA,Latvia,latvia,2016,14.1216107325516
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,LVA,Latvia,latvia,2017,13.4377400322761
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,LVA,Latvia,latvia,2018,16.8899906770849
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,LVA,Latvia,latvia,2019,13.953687230057
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,LVA,Latvia,latvia,2020,14.0098212612214
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,LVA,Latvia,latvia,2021,15.6506457326208
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,LVA,Latvia,latvia,2022,13.9221548814057
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,LVA,Latvia,latvia,2023,13.0121664059875
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,LBN,Lebanon,lebanon,2014,24.4279933820689
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,LBN,Lebanon,lebanon,2015,27.3828783139307
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,LBN,Lebanon,lebanon,2016,24.9316985074041
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,LBN,Lebanon,lebanon,2017,25.8866709032818
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,LBN,Lebanon,lebanon,2018,26.9239143405591
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,LBN,Lebanon,lebanon,2019,27.8802089438784
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,LBN,Lebanon,lebanon,2020,26.0680786310559
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,LBN,Lebanon,lebanon,2021,25.2265566483814
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,LBN,Lebanon,lebanon,2022,27.98267173145
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,LBN,Lebanon,lebanon,2023,26.6948532836253
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,LSO,Lesotho,lesotho,2014,25.4588395682864
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,LSO,Lesotho,lesotho,2015,26.8565053563098
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,LSO,Lesotho,lesotho,2016,24.2640386142015
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,LSO,Lesotho,lesotho,2017,28.5820037049322
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,LSO,Lesotho,lesotho,2018,27.3648976277986
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,LSO,Lesotho,lesotho,2019,25.8844505340864
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,LSO,Lesotho,lesotho,2020,27.1007395853564
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,LSO,Lesotho,lesotho,2021,27.1127701740992
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,LSO,Lesotho,lesotho,2022,30.7558120221266
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,LSO,Lesotho,lesotho,2023,26.4379773450967
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,LBR,Liberia,liberia,2014,16.2110016557453
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,LBR,Liberia,liberia,2015,23.5651327737133
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,LBR,Liberia,liberia,2016,20.8967123118009
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,LBR,Liberia,liberia,2017,18.7390718632625
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,LBR,Liberia,liberia,2018,18.5562825239056
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,LBR,Liberia,liberia,2019,17.9585172295432
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,LBR,Liberia,liberia,2020,19.1348640047007
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,LBR,Liberia,liberia,2021,16.8624791037979
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,LBR,Liberia,liberia,2022,18.0264041675687
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,LBR,Liberia,liberia,2023,17.9178293051068
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,LBY,Libya,libya,2014,21.0489362107904
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,LBY,Libya,libya,2015,19.9465456229364
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,LBY,Libya,libya,2016,23.8023126391933
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,LBY,Libya,libya,2017,18.552971523378
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,LBY,Libya,libya,2018,23.4179656275532
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,LBY,Libya,libya,2019,20.0089753588808
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,LBY,Libya,libya,2020,18.8604995298583
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,LBY,Libya,libya,2021,22.0481982301485
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,LBY,Libya,libya,2022,23.18471682259
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,LBY,Libya,libya,2023,20.014492731108
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,LTU,Lithuania,lithuania,2014,16.2276879501807
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,LTU,Lithuania,lithuania,2015,14.3133444749514
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,LTU,Lithuania,lithuania,2016,12.6124099108903
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,LTU,Lithuania,lithuania,2017,12.5246833718152
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,LTU,Lithuania,lithuania,2018,14.399002431271
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,LTU,Lithuania,lithuania,2019,12.1457403238805
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,LTU,Lithuania,lithuania,2020,11.4345904384498
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,LTU,Lithuania,lithuania,2021,13.1257678749685
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,LTU,Lithuania,lithuania,2022,11.0994312721468
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,LTU,Lithuania,lithuania,2023,10.7455249948656
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,LUX,Luxembourg,luxembourg,2014,11.9599135966954
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,LUX,Luxembourg,luxembourg,2015,11.8855521357814
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,LUX,Luxembourg,luxembourg,2016,11.1847156808095
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,LUX,Luxembourg,luxembourg,2017,10.8211196454395
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,LUX,Luxembourg,luxembourg,2018,10.7862930810869
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,LUX,Luxembourg,luxembourg,2019,8.85302220354508
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,LUX,Luxembourg,luxembourg,2020,8.14727031655208
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,LUX,Luxembourg,luxembourg,2021,8.97511853947365
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,LUX,Luxembourg,luxembourg,2022,9.07553744912506
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,LUX,Luxembourg,luxembourg,2023,7.42989857852829
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,MDG,Madagascar,madagascar,2014,13.1020578242552
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,MDG,Madagascar,madagascar,2015,13.7841450363348
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,MDG,Madagascar,madagascar,2016,13.695425383947
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,MDG,Madagascar,madagascar,2017,13.0008399312331
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,MDG,Madagascar,madagascar,2018,12.9645700745608
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,MDG,Madagascar,madagascar,2019,13.7738240717124
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,MDG,Madagascar,madagascar,2020,12.3581851539272
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,MDG,Madagascar,madagascar,2021,12.7391892591544
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,MDG,Madagascar,madagascar,2022,13.7055222398519
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,MDG,Madagascar,madagascar,2023,12.3865755564591
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,MWI,Malawi,malawi,2014,16.9489573456288
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,MWI,Malawi,malawi,2015,17.9848717763978
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,MWI,Malawi,malawi,2016,16.5572785050634
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,MWI,Malawi,malawi,2017,16.0402550395062
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,MWI,Malawi,malawi,2018,18.7735651314743
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,MWI,Malawi,malawi,2019,19.596437811483
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,MWI,Malawi,malawi,2020,16.3899819196217
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,MWI,Malawi,malawi,2021,15.6967269641745
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,MWI,Malawi,malawi,2022,20.1661455127716
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,MWI,Malawi,malawi,2023,16.7211601349048
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,MYS,Malaysia,malaysia,2014,20.3905475120468
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,MYS,Malaysia,malaysia,2015,25.1876546150456
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,MYS,Malaysia,malaysia,2016,16.2387171304782
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,MYS,Malaysia,malaysia,2017,14.5249238687121
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,MYS,Malaysia,malaysia,2018,16.1560428708823
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,MYS,Malaysia,malaysia,2019,20.8986497768105
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,MYS,Malaysia,malaysia,2020,13.6599055069719
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,MYS,Malaysia,malaysia,2021,14.1005683018031
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,MYS,Malaysia,malaysia,2022,15.3331668435575
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,MYS,Malaysia,malaysia,2023,15.8650142432827
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,MDV,Maldives,maldives,2014,12.2486926110353
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,MDV,Maldives,maldives,2015,11.1503845232119
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,MDV,Maldives,maldives,2016,14.5794326937292
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,MDV,Maldives,maldives,2017,14.5259879904444
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,MDV,Maldives,maldives,2018,13.2730625254702
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,MDV,Maldives,maldives,2019,11.7717933697816
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,MDV,Maldives,maldives,2020,11.0615126425059
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,MDV,Maldives,maldives,2021,10.7460916544878
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,MDV,Maldives,maldives,2022,10.4145518024435
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,MDV,Maldives,maldives,2023,11.1624191226985
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,MLI,Mali,mali,2014,38.0175990022528
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,MLI,Mali,mali,2015,44.1720344790903
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,MLI,Mali,mali,2016,40.4660749221189
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,MLI,Mali,mali,2017,40.8271912539349
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,MLI,Mali,mali,2018,36.882182832004
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,MLI,Mali,mali,2019,35.4028018278016
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,MLI,Mali,mali,2020,34.6459248880864
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,MLI,Mali,mali,2021,34.9143864868661
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,MLI,Mali,mali,2022,37.3348886349998
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,MLI,Mali,mali,2023,35.5240450338273
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,MLT,Malta,malta,2014,11.7925867040285
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,MLT,Malta,malta,2015,12.947012247904
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,MLT,Malta,malta,2016,11.6920800498586
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,MLT,Malta,malta,2017,11.4503176028508
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,MLT,Malta,malta,2018,12.5364002038633
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,MLT,Malta,malta,2019,12.1152477005238
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,MLT,Malta,malta,2020,10.4163973243993
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,MLT,Malta,malta,2021,11.9224212348358
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,MLT,Malta,malta,2022,11.578291572615
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,MLT,Malta,malta,2023,10.8087176501156
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,MHL,Marshall Islands,marshall-islands,2014,4.61615336397155
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,MHL,Marshall Islands,marshall-islands,2015,5.10161447878408
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,MHL,Marshall Islands,marshall-islands,2016,4.14660751460666
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,MHL,Marshall Islands,marshall-islands,2017,4.27368597979375
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,MHL,Marshall Islands,marshall-islands,2018,4.76051299214661
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,MHL,Marshall Islands,marshall-islands,2019,3.99898349955786
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,MHL,Marshall Islands,marshall-islands,2020,4.22143509871356
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,MHL,Marshall Islands,marshall-islands,2021,4.27642742263445
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,MHL,Marshall Islands,marshall-islands,2022,4.75745122798474
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,MHL,Marshall Islands,marshall-islands,2023,4.10159681023633
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,MRT,Mauritania,mauritania,2014,43.9453314705486
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,MRT,Mauritania,mauritania,2015,53.0162862976192
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,MRT,Mauritania,mauritania,2016,47.9118927509658
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,MRT,Mauritania,mauritania,2017,50.4527713237389
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,MRT,Mauritania,mauritania,2018,46.4676065172414
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,MRT,Mauritania,mauritania,2019,43.6914963916805
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,MRT,Mauritania,mauritania,2020,45.4453206008517
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,MRT,Mauritania,mauritania,2021,48.987965577262
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,MRT,Mauritania,mauritania,2022,45.0399461631116
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,MRT,Mauritania,mauritania,2023,46.5013986975929
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,MUS,Mauritius,mauritius,2014,14.1799589328556
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,MUS,Mauritius,mauritius,2015,14.3194080246196
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,MUS,Mauritius,mauritius,2016,15.4318711050117
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,MUS,Mauritius,mauritius,2017,15.1861077816825
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,MUS,Mauritius,mauritius,2018,15.155739276173
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,MUS,Mauritius,mauritius,2019,15.0236819864042
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,MUS,Mauritius,mauritius,2020,14.1375462211663
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,MUS,Mauritius,mauritius,2021,14.2401161185035
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,MUS,Mauritius,mauritius,2022,15.054806246095
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,MUS,Mauritius,mauritius,2023,14.0610818595338
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,MEX,Mexico,mexico,2014,15.9348225773224
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,MEX,Mexico,mexico,2015,17.0032678302327
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,MEX,Mexico,mexico,2016,16.5326816284491
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,MEX,Mexico,mexico,2017,16.8285883947461
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,MEX,Mexico,mexico,2018,16.3313895424634
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,MEX,Mexico,mexico,2019,17.0845735836968
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,MEX,Mexico,mexico,2020,16.7237606198387
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,MEX,Mexico,mexico,2021,16.8243083628705
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,MEX,Mexico,mexico,2022,16.6329908517605
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,MEX,Mexico,mexico,2023,16.6099613756465
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,FSM,"Micronesia, Fed. Sts.",micronesia-fed-sts,2014,4.44778702195999
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,FSM,"Micronesia, Fed. Sts.",micronesia-fed-sts,2015,4.67269224808772
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,FSM,"Micronesia, Fed. Sts.",micronesia-fed-sts,2016,3.79572363222193
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,FSM,"Micronesia, Fed. Sts.",micronesia-fed-sts,2017,3.57454119865152
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,FSM,"Micronesia, Fed. Sts.",micronesia-fed-sts,2018,4.0495257466137
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,FSM,"Micronesia, Fed. Sts.",micronesia-fed-sts,2019,3.78243790247913
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,FSM,"Micronesia, Fed. Sts.",micronesia-fed-sts,2020,3.52255056217135
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,FSM,"Micronesia, Fed. Sts.",micronesia-fed-sts,2021,3.56978052028658
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,FSM,"Micronesia, Fed. Sts.",micronesia-fed-sts,2022,4.02973932425934
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,FSM,"Micronesia, Fed. Sts.",micronesia-fed-sts,2023,3.51665334908193
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,MDA,Moldova,moldova,2014,18.2815441721705
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,MDA,Moldova,moldova,2015,16.1940784684247
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,MDA,Moldova,moldova,2016,16.8919990590563
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,MDA,Moldova,moldova,2017,18.1728690826482
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,MDA,Moldova,moldova,2018,17.1701947614032
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,MDA,Moldova,moldova,2019,14.3427633087153
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,MDA,Moldova,moldova,2020,15.5839032160318
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,MDA,Moldova,moldova,2021,15.613577613811
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,MDA,Moldova,moldova,2022,14.5523227409262
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,MDA,Moldova,moldova,2023,14.9450916480619
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,MCO,Monaco,monaco,2014,12.0304790831465
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,MCO,Monaco,monaco,2015,14.5244996149458
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,MCO,Monaco,monaco,2016,13.6873657068066
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,MCO,Monaco,monaco,2017,14.9755563478485
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,MCO,Monaco,monaco,2018,13.0509636858056
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,MCO,Monaco,monaco,2019,12.5583313612664
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,MCO,Monaco,monaco,2020,11.8257626601201
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,MCO,Monaco,monaco,2021,11.7314886869995
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,MCO,Monaco,monaco,2022,12.8418535012439
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,MCO,Monaco,monaco,2023,11.3779821797819
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,MNG,Mongolia,mongolia,2014,41.3215795985317
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,MNG,Mongolia,mongolia,2015,44.9009780607563
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,MNG,Mongolia,mongolia,2016,47.4794790864176
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,MNG,Mongolia,mongolia,2017,43.8021596765269
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,MNG,Mongolia,mongolia,2018,40.2796730056673
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,MNG,Mongolia,mongolia,2019,44.1529420963905
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,MNG,Mongolia,mongolia,2020,40.2206027753218
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,MNG,Mongolia,mongolia,2021,48.7495925005672
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,MNG,Mongolia,mongolia,2022,40.9215812032638
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,MNG,Mongolia,mongolia,2023,42.6916874423772
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,MNE,Montenegro,montenegro,2014,20.0824785795164
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,MNE,Montenegro,montenegro,2015,22.5059826956233
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,MNE,Montenegro,montenegro,2016,20.8028849006414
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,MNE,Montenegro,montenegro,2017,21.936038684055
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,MNE,Montenegro,montenegro,2018,22.1665156662132
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,MNE,Montenegro,montenegro,2019,19.9401337330817
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,MNE,Montenegro,montenegro,2020,19.452509792424
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,MNE,Montenegro,montenegro,2021,18.5616072203119
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,MNE,Montenegro,montenegro,2022,18.6822081301969
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,MNE,Montenegro,montenegro,2023,18.4546520922672
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,MAR,Morocco,morocco,2014,17.5128798204876
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,MAR,Morocco,morocco,2015,19.8670944049653
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,MAR,Morocco,morocco,2016,18.9602475540145
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,MAR,Morocco,morocco,2017,21.3269600699193
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,MAR,Morocco,morocco,2018,18.4571548078596
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,MAR,Morocco,morocco,2019,17.1600688643338
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,MAR,Morocco,morocco,2020,17.6745548244128
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,MAR,Morocco,morocco,2021,18.8808973994063
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,MAR,Morocco,morocco,2022,21.3232528983588
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,MAR,Morocco,morocco,2023,18.7206508843713
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,MOZ,Mozambique,mozambique,2014,13.9308842411649
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,MOZ,Mozambique,mozambique,2015,15.3240607793109
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,MOZ,Mozambique,mozambique,2016,13.9766493585289
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,MOZ,Mozambique,mozambique,2017,13.8170006960955
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,MOZ,Mozambique,mozambique,2018,15.8667809889386
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,MOZ,Mozambique,mozambique,2019,16.1353369294546
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,MOZ,Mozambique,mozambique,2020,13.0371538034339
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,MOZ,Mozambique,mozambique,2021,13.3097982315407
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,MOZ,Mozambique,mozambique,2022,16.045018396151
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,MOZ,Mozambique,mozambique,2023,13.7216828951578
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,MMR,Myanmar,myanmar,2014,36.4414765952555
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,MMR,Myanmar,myanmar,2015,34.6434473031534
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,MMR,Myanmar,myanmar,2016,35.5327407831665
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,MMR,Myanmar,myanmar,2017,33.5207335958746
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,MMR,Myanmar,myanmar,2018,36.1957092821377
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,MMR,Myanmar,myanmar,2019,36.7128668064078
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,MMR,Myanmar,myanmar,2020,36.8841217490584
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,MMR,Myanmar,myanmar,2021,36.8613783730995
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,MMR,Myanmar,myanmar,2022,32.8498528834077
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,MMR,Myanmar,myanmar,2023,35.0665284656219
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,NAM,Namibia,namibia,2014,14.6130988378326
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,NAM,Namibia,namibia,2015,16.433687883708
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,NAM,Namibia,namibia,2016,15.1750328135787
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,NAM,Namibia,namibia,2017,15.414596586429
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,NAM,Namibia,namibia,2018,16.5373639108224
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,NAM,Namibia,namibia,2019,15.4572528817777
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,NAM,Namibia,namibia,2020,14.4300441951521
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,NAM,Namibia,namibia,2021,14.4518731743436
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,NAM,Namibia,namibia,2022,16.6999376084699
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,NAM,Namibia,namibia,2023,14.2253008498779
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,NRU,Naoero,naoero,2014,5.82291031661379
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,NRU,Naoero,naoero,2015,6.84805862810455
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,NRU,Naoero,naoero,2016,4.69226889007317
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,NRU,Naoero,naoero,2017,4.5819518260082
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,NRU,Naoero,naoero,2018,4.84783250832234
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,NRU,Naoero,naoero,2019,6.82048241058318
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,NRU,Naoero,naoero,2020,4.28553056370211
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,NRU,Naoero,naoero,2021,4.02205182033666
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,NRU,Naoero,naoero,2022,4.36409314949647
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,NRU,Naoero,naoero,2023,4.83857913426453
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,NPL,Nepal,nepal,2014,50.6917645882859
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,NPL,Nepal,nepal,2015,52.0893526071468
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,NPL,Nepal,nepal,2016,51.9068894312371
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,NPL,Nepal,nepal,2017,53.0342594326735
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,NPL,Nepal,nepal,2018,59.5306238818063
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,NPL,Nepal,nepal,2019,54.2758746113853
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,NPL,Nepal,nepal,2020,51.1333778512821
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,NPL,Nepal,nepal,2021,56.8352288944933
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,NPL,Nepal,nepal,2022,50.6322528228936
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,NPL,Nepal,nepal,2023,53.2003436952498
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,NLD,Netherlands,netherlands,2014,13.3086643474591
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,NLD,Netherlands,netherlands,2015,12.0566403406417
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,NLD,Netherlands,netherlands,2016,11.7209776911577
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,NLD,Netherlands,netherlands,2017,11.512544838837
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,NLD,Netherlands,netherlands,2018,12.166093154962
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,NLD,Netherlands,netherlands,2019,10.5448242918594
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,NLD,Netherlands,netherlands,2020,8.95977219371951
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,NLD,Netherlands,netherlands,2021,10.0302491904906
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,NLD,Netherlands,netherlands,2022,9.71599320228502
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,NLD,Netherlands,netherlands,2023,8.58757364083248
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,NZL,New Zealand,new-zealand,2014,6.46803978335128
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,NZL,New Zealand,new-zealand,2015,6.58301243029768
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,NZL,New Zealand,new-zealand,2016,6.60079804628658
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,NZL,New Zealand,new-zealand,2017,6.6454612514251
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,NZL,New Zealand,new-zealand,2018,6.64524347769575
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,NZL,New Zealand,new-zealand,2019,7.72371069620344
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,NZL,New Zealand,new-zealand,2020,7.05142839254853
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,NZL,New Zealand,new-zealand,2021,6.64525633790746
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,NZL,New Zealand,new-zealand,2022,6.98542238085309
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,NZL,New Zealand,new-zealand,2023,6.88138507182829
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,NIC,Nicaragua,nicaragua,2014,19.0966063692655
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,NIC,Nicaragua,nicaragua,2015,20.8272949678995
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,NIC,Nicaragua,nicaragua,2016,19.9336354891463
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,NIC,Nicaragua,nicaragua,2017,20.1452148940178
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,NIC,Nicaragua,nicaragua,2018,21.1687703840053
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,NIC,Nicaragua,nicaragua,2019,20.2131179025699
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,NIC,Nicaragua,nicaragua,2020,21.6853479304391
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,NIC,Nicaragua,nicaragua,2021,20.0656114146273
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,NIC,Nicaragua,nicaragua,2022,20.8229199248067
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,NIC,Nicaragua,nicaragua,2023,20.4180839334698
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,NER,Niger,niger,2014,60.767919137322
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,NER,Niger,niger,2015,82.5855382638443
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,NER,Niger,niger,2016,77.7870856281203
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,NER,Niger,niger,2017,70.1168422586214
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,NER,Niger,niger,2018,59.7807710942008
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,NER,Niger,niger,2019,55.4593541424912
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,NER,Niger,niger,2020,65.2328825383295
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,NER,Niger,niger,2021,62.6985995228804
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,NER,Niger,niger,2022,74.5735734758223
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,NER,Niger,niger,2023,65.2302894952218
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,NGA,Nigeria,nigeria,2014,54.1305836870948
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,NGA,Nigeria,nigeria,2015,75.1290695732099
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,NGA,Nigeria,nigeria,2016,69.3722566585403
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,NGA,Nigeria,nigeria,2017,68.2246345183228
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,NGA,Nigeria,nigeria,2018,60.0682766381431
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,NGA,Nigeria,nigeria,2019,56.1742360202495
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,NGA,Nigeria,nigeria,2020,63.7025276792271
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,NGA,Nigeria,nigeria,2021,63.7505486555452
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,NGA,Nigeria,nigeria,2022,70.6169092406565
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,NGA,Nigeria,nigeria,2023,65.740618883028
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,MKD,North Macedonia,north-macedonia,2014,25.7464515399391
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,MKD,North Macedonia,north-macedonia,2015,26.8430932065257
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,MKD,North Macedonia,north-macedonia,2016,24.8400819974107
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,MKD,North Macedonia,north-macedonia,2017,24.1167064829734
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,MKD,North Macedonia,north-macedonia,2018,25.4520876085665
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,MKD,North Macedonia,north-macedonia,2019,23.5530919085053
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,MKD,North Macedonia,north-macedonia,2020,22.5072186688488
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,MKD,North Macedonia,north-macedonia,2021,22.1217769876626
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,MKD,North Macedonia,north-macedonia,2022,22.5016591432148
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,MKD,North Macedonia,north-macedonia,2023,21.8117148685703
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,MNP,Northern Mariana Islands,northern-mariana-islands,2014,3.81345144663384
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,MNP,Northern Mariana Islands,northern-mariana-islands,2015,3.9492585987962
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,MNP,Northern Mariana Islands,northern-mariana-islands,2016,3.3293435951051
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,MNP,Northern Mariana Islands,northern-mariana-islands,2017,3.19809061809497
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,MNP,Northern Mariana Islands,northern-mariana-islands,2018,2.79719027461774
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,MNP,Northern Mariana Islands,northern-mariana-islands,2019,2.70919709191082
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,MNP,Northern Mariana Islands,northern-mariana-islands,2020,2.42633036438328
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,MNP,Northern Mariana Islands,northern-mariana-islands,2021,2.78361494766136
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,MNP,Northern Mariana Islands,northern-mariana-islands,2022,2.79578101262798
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,MNP,Northern Mariana Islands,northern-mariana-islands,2023,2.67817942323547
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,NOR,Norway,norway,2014,7.15094713440871
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,NOR,Norway,norway,2015,6.22560099325305
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,NOR,Norway,norway,2016,6.37541015422384
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,NOR,Norway,norway,2017,5.87906686802138
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,NOR,Norway,norway,2018,6.69546303416924
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,NOR,Norway,norway,2019,6.1522585458121
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,NOR,Norway,norway,2020,5.35135775741965
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,NOR,Norway,norway,2021,6.32535191211004
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,NOR,Norway,norway,2022,6.02028911555586
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,NOR,Norway,norway,2023,5.52141079375347
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,OMN,Oman,oman,2014,41.5793397713907
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,OMN,Oman,oman,2015,46.8966290907909
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,OMN,Oman,oman,2016,45.2571660471688
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,OMN,Oman,oman,2017,45.9592061206611
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,OMN,Oman,oman,2018,50.482984007318
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,OMN,Oman,oman,2019,45.6314297510403
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,OMN,Oman,oman,2020,42.0392152380277
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,OMN,Oman,oman,2021,45.7566725913839
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,OMN,Oman,oman,2022,52.137724533898
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,OMN,Oman,oman,2023,46.8557577090985
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,PAK,Pakistan,pakistan,2014,54.726513458073
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,PAK,Pakistan,pakistan,2015,57.7003410851012
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,PAK,Pakistan,pakistan,2016,56.6204998946239
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,PAK,Pakistan,pakistan,2017,56.6781961188465
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,PAK,Pakistan,pakistan,2018,61.4979947410089
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,PAK,Pakistan,pakistan,2019,53.4624424408059
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,PAK,Pakistan,pakistan,2020,54.8397942743298
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,PAK,Pakistan,pakistan,2021,58.590150324952
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,PAK,Pakistan,pakistan,2022,57.8617671689119
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,PAK,Pakistan,pakistan,2023,58.3745179541935
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,PLW,Palau,palau,2014,6.96055456731745
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,PLW,Palau,palau,2015,7.87637333715843
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,PLW,Palau,palau,2016,5.57833461668942
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,PLW,Palau,palau,2017,5.05589428871607
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,PLW,Palau,palau,2018,5.53583243149639
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,PLW,Palau,palau,2019,5.50881259741769
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,PLW,Palau,palau,2020,4.4376300199508
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,PLW,Palau,palau,2021,5.02301222684776
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,PLW,Palau,palau,2022,5.26057416498998
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,PLW,Palau,palau,2023,4.94109970714801
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,PAN,Panama,panama,2014,15.9619986030478
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,PAN,Panama,panama,2015,16.9783062456346
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,PAN,Panama,panama,2016,15.5946159096021
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,PAN,Panama,panama,2017,14.7627345637305
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,PAN,Panama,panama,2018,14.8426450709261
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,PAN,Panama,panama,2019,15.3498636744005
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,PAN,Panama,panama,2020,15.1907401233296
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,PAN,Panama,panama,2021,14.7545659474275
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,PAN,Panama,panama,2022,15.213921782961
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,PAN,Panama,panama,2023,15.1210531361735
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,PNG,Papua New Guinea,papua-new-guinea,2014,14.8930727899941
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,PNG,Papua New Guinea,papua-new-guinea,2015,14.743611914979
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,PNG,Papua New Guinea,papua-new-guinea,2016,13.4848911862133
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,PNG,Papua New Guinea,papua-new-guinea,2017,14.6312524458782
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,PNG,Papua New Guinea,papua-new-guinea,2018,14.185410897229
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,PNG,Papua New Guinea,papua-new-guinea,2019,13.9721134528645
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,PNG,Papua New Guinea,papua-new-guinea,2020,13.2697819572662
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,PNG,Papua New Guinea,papua-new-guinea,2021,14.6480533757505
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,PNG,Papua New Guinea,papua-new-guinea,2022,16.0909144747822
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,PNG,Papua New Guinea,papua-new-guinea,2023,14.1117516188413
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,PRY,Paraguay,paraguay,2014,14.1013413972108
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,PRY,Paraguay,paraguay,2015,15.0240132610652
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,PRY,Paraguay,paraguay,2016,14.0940444745212
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,PRY,Paraguay,paraguay,2017,14.305664925717
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,PRY,Paraguay,paraguay,2018,13.0344251532456
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,PRY,Paraguay,paraguay,2019,16.398596736735
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,PRY,Paraguay,paraguay,2020,19.6466878417044
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,PRY,Paraguay,paraguay,2021,15.7732462771943
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,PRY,Paraguay,paraguay,2022,14.3967643392135
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,PRY,Paraguay,paraguay,2023,15.327993717276
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,PER,Peru,peru,2014,27.1057918484588
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,PER,Peru,peru,2015,29.2744836705899
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,PER,Peru,peru,2016,30.5613699272767
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,PER,Peru,peru,2017,31.2625158525163
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,PER,Peru,peru,2018,31.1151867646505
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,PER,Peru,peru,2019,30.672466480308
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,PER,Peru,peru,2020,29.8567440111987
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,PER,Peru,peru,2021,28.9466302805559
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,PER,Peru,peru,2022,32.4787651622913
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,PER,Peru,peru,2023,31.0938536450575
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,PHL,Philippines,philippines,2014,22.6948139010066
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,PHL,Philippines,philippines,2015,22.5811049721656
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,PHL,Philippines,philippines,2016,21.8003003003794
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,PHL,Philippines,philippines,2017,22.8372345468098
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,PHL,Philippines,philippines,2018,22.1392871673127
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,PHL,Philippines,philippines,2019,23.1871442405274
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,PHL,Philippines,philippines,2020,21.7674946627007
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,PHL,Philippines,philippines,2021,22.7416729471695
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,PHL,Philippines,philippines,2022,24.241932485757
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,PHL,Philippines,philippines,2023,22.2053003753671
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,POL,Poland,poland,2014,23.6086177841208
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,POL,Poland,poland,2015,21.6047533383556
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,POL,Poland,poland,2016,20.9364845038375
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,POL,Poland,poland,2017,21.5252071625491
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,POL,Poland,poland,2018,22.0327726817794
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,POL,Poland,poland,2019,18.1315337173154
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,POL,Poland,poland,2020,16.4409892974788
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,POL,Poland,poland,2021,18.6068862351858
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,POL,Poland,poland,2022,15.8902118298564
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,POL,Poland,poland,2023,16.522574789688
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,PRT,Portugal,portugal,2014,8.15121248648451
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,PRT,Portugal,portugal,2015,10.0582058200824
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,PRT,Portugal,portugal,2016,8.91077232807693
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,PRT,Portugal,portugal,2017,9.84270133550553
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,PRT,Portugal,portugal,2018,9.68646955246185
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,PRT,Portugal,portugal,2019,8.28261825252783
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,PRT,Portugal,portugal,2020,8.74778129241256
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,PRT,Portugal,portugal,2021,8.90743352046322
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,PRT,Portugal,portugal,2022,9.24389572463552
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,PRT,Portugal,portugal,2023,8.76550462748695
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,PRI,Puerto Rico (US),puerto-rico-us,2014,6.57500830115424
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,PRI,Puerto Rico (US),puerto-rico-us,2015,6.68996473732767
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,PRI,Puerto Rico (US),puerto-rico-us,2016,7.04293789205473
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,PRI,Puerto Rico (US),puerto-rico-us,2017,8.18928850764043
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,PRI,Puerto Rico (US),puerto-rico-us,2018,8.2042430017841
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,PRI,Puerto Rico (US),puerto-rico-us,2019,7.81865371111426
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,PRI,Puerto Rico (US),puerto-rico-us,2020,8.15921183568029
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,PRI,Puerto Rico (US),puerto-rico-us,2021,8.38041523934302
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,PRI,Puerto Rico (US),puerto-rico-us,2022,6.33587921198145
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,PRI,Puerto Rico (US),puerto-rico-us,2023,7.83963023115694
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,QAT,Qatar,qatar,2014,90.7022898024857
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,QAT,Qatar,qatar,2015,109.454607666153
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,QAT,Qatar,qatar,2016,106.116597718857
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,QAT,Qatar,qatar,2017,107.664866223184
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,QAT,Qatar,qatar,2018,107.786961140147
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,QAT,Qatar,qatar,2019,99.8585340961987
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,QAT,Qatar,qatar,2020,99.1991402350416
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,QAT,Qatar,qatar,2021,107.889879004395
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,QAT,Qatar,qatar,2022,111.914953972534
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,QAT,Qatar,qatar,2023,107.758571527846
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,ROU,Romania,romania,2014,18.2655082722918
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,ROU,Romania,romania,2015,18.0989374056679
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,ROU,Romania,romania,2016,18.1070416748429
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,ROU,Romania,romania,2017,20.2743046720324
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,ROU,Romania,romania,2018,18.7538854964325
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,ROU,Romania,romania,2019,16.4166768529099
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,ROU,Romania,romania,2020,16.0420354209434
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,ROU,Romania,romania,2021,16.1003744255086
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,ROU,Romania,romania,2022,16.410091955998
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,ROU,Romania,romania,2023,16.007729806639
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,RUS,Russian Federation,russian-federation,2014,14.6545009824598
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,RUS,Russian Federation,russian-federation,2015,13.0585263767984
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,RUS,Russian Federation,russian-federation,2016,13.5758857302309
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,RUS,Russian Federation,russian-federation,2017,13.7415064507149
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,RUS,Russian Federation,russian-federation,2018,12.6740675593912
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,RUS,Russian Federation,russian-federation,2019,12.5569592919877
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,RUS,Russian Federation,russian-federation,2020,12.444538795419
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,RUS,Russian Federation,russian-federation,2021,12.9278827390739
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,RUS,Russian Federation,russian-federation,2022,11.7967766756222
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,RUS,Russian Federation,russian-federation,2023,11.5661567768194
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,RWA,Rwanda,rwanda,2014,36.5113738855701
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,RWA,Rwanda,rwanda,2015,39.1273737775822
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,RWA,Rwanda,rwanda,2016,38.9146420850134
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,RWA,Rwanda,rwanda,2017,32.9065245496364
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,RWA,Rwanda,rwanda,2018,32.1513532416355
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,RWA,Rwanda,rwanda,2019,40.1780502490937
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,RWA,Rwanda,rwanda,2020,38.4056047935603
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,RWA,Rwanda,rwanda,2021,37.0965668074397
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,RWA,Rwanda,rwanda,2022,36.1201417686153
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,RWA,Rwanda,rwanda,2023,36.0064247681194
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,WSM,Samoa,samoa,2014,4.65736656401817
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,WSM,Samoa,samoa,2015,5.22519040529138
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,WSM,Samoa,samoa,2016,4.63147857019643
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,WSM,Samoa,samoa,2017,4.87913886142337
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,WSM,Samoa,samoa,2018,4.59634788228666
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,WSM,Samoa,samoa,2019,4.46225677520877
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,WSM,Samoa,samoa,2020,4.49365769010027
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,WSM,Samoa,samoa,2021,3.68268675074482
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,WSM,Samoa,samoa,2022,5.32741204590433
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,WSM,Samoa,samoa,2023,4.57949918534889
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,SMR,San Marino,san-marino,2014,12.992551049976
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,SMR,San Marino,san-marino,2015,16.5751065118508
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,SMR,San Marino,san-marino,2016,13.5133279908288
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,SMR,San Marino,san-marino,2017,13.9808125009278
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,SMR,San Marino,san-marino,2018,13.2537968390759
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,SMR,San Marino,san-marino,2019,12.4853144948181
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,SMR,San Marino,san-marino,2020,12.9926523461508
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,SMR,San Marino,san-marino,2021,11.7981796012366
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,SMR,San Marino,san-marino,2022,16.6961546451697
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,SMR,San Marino,san-marino,2023,12.7360737522911
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,STP,São Tomé and Principe,sao-tome-and-principe,2014,12.3095048044896
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,STP,São Tomé and Principe,sao-tome-and-principe,2015,18.7235197689483
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,STP,São Tomé and Principe,sao-tome-and-principe,2016,16.7452732227187
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,STP,São Tomé and Principe,sao-tome-and-principe,2017,13.5589080411295
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,STP,São Tomé and Principe,sao-tome-and-principe,2018,12.8848816677863
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,STP,São Tomé and Principe,sao-tome-and-principe,2019,13.8008833750052
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,STP,São Tomé and Principe,sao-tome-and-principe,2020,15.8580599660339
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,STP,São Tomé and Principe,sao-tome-and-principe,2021,14.8156728919369
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,STP,São Tomé and Principe,sao-tome-and-principe,2022,14.9991986078849
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,STP,São Tomé and Principe,sao-tome-and-principe,2023,15.1195335259737
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,SAU,Saudi Arabia,saudi-arabia,2014,63.4135301727035
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,SAU,Saudi Arabia,saudi-arabia,2015,76.8126533634759
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,SAU,Saudi Arabia,saudi-arabia,2016,70.772740868008
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,SAU,Saudi Arabia,saudi-arabia,2017,73.9893846909783
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,SAU,Saudi Arabia,saudi-arabia,2018,72.6868758200635
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,SAU,Saudi Arabia,saudi-arabia,2019,71.1180092701773
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,SAU,Saudi Arabia,saudi-arabia,2020,68.3959671214439
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,SAU,Saudi Arabia,saudi-arabia,2021,73.6731291479972
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,SAU,Saudi Arabia,saudi-arabia,2022,77.7937502863318
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,SAU,Saudi Arabia,saudi-arabia,2023,73.5179752363051
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,SEN,Senegal,senegal,2014,38.8137391761983
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,SEN,Senegal,senegal,2015,47.635468588898
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,SEN,Senegal,senegal,2016,41.9387343120495
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,SEN,Senegal,senegal,2017,45.1130669066908
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,SEN,Senegal,senegal,2018,41.0132503890827
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,SEN,Senegal,senegal,2019,39.8433750730602
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,SEN,Senegal,senegal,2020,40.6552283701407
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,SEN,Senegal,senegal,2021,42.371884937796
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,SEN,Senegal,senegal,2022,39.328601950874
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,SEN,Senegal,senegal,2023,41.6483649398667
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,SRB,Serbia,serbia,2014,21.6558081952053
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,SRB,Serbia,serbia,2015,23.353865334596
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,SRB,Serbia,serbia,2016,22.997740231213
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,SRB,Serbia,serbia,2017,22.7319854295402
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,SRB,Serbia,serbia,2018,23.0376789441363
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,SRB,Serbia,serbia,2019,20.3036764511414
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,SRB,Serbia,serbia,2020,20.1427099429094
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,SRB,Serbia,serbia,2021,19.0942900855095
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,SRB,Serbia,serbia,2022,19.5487459666309
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,SRB,Serbia,serbia,2023,19.3375514552379
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,SYC,Seychelles,seychelles,2014,8.83068778842381
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,SYC,Seychelles,seychelles,2015,8.20990633490402
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,SYC,Seychelles,seychelles,2016,10.248860054287
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,SYC,Seychelles,seychelles,2017,10.2498809251156
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,SYC,Seychelles,seychelles,2018,10.1137902671916
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,SYC,Seychelles,seychelles,2019,10.1610838521016
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,SYC,Seychelles,seychelles,2020,8.57463821654768
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,SYC,Seychelles,seychelles,2021,8.80433921966237
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,SYC,Seychelles,seychelles,2022,9.65975870248236
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,SYC,Seychelles,seychelles,2023,9.25996565809024
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,SLE,Sierra Leone,sierra-leone,2014,20.3513212383783
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,SLE,Sierra Leone,sierra-leone,2015,26.6521495038632
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,SLE,Sierra Leone,sierra-leone,2016,24.6544965480112
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,SLE,Sierra Leone,sierra-leone,2017,23.2385153027455
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,SLE,Sierra Leone,sierra-leone,2018,24.0903839919268
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,SLE,Sierra Leone,sierra-leone,2019,22.5037713493302
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,SLE,Sierra Leone,sierra-leone,2020,22.6716833620106
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,SLE,Sierra Leone,sierra-leone,2021,21.3670032854365
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,SLE,Sierra Leone,sierra-leone,2022,22.3654861743939
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,SLE,Sierra Leone,sierra-leone,2023,22.461260523478
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,SGP,Singapore,singapore,2014,20.2243081592991
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,SGP,Singapore,singapore,2015,26.7934669461631
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,SGP,Singapore,singapore,2016,15.15931491639
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,SGP,Singapore,singapore,2017,14.3992673643153
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,SGP,Singapore,singapore,2018,16.0290550221245
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,SGP,Singapore,singapore,2019,18.8678146675534
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,SGP,Singapore,singapore,2020,12.2426173596677
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,SGP,Singapore,singapore,2021,13.8183890637078
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,SGP,Singapore,singapore,2022,15.0924840424926
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,SGP,Singapore,singapore,2023,15.1427300261359
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,SVK,Slovak Republic,slovak-republic,2014,18.9011040809801
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,SVK,Slovak Republic,slovak-republic,2015,18.8396221848105
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,SVK,Slovak Republic,slovak-republic,2016,17.5336882095409
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,SVK,Slovak Republic,slovak-republic,2017,18.3393922716846
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,SVK,Slovak Republic,slovak-republic,2018,18.2008458973454
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,SVK,Slovak Republic,slovak-republic,2019,15.0301935780905
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,SVK,Slovak Republic,slovak-republic,2020,13.9206622254945
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,SVK,Slovak Republic,slovak-republic,2021,15.2070816251722
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,SVK,Slovak Republic,slovak-republic,2022,13.7526914267728
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,SVK,Slovak Republic,slovak-republic,2023,13.7166673872216
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,SVN,Slovenia,slovenia,2014,14.8678983898954
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,SVN,Slovenia,slovenia,2015,17.2358779953467
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,SVN,Slovenia,slovenia,2016,15.9163654900552
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,SVN,Slovenia,slovenia,2017,16.1445814017531
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,SVN,Slovenia,slovenia,2018,16.1763751313729
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,SVN,Slovenia,slovenia,2019,13.2114748069236
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,SVN,Slovenia,slovenia,2020,13.2080480794718
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,SVN,Slovenia,slovenia,2021,12.7146140710229
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,SVN,Slovenia,slovenia,2022,13.6531875986125
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,SVN,Slovenia,slovenia,2023,12.5550625384956
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,SLB,Solomon Islands,solomon-islands,2014,10.3064800537523
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,SLB,Solomon Islands,solomon-islands,2015,10.0498585288009
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,SLB,Solomon Islands,solomon-islands,2016,9.84303587317893
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,SLB,Solomon Islands,solomon-islands,2017,11.0995743066285
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,SLB,Solomon Islands,solomon-islands,2018,10.3074168021894
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,SLB,Solomon Islands,solomon-islands,2019,9.7284833636979
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,SLB,Solomon Islands,solomon-islands,2020,9.10625881853873
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,SLB,Solomon Islands,solomon-islands,2021,8.16366216339273
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,SLB,Solomon Islands,solomon-islands,2022,9.82858130237828
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,SLB,Solomon Islands,solomon-islands,2023,9.76639967800624
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,SOM,"Somalia, Fed. Rep.",somalia-fed-rep,2014,18.0024064981226
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,SOM,"Somalia, Fed. Rep.",somalia-fed-rep,2015,17.2473026998493
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,SOM,"Somalia, Fed. Rep.",somalia-fed-rep,2016,17.3579225381559
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,SOM,"Somalia, Fed. Rep.",somalia-fed-rep,2017,19.3375433442262
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,SOM,"Somalia, Fed. Rep.",somalia-fed-rep,2018,20.1381693104178
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,SOM,"Somalia, Fed. Rep.",somalia-fed-rep,2019,18.2207563220574
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,SOM,"Somalia, Fed. Rep.",somalia-fed-rep,2020,18.2958569527041
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,SOM,"Somalia, Fed. Rep.",somalia-fed-rep,2021,16.8921929608927
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,SOM,"Somalia, Fed. Rep.",somalia-fed-rep,2022,20.0547758425621
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,SOM,"Somalia, Fed. Rep.",somalia-fed-rep,2023,18.5402586086237
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,ZAF,South Africa,south-africa,2014,26.7492908595649
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,ZAF,South Africa,south-africa,2015,28.496468461495
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,ZAF,South Africa,south-africa,2016,26.1436457596968
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,ZAF,South Africa,south-africa,2017,28.757630595136
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,ZAF,South Africa,south-africa,2018,27.7734234336948
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,ZAF,South Africa,south-africa,2019,28.8697691230442
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,ZAF,South Africa,south-africa,2020,28.3262173044747
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,ZAF,South Africa,south-africa,2021,27.7225927797214
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,ZAF,South Africa,south-africa,2022,28.5062817047988
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,ZAF,South Africa,south-africa,2023,27.7247110277789
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,SSD,South Sudan,south-sudan,2014,23.733978958488
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,SSD,South Sudan,south-sudan,2015,24.9650166354646
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,SSD,South Sudan,south-sudan,2016,24.559091928348
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,SSD,South Sudan,south-sudan,2017,25.3310370782276
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,SSD,South Sudan,south-sudan,2018,21.701051624981
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,SSD,South Sudan,south-sudan,2019,24.2274572216095
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,SSD,South Sudan,south-sudan,2020,23.0611499004342
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,SSD,South Sudan,south-sudan,2021,24.9020366181579
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,SSD,South Sudan,south-sudan,2022,24.2880356743608
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,SSD,South Sudan,south-sudan,2023,23.674692498997
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,ESP,Spain,spain,2014,10.22461137596
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,ESP,Spain,spain,2015,11.8085262869621
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,ESP,Spain,spain,2016,10.3473621764905
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,ESP,Spain,spain,2017,11.1658168739395
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,ESP,Spain,spain,2018,10.5034718641397
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,ESP,Spain,spain,2019,10.4338195896242
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,ESP,Spain,spain,2020,10.0910228471584
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,ESP,Spain,spain,2021,10.2366414392856
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,ESP,Spain,spain,2022,11.9338447646942
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,ESP,Spain,spain,2023,10.0808338779581
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,LKA,Sri Lanka,sri-lanka,2014,25.0108396744448
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,LKA,Sri Lanka,sri-lanka,2015,22.6801672806893
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,LKA,Sri Lanka,sri-lanka,2016,24.6700049853186
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,LKA,Sri Lanka,sri-lanka,2017,24.3181666680079
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,LKA,Sri Lanka,sri-lanka,2018,28.6882456623859
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,LKA,Sri Lanka,sri-lanka,2019,24.0032412073756
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,LKA,Sri Lanka,sri-lanka,2020,22.4205185814566
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,LKA,Sri Lanka,sri-lanka,2021,21.4624506663055
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,LKA,Sri Lanka,sri-lanka,2022,24.0274945850207
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,LKA,Sri Lanka,sri-lanka,2023,22.6820308390395
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,KNA,St. Kitts and Nevis,st-kitts-and-nevis,2014,8.14473154481854
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,KNA,St. Kitts and Nevis,st-kitts-and-nevis,2015,10.2206058863843
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,KNA,St. Kitts and Nevis,st-kitts-and-nevis,2016,9.05456012089952
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,KNA,St. Kitts and Nevis,st-kitts-and-nevis,2017,9.89757438592932
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,KNA,St. Kitts and Nevis,st-kitts-and-nevis,2018,9.18585702248337
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,KNA,St. Kitts and Nevis,st-kitts-and-nevis,2019,9.10209647176299
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,KNA,St. Kitts and Nevis,st-kitts-and-nevis,2020,8.94710367656993
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,KNA,St. Kitts and Nevis,st-kitts-and-nevis,2021,9.73771165912598
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,KNA,St. Kitts and Nevis,st-kitts-and-nevis,2022,8.26569398930937
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,KNA,St. Kitts and Nevis,st-kitts-and-nevis,2023,8.87073187526288
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,LCA,St. Lucia,st-lucia,2014,8.66576364000065
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,LCA,St. Lucia,st-lucia,2015,11.5831281189325
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,LCA,St. Lucia,st-lucia,2016,11.1399879387514
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,LCA,St. Lucia,st-lucia,2017,11.3773408446027
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,LCA,St. Lucia,st-lucia,2018,10.1218640322446
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,LCA,St. Lucia,st-lucia,2019,10.0433644573164
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,LCA,St. Lucia,st-lucia,2020,10.8326594343244
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,LCA,St. Lucia,st-lucia,2021,11.8233788131253
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,LCA,St. Lucia,st-lucia,2022,10.5002168552844
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,LCA,St. Lucia,st-lucia,2023,10.4259042064551
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,VCT,St. Vincent and the Grenadines,st-vincent-and-the-grenadines,2014,8.94105919686198
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,VCT,St. Vincent and the Grenadines,st-vincent-and-the-grenadines,2015,12.5349074034118
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,VCT,St. Vincent and the Grenadines,st-vincent-and-the-grenadines,2016,11.3993678626446
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,VCT,St. Vincent and the Grenadines,st-vincent-and-the-grenadines,2017,11.9404226539199
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,VCT,St. Vincent and the Grenadines,st-vincent-and-the-grenadines,2018,10.3483979209148
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,VCT,St. Vincent and the Grenadines,st-vincent-and-the-grenadines,2019,10.096952787385
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,VCT,St. Vincent and the Grenadines,st-vincent-and-the-grenadines,2020,10.5184428712392
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,VCT,St. Vincent and the Grenadines,st-vincent-and-the-grenadines,2021,11.8266935743069
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,VCT,St. Vincent and the Grenadines,st-vincent-and-the-grenadines,2022,10.6784215604209
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,VCT,St. Vincent and the Grenadines,st-vincent-and-the-grenadines,2023,10.6030079678565
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,SDN,Sudan,sudan,2014,35.0474316325894
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,SDN,Sudan,sudan,2015,40.3146727322112
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,SDN,Sudan,sudan,2016,41.0585744418074
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,SDN,Sudan,sudan,2017,41.5787617030802
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,SDN,Sudan,sudan,2018,38.282708646216
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,SDN,Sudan,sudan,2019,37.8890005473862
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,SDN,Sudan,sudan,2020,34.3098025601851
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,SDN,Sudan,sudan,2021,38.7008440663385
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,SDN,Sudan,sudan,2022,39.0125504379439
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,SDN,Sudan,sudan,2023,37.6123871383607
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,SUR,Suriname,suriname,2014,15.3725941750371
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,SUR,Suriname,suriname,2015,17.56389494989
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,SUR,Suriname,suriname,2016,16.0942350177461
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,SUR,Suriname,suriname,2017,16.0291956699412
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,SUR,Suriname,suriname,2018,15.2067277601013
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,SUR,Suriname,suriname,2019,15.7987241258274
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,SUR,Suriname,suriname,2020,15.5730446835819
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,SUR,Suriname,suriname,2021,16.9623559951022
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,SUR,Suriname,suriname,2022,16.0523575757927
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,SUR,Suriname,suriname,2023,15.670163102049
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,SWE,Sweden,sweden,2014,7.77583632803298
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,SWE,Sweden,sweden,2015,6.10764769999508
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,SWE,Sweden,sweden,2016,5.9758856179206
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,SWE,Sweden,sweden,2017,5.60053642140356
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,SWE,Sweden,sweden,2018,6.6338928167307
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,SWE,Sweden,sweden,2019,5.99033026849403
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,SWE,Sweden,sweden,2020,5.36986329823469
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,SWE,Sweden,sweden,2021,5.82496147194208
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,SWE,Sweden,sweden,2022,5.68785506406734
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,SWE,Sweden,sweden,2023,5.25938129137927
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,CHE,Switzerland,switzerland,2014,10.6761595852196
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,CHE,Switzerland,switzerland,2015,11.9291736649443
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,CHE,Switzerland,switzerland,2016,10.8708158779171
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,CHE,Switzerland,switzerland,2017,10.6863724663202
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,CHE,Switzerland,switzerland,2018,10.676114525677
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,CHE,Switzerland,switzerland,2019,9.18416349963332
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,CHE,Switzerland,switzerland,2020,9.12641120132556
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,CHE,Switzerland,switzerland,2021,9.5328942364051
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,CHE,Switzerland,switzerland,2022,10.174784111954
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,CHE,Switzerland,switzerland,2023,8.32022270668715
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,SYR,Syrian Arab Republic,syrian-arab-republic,2014,30.8871688855922
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,SYR,Syrian Arab Republic,syrian-arab-republic,2015,33.7719688246076
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,SYR,Syrian Arab Republic,syrian-arab-republic,2016,30.2961236206098
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,SYR,Syrian Arab Republic,syrian-arab-republic,2017,31.3974186663671
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,SYR,Syrian Arab Republic,syrian-arab-republic,2018,31.6475659968724
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,SYR,Syrian Arab Republic,syrian-arab-republic,2019,33.3703824963946
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,SYR,Syrian Arab Republic,syrian-arab-republic,2020,31.5710233679597
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,SYR,Syrian Arab Republic,syrian-arab-republic,2021,30.5681166315142
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,SYR,Syrian Arab Republic,syrian-arab-republic,2022,35.372994873473
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,SYR,Syrian Arab Republic,syrian-arab-republic,2023,32.0552019474512
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,TJK,Tajikistan,tajikistan,2014,30.8115594703019
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,TJK,Tajikistan,tajikistan,2015,30.7154145243743
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,TJK,Tajikistan,tajikistan,2016,31.3562334233332
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,TJK,Tajikistan,tajikistan,2017,33.0304616558698
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,TJK,Tajikistan,tajikistan,2018,33.3847568433032
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,TJK,Tajikistan,tajikistan,2019,31.0737152169277
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,TJK,Tajikistan,tajikistan,2020,31.4350206909239
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,TJK,Tajikistan,tajikistan,2021,34.7938330280456
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,TJK,Tajikistan,tajikistan,2022,34.3869193134356
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,TJK,Tajikistan,tajikistan,2023,33.3455362132125
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,TZA,Tanzania,tanzania,2014,20.3066252412462
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,TZA,Tanzania,tanzania,2015,20.9426794551394
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,TZA,Tanzania,tanzania,2016,20.4238282680824
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,TZA,Tanzania,tanzania,2017,18.6038900381073
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,TZA,Tanzania,tanzania,2018,19.7342269077772
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,TZA,Tanzania,tanzania,2019,22.0048939517856
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,TZA,Tanzania,tanzania,2020,22.5094861470273
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,TZA,Tanzania,tanzania,2021,20.59925012622
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,TZA,Tanzania,tanzania,2022,21.8389520235848
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,TZA,Tanzania,tanzania,2023,20.1699588964355
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,THA,Thailand,thailand,2014,25.7011739015786
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,THA,Thailand,thailand,2015,23.6111245475447
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,THA,Thailand,thailand,2016,25.8740486993818
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,THA,Thailand,thailand,2017,22.881037534554
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,THA,Thailand,thailand,2018,24.511740416507
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,THA,Thailand,thailand,2019,23.9611072205444
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,THA,Thailand,thailand,2020,25.1774583777729
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,THA,Thailand,thailand,2021,23.8087317782197
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,THA,Thailand,thailand,2022,23.7248825508583
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,THA,Thailand,thailand,2023,23.4870743016258
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,TLS,Timor-Leste,timor-leste,2014,13.5834038842576
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,TLS,Timor-Leste,timor-leste,2015,12.490147337453
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,TLS,Timor-Leste,timor-leste,2016,11.8445134580119
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,TLS,Timor-Leste,timor-leste,2017,12.8268070526523
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,TLS,Timor-Leste,timor-leste,2018,12.9263978009684
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,TLS,Timor-Leste,timor-leste,2019,13.1941882140533
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,TLS,Timor-Leste,timor-leste,2020,11.1527256829051
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,TLS,Timor-Leste,timor-leste,2021,12.917068808454
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,TLS,Timor-Leste,timor-leste,2022,12.7214619688248
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,TLS,Timor-Leste,timor-leste,2023,11.9874398587491
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,TGO,Togo,togo,2014,28.4948133827228
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,TGO,Togo,togo,2015,40.9415288577558
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,TGO,Togo,togo,2016,36.5458731418316
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,TGO,Togo,togo,2017,35.6873295462867
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,TGO,Togo,togo,2018,30.9430102097411
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,TGO,Togo,togo,2019,29.5326894869218
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,TGO,Togo,togo,2020,36.9850943715423
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,TGO,Togo,togo,2021,34.5087889494952
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,TGO,Togo,togo,2022,35.8141758880983
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,TGO,Togo,togo,2023,34.3346739146749
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,TON,Tonga,tonga,2014,4.29068443570693
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,TON,Tonga,tonga,2015,4.29235393370319
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,TON,Tonga,tonga,2016,4.06711231519456
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,TON,Tonga,tonga,2017,5.03657349502675
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,TON,Tonga,tonga,2018,4.53554715758946
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,TON,Tonga,tonga,2019,4.68432152745318
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,TON,Tonga,tonga,2020,4.32672957352497
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,TON,Tonga,tonga,2021,4.62303505862083
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,TON,Tonga,tonga,2022,5.30581978258027
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,TON,Tonga,tonga,2023,4.68916248431247
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,TTO,Trinidad and Tobago,trinidad-and-tobago,2014,12.4160387215375
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,TTO,Trinidad and Tobago,trinidad-and-tobago,2015,14.4193905549344
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,TTO,Trinidad and Tobago,trinidad-and-tobago,2016,14.5086208132573
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,TTO,Trinidad and Tobago,trinidad-and-tobago,2017,14.9085154190063
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,TTO,Trinidad and Tobago,trinidad-and-tobago,2018,12.9576145189546
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,TTO,Trinidad and Tobago,trinidad-and-tobago,2019,13.6004693726607
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,TTO,Trinidad and Tobago,trinidad-and-tobago,2020,13.9519458128988
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,TTO,Trinidad and Tobago,trinidad-and-tobago,2021,14.7081564101409
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,TTO,Trinidad and Tobago,trinidad-and-tobago,2022,14.4879289551393
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,TTO,Trinidad and Tobago,trinidad-and-tobago,2023,13.7770653891863
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,TUN,Tunisia,tunisia,2014,19.2788417723855
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,TUN,Tunisia,tunisia,2015,18.0712480880451
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,TUN,Tunisia,tunisia,2016,19.1640181719787
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,TUN,Tunisia,tunisia,2017,16.5337753021396
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,TUN,Tunisia,tunisia,2018,18.9546097979168
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,TUN,Tunisia,tunisia,2019,16.9323513605894
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,TUN,Tunisia,tunisia,2020,17.004974740635
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,TUN,Tunisia,tunisia,2021,20.064818139673
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,TUN,Tunisia,tunisia,2022,22.397309689228
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,TUN,Tunisia,tunisia,2023,18.874792802061
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,TUR,Türkiye,turkiye,2014,27.1304265961408
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,TUR,Türkiye,turkiye,2015,27.8628699204791
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,TUR,Türkiye,turkiye,2016,25.0696009071285
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,TUR,Türkiye,turkiye,2017,26.6452697088541
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,TUR,Türkiye,turkiye,2018,26.3300040473653
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,TUR,Türkiye,turkiye,2019,26.3268927229167
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,TUR,Türkiye,turkiye,2020,25.1652909229836
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,TUR,Türkiye,turkiye,2021,25.2242202848915
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,TUR,Türkiye,turkiye,2022,27.691660845571
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,TUR,Türkiye,turkiye,2023,26.4041601035213
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,TKM,Turkmenistan,turkmenistan,2014,32.8746009676061
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,TKM,Turkmenistan,turkmenistan,2015,29.4244377874705
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,TKM,Turkmenistan,turkmenistan,2016,27.7416729567261
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,TKM,Turkmenistan,turkmenistan,2017,30.9689652425293
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,TKM,Turkmenistan,turkmenistan,2018,33.0358136706851
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,TKM,Turkmenistan,turkmenistan,2019,28.0160189133278
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,TKM,Turkmenistan,turkmenistan,2020,28.717031653575
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,TKM,Turkmenistan,turkmenistan,2021,35.1310852664652
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,TKM,Turkmenistan,turkmenistan,2022,33.3624453104316
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,TKM,Turkmenistan,turkmenistan,2023,31.2475628480692
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,TUV,Tuvalu,tuvalu,2014,5.41657974605893
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,TUV,Tuvalu,tuvalu,2015,5.50517551068649
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,TUV,Tuvalu,tuvalu,2016,5.18943196841636
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,TUV,Tuvalu,tuvalu,2017,4.95464255884585
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,TUV,Tuvalu,tuvalu,2018,5.3079651241036
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,TUV,Tuvalu,tuvalu,2019,5.65115011483725
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,TUV,Tuvalu,tuvalu,2020,5.38072738218391
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,TUV,Tuvalu,tuvalu,2021,4.78158567274116
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,TUV,Tuvalu,tuvalu,2022,5.40102031406572
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,TUV,Tuvalu,tuvalu,2023,5.22404813151427
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,UGA,Uganda,uganda,2014,30.8166982571651
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,UGA,Uganda,uganda,2015,31.3216859781962
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,UGA,Uganda,uganda,2016,31.6549779811788
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,UGA,Uganda,uganda,2017,27.8046403871258
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,UGA,Uganda,uganda,2018,27.5743901013937
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,UGA,Uganda,uganda,2019,32.5735656593236
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,UGA,Uganda,uganda,2020,33.4244237039788
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,UGA,Uganda,uganda,2021,32.2662841882816
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,UGA,Uganda,uganda,2022,31.8919228193081
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,UGA,Uganda,uganda,2023,31.2148242708861
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,UKR,Ukraine,ukraine,2014,19.0428574115728
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,UKR,Ukraine,ukraine,2015,17.1448125227219
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,UKR,Ukraine,ukraine,2016,17.0736938308484
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,UKR,Ukraine,ukraine,2017,17.9482494182584
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,UKR,Ukraine,ukraine,2018,17.4384643248867
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,UKR,Ukraine,ukraine,2019,16.290163233447
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,UKR,Ukraine,ukraine,2020,15.9929635073004
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,UKR,Ukraine,ukraine,2021,15.7278049885396
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,UKR,Ukraine,ukraine,2022,14.0233703256144
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,UKR,Ukraine,ukraine,2023,14.854701604932
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,ARE,United Arab Emirates,united-arab-emirates,2014,50.625296563254
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,ARE,United Arab Emirates,united-arab-emirates,2015,58.4002194876441
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,ARE,United Arab Emirates,united-arab-emirates,2016,53.8883697624575
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,ARE,United Arab Emirates,united-arab-emirates,2017,55.7483527139541
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,ARE,United Arab Emirates,united-arab-emirates,2018,58.2253146383654
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,ARE,United Arab Emirates,united-arab-emirates,2019,55.0277222030034
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,ARE,United Arab Emirates,united-arab-emirates,2020,47.9198581382905
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,ARE,United Arab Emirates,united-arab-emirates,2021,56.3065448613774
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,ARE,United Arab Emirates,united-arab-emirates,2022,67.6947186324117
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,ARE,United Arab Emirates,united-arab-emirates,2023,57.1867315267375
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,GBR,United Kingdom,united-kingdom,2014,12.1572167997075
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,GBR,United Kingdom,united-kingdom,2015,10.4984654639443
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,GBR,United Kingdom,united-kingdom,2016,10.663101063838
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,GBR,United Kingdom,united-kingdom,2017,10.3650112571487
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,GBR,United Kingdom,united-kingdom,2018,10.6059076264199
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,GBR,United Kingdom,united-kingdom,2019,10.2890709531888
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,GBR,United Kingdom,united-kingdom,2020,9.52171570283834
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,GBR,United Kingdom,united-kingdom,2021,9.99579607939085
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,GBR,United Kingdom,united-kingdom,2022,10.016644435978
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,GBR,United Kingdom,united-kingdom,2023,9.46282991802458
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,USA,United States,united-states,2014,8.40808065839595
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,USA,United States,united-states,2015,8.05235034259419
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,USA,United States,united-states,2016,7.38419160282327
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,USA,United States,united-states,2017,7.69344314182502
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,USA,United States,united-states,2018,7.75750644568182
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,USA,United States,united-states,2019,7.26916299261301
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,USA,United States,united-states,2020,7.73512626395484
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,USA,United States,united-states,2021,8.231389869812
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,USA,United States,united-states,2022,7.4282378905124
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,USA,United States,united-states,2023,6.96804491055748
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,URY,Uruguay,uruguay,2014,11.4718002560743
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,URY,Uruguay,uruguay,2015,11.0493273798266
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,URY,Uruguay,uruguay,2016,11.0080912489609
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,URY,Uruguay,uruguay,2017,10.9276038649673
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,URY,Uruguay,uruguay,2018,10.8748352762654
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,URY,Uruguay,uruguay,2019,11.1840764177385
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,URY,Uruguay,uruguay,2020,11.9353074773879
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,URY,Uruguay,uruguay,2021,11.1461992677525
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,URY,Uruguay,uruguay,2022,11.789659192261
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,URY,Uruguay,uruguay,2023,10.8548023885457
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,UZB,Uzbekistan,uzbekistan,2014,32.3017805791929
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,UZB,Uzbekistan,uzbekistan,2015,32.031595288707
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,UZB,Uzbekistan,uzbekistan,2016,30.817417852674
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,UZB,Uzbekistan,uzbekistan,2017,32.4451966691614
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,UZB,Uzbekistan,uzbekistan,2018,32.6612147415155
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,UZB,Uzbekistan,uzbekistan,2019,32.5487636954353
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,UZB,Uzbekistan,uzbekistan,2020,32.3909036978102
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,UZB,Uzbekistan,uzbekistan,2021,34.2032324656807
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,UZB,Uzbekistan,uzbekistan,2022,32.8550742639477
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,UZB,Uzbekistan,uzbekistan,2023,32.7713715610547
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,VUT,Vanuatu,vanuatu,2014,7.3138439049624
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,VUT,Vanuatu,vanuatu,2015,7.66233756963041
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,VUT,Vanuatu,vanuatu,2016,7.45281458223244
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,VUT,Vanuatu,vanuatu,2017,8.76292382086906
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,VUT,Vanuatu,vanuatu,2018,8.36324062528587
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,VUT,Vanuatu,vanuatu,2019,7.21504177702019
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,VUT,Vanuatu,vanuatu,2020,6.11380443342958
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,VUT,Vanuatu,vanuatu,2021,6.1793223587946
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,VUT,Vanuatu,vanuatu,2022,7.28588304103265
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,VUT,Vanuatu,vanuatu,2023,6.9939431918878
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,VEN,"Venezuela, RB",venezuela-rb,2014,19.8547776368366
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,VEN,"Venezuela, RB",venezuela-rb,2015,22.0063448303827
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,VEN,"Venezuela, RB",venezuela-rb,2016,23.2252833450449
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,VEN,"Venezuela, RB",venezuela-rb,2017,22.1516227216032
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,VEN,"Venezuela, RB",venezuela-rb,2018,19.991246342024
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,VEN,"Venezuela, RB",venezuela-rb,2019,20.6730728456596
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,VEN,"Venezuela, RB",venezuela-rb,2020,19.318955226703
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,VEN,"Venezuela, RB",venezuela-rb,2021,18.171098677907
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,VEN,"Venezuela, RB",venezuela-rb,2022,18.7539898254168
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,VEN,"Venezuela, RB",venezuela-rb,2023,19.1983096563552
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,VNM,Viet Nam,viet-nam,2014,28.8284052890005
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,VNM,Viet Nam,viet-nam,2015,26.4370995849985
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,VNM,Viet Nam,viet-nam,2016,27.4655146787653
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,VNM,Viet Nam,viet-nam,2017,27.3673512418731
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,VNM,Viet Nam,viet-nam,2018,26.284246279735
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,VNM,Viet Nam,viet-nam,2019,27.225760121213
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,VNM,Viet Nam,viet-nam,2020,25.2817623512854
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,VNM,Viet Nam,viet-nam,2021,25.2349538086608
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,VNM,Viet Nam,viet-nam,2022,25.5235044035632
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,VNM,Viet Nam,viet-nam,2023,24.7845479100313
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,VIR,Virgin Islands (US),virgin-islands-us,2014,6.18070695926681
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,VIR,Virgin Islands (US),virgin-islands-us,2015,6.6517300446583
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,VIR,Virgin Islands (US),virgin-islands-us,2016,6.3780403541802
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,VIR,Virgin Islands (US),virgin-islands-us,2017,7.81028931965395
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,VIR,Virgin Islands (US),virgin-islands-us,2018,7.00979079559113
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,VIR,Virgin Islands (US),virgin-islands-us,2019,6.47085231526761
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,VIR,Virgin Islands (US),virgin-islands-us,2020,6.75895096714321
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,VIR,Virgin Islands (US),virgin-islands-us,2021,7.02606660812034
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,VIR,Virgin Islands (US),virgin-islands-us,2022,5.7133396852832
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,VIR,Virgin Islands (US),virgin-islands-us,2023,6.7926382310921
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,PSE,West Bank and Gaza,west-bank-and-gaza,2014,20.446971211226
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,PSE,West Bank and Gaza,west-bank-and-gaza,2015,23.4035305473915
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,PSE,West Bank and Gaza,west-bank-and-gaza,2016,20.1522784097196
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,PSE,West Bank and Gaza,west-bank-and-gaza,2017,20.6298312978174
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,PSE,West Bank and Gaza,west-bank-and-gaza,2018,22.5359687994621
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,PSE,West Bank and Gaza,west-bank-and-gaza,2019,23.0413977446489
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,PSE,West Bank and Gaza,west-bank-and-gaza,2020,22.1426293555486
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,PSE,West Bank and Gaza,west-bank-and-gaza,2021,21.8706255570971
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,PSE,West Bank and Gaza,west-bank-and-gaza,2022,23.734512216626
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,PSE,West Bank and Gaza,west-bank-and-gaza,2023,22.394098975674
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,YEM,"Yemen, Rep.",yemen-rep,2014,42.7253818994792
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,YEM,"Yemen, Rep.",yemen-rep,2015,50.0503503017181
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,YEM,"Yemen, Rep.",yemen-rep,2016,46.0779331388305
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,YEM,"Yemen, Rep.",yemen-rep,2017,47.9732565602534
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,YEM,"Yemen, Rep.",yemen-rep,2018,45.6631825142361
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,YEM,"Yemen, Rep.",yemen-rep,2019,48.3351472602643
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,YEM,"Yemen, Rep.",yemen-rep,2020,43.7347708780854
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,YEM,"Yemen, Rep.",yemen-rep,2021,41.7348051930135
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,YEM,"Yemen, Rep.",yemen-rep,2022,47.1146493200055
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,YEM,"Yemen, Rep.",yemen-rep,2023,46.8359781444582
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,ZMB,Zambia,zambia,2014,20.5339311723167
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,ZMB,Zambia,zambia,2015,22.7617347856024
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,ZMB,Zambia,zambia,2016,21.2134188634824
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,ZMB,Zambia,zambia,2017,19.8152954320603
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,ZMB,Zambia,zambia,2018,21.1144380958661
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,ZMB,Zambia,zambia,2019,22.1205330057265
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,ZMB,Zambia,zambia,2020,19.448495527814
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,ZMB,Zambia,zambia,2021,19.5925009286197
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,ZMB,Zambia,zambia,2022,23.4901848842686
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,ZMB,Zambia,zambia,2023,20.2430489112714
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,ZWE,Zimbabwe,zimbabwe,2014,15.2750857745994
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,ZWE,Zimbabwe,zimbabwe,2015,17.8250254097149
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,ZWE,Zimbabwe,zimbabwe,2016,15.6927565600598
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,ZWE,Zimbabwe,zimbabwe,2017,15.5984191206377
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,ZWE,Zimbabwe,zimbabwe,2018,18.0277324680283
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,ZWE,Zimbabwe,zimbabwe,2019,16.5336648957629
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,ZWE,Zimbabwe,zimbabwe,2020,13.698771280809
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,ZWE,Zimbabwe,zimbabwe,2021,15.1447088758431
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,ZWE,Zimbabwe,zimbabwe,2022,17.3901790946352
+EN.ATM.PM25.MC.M3,PM2.5 air pollution,µg/m³,ZWE,Zimbabwe,zimbabwe,2023,15.0254734850511

@@ -1,0 +1,1 @@
+var e=`/world-data-atlas/`,t=e.endsWith(`/`)?e:`${e}/`;function n(e=`/`){return e?/^(?:[a-z][a-z\d+.-]*:)?\/\//i.test(e)||e.startsWith(`#`)||e.startsWith(`mailto:`)?e:e===`/`?t:`${t}${e.replace(/^\/+/,``)}`:t}export{n as t};

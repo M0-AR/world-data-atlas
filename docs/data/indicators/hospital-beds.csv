@@ -1,0 +1,1284 @@
+﻿indicator_code,indicator_name,unit,country_code,country_name,country_slug,year,value
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",AFG,Afghanistan,afghanistan,2014,0.46
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",AFG,Afghanistan,afghanistan,2015,0.44
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",AFG,Afghanistan,afghanistan,2016,0.45
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",AFG,Afghanistan,afghanistan,2017,0.42
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",AFG,Afghanistan,afghanistan,2018,0.4
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",AFG,Afghanistan,afghanistan,2019,0.38
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",AFG,Afghanistan,afghanistan,2020,0.33
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",AFG,Afghanistan,afghanistan,2021,0.36
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",AFG,Afghanistan,afghanistan,2022,0.36
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",AFG,Afghanistan,afghanistan,2023,0.35
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",ALB,Albania,albania,2014,2.86
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",ALB,Albania,albania,2015,2.84
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",ALB,Albania,albania,2016,2.82
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",ALB,Albania,albania,2017,2.82
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",ALB,Albania,albania,2018,2.83
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",ALB,Albania,albania,2019,2.84
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",ALB,Albania,albania,2020,2.9
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",DZA,Algeria,algeria,2014,1.64
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",DZA,Algeria,algeria,2015,1.62
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",DZA,Algeria,algeria,2016,1.6
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",DZA,Algeria,algeria,2017,1.61
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",AGO,Angola,angola,2019,0.75
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",ATG,Antigua and Barbuda,antigua-and-barbuda,2014,3.95
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",ATG,Antigua and Barbuda,antigua-and-barbuda,2015,4.04
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",ATG,Antigua and Barbuda,antigua-and-barbuda,2016,3.38
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",ATG,Antigua and Barbuda,antigua-and-barbuda,2017,3.26
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",ATG,Antigua and Barbuda,antigua-and-barbuda,2020,3.32
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",ATG,Antigua and Barbuda,antigua-and-barbuda,2021,3.16
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",ATG,Antigua and Barbuda,antigua-and-barbuda,2022,3.44
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",ATG,Antigua and Barbuda,antigua-and-barbuda,2023,3.42
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",ARG,Argentina,argentina,2014,4.84
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",ARG,Argentina,argentina,2015,4.95
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",ARG,Argentina,argentina,2016,4.94
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",ARG,Argentina,argentina,2017,4.99
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",ARG,Argentina,argentina,2018,3.69
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",ARG,Argentina,argentina,2019,3.69
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",ARG,Argentina,argentina,2020,3.19
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",ARG,Argentina,argentina,2021,3.34
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",ARG,Argentina,argentina,2022,3.36
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",ARM,Armenia,armenia,2014,4.28
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",ARM,Armenia,armenia,2015,4.29
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",ARM,Armenia,armenia,2016,4.28
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",ARM,Armenia,armenia,2017,4.27
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",ARM,Armenia,armenia,2018,4.18
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",ARM,Armenia,armenia,2019,4.06
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",ARM,Armenia,armenia,2020,4.45
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",ARM,Armenia,armenia,2021,4.43
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",ARM,Armenia,armenia,2022,4.2
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",ARM,Armenia,armenia,2023,4.24
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",AUS,Australia,australia,2014,3.77
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",AUS,Australia,australia,2015,3.79
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",AUS,Australia,australia,2016,3.82
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",AUT,Austria,austria,2014,7.58
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",AUT,Austria,austria,2015,7.54
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",AUT,Austria,austria,2016,7.42
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",AUT,Austria,austria,2017,7.37
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",AUT,Austria,austria,2018,7.27
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",AUT,Austria,austria,2019,7.19
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",AUT,Austria,austria,2020,7.05
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",AUT,Austria,austria,2021,6.91
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",AUT,Austria,austria,2022,6.7
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",AZE,Azerbaijan,azerbaijan,2014,4.33
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",AZE,Azerbaijan,azerbaijan,2015,4.13
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",AZE,Azerbaijan,azerbaijan,2016,4.12
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",AZE,Azerbaijan,azerbaijan,2017,3.98
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",AZE,Azerbaijan,azerbaijan,2018,3.95
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",AZE,Azerbaijan,azerbaijan,2019,3.94
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",AZE,Azerbaijan,azerbaijan,2020,4.35
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",AZE,Azerbaijan,azerbaijan,2021,4.35
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",AZE,Azerbaijan,azerbaijan,2022,3.8
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",AZE,Azerbaijan,azerbaijan,2023,3.68
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",BHS,"Bahamas, The",bahamas-the,2014,2.76
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",BHS,"Bahamas, The",bahamas-the,2015,2.84
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",BHS,"Bahamas, The",bahamas-the,2017,2.99
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",BHS,"Bahamas, The",bahamas-the,2018,2.78
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",BHS,"Bahamas, The",bahamas-the,2019,2.77
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",BHS,"Bahamas, The",bahamas-the,2020,2.76
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",BHS,"Bahamas, The",bahamas-the,2021,2.75
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",BHS,"Bahamas, The",bahamas-the,2022,2.21
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",BHS,"Bahamas, The",bahamas-the,2023,2.17
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",BHR,Bahrain,bahrain,2014,1.95
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",BHR,Bahrain,bahrain,2015,1.89
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",BHR,Bahrain,bahrain,2016,1.81
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",BHR,Bahrain,bahrain,2017,1.74
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",BHR,Bahrain,bahrain,2018,1.81
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",BHR,Bahrain,bahrain,2019,1.93
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",BHR,Bahrain,bahrain,2020,1.99
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",BHR,Bahrain,bahrain,2021,2.13
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",BHR,Bahrain,bahrain,2022,1.84
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",BGD,Bangladesh,bangladesh,2014,0.6
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",BGD,Bangladesh,bangladesh,2015,0.76
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",BGD,Bangladesh,bangladesh,2016,0.79
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",BGD,Bangladesh,bangladesh,2017,0.84
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",BGD,Bangladesh,bangladesh,2018,0.88
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",BGD,Bangladesh,bangladesh,2019,0.89
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",BGD,Bangladesh,bangladesh,2020,0.97
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",BGD,Bangladesh,bangladesh,2021,0.94
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",BGD,Bangladesh,bangladesh,2022,1.01
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",BGD,Bangladesh,bangladesh,2023,0.92
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",BRB,Barbados,barbados,2014,6.03
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",BRB,Barbados,barbados,2015,6.01
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",BRB,Barbados,barbados,2016,6
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",BRB,Barbados,barbados,2017,6.09
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",BRB,Barbados,barbados,2018,6.03
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",BRB,Barbados,barbados,2019,5.72
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",BRB,Barbados,barbados,2020,5.64
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",BRB,Barbados,barbados,2021,6.42
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",BRB,Barbados,barbados,2022,6.27
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",BRB,Barbados,barbados,2023,6.4
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",BLR,Belarus,belarus,2014,10.31
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",BLR,Belarus,belarus,2015,10.25
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",BLR,Belarus,belarus,2016,10.06
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",BLR,Belarus,belarus,2017,10
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",BLR,Belarus,belarus,2018,9.93
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",BLR,Belarus,belarus,2019,9.93
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",BLR,Belarus,belarus,2020,10.09
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",BLR,Belarus,belarus,2021,10.02
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",BLR,Belarus,belarus,2022,9.93
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",BLR,Belarus,belarus,2023,9.77
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",BEL,Belgium,belgium,2014,5.85
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",BEL,Belgium,belgium,2015,5.83
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",BEL,Belgium,belgium,2016,5.76
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",BEL,Belgium,belgium,2017,5.66
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",BEL,Belgium,belgium,2018,5.62
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",BEL,Belgium,belgium,2019,5.57
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",BEL,Belgium,belgium,2020,5.53
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",BEL,Belgium,belgium,2021,5.5
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",BEL,Belgium,belgium,2022,5.46
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",BEL,Belgium,belgium,2023,5.42
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",BLZ,Belize,belize,2014,1.04
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",BLZ,Belize,belize,2015,0.97
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",BLZ,Belize,belize,2016,0.95
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",BLZ,Belize,belize,2017,1.04
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",BLZ,Belize,belize,2018,1.04
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",BLZ,Belize,belize,2020,0.98
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",BLZ,Belize,belize,2021,1.09
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",BLZ,Belize,belize,2022,1.07
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",BLZ,Belize,belize,2023,1
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",BEN,Benin,benin,2014,0.44
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",BEN,Benin,benin,2015,0.43
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",BEN,Benin,benin,2016,0.42
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",BEN,Benin,benin,2017,0.42
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",BEN,Benin,benin,2018,0.44
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",BEN,Benin,benin,2019,0.4
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",BEN,Benin,benin,2020,0.45
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",BEN,Benin,benin,2021,0.43
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",BTN,Bhutan,bhutan,2014,1.74
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",BTN,Bhutan,bhutan,2015,1.72
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",BTN,Bhutan,bhutan,2016,1.71
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",BTN,Bhutan,bhutan,2017,1.69
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",BTN,Bhutan,bhutan,2018,1.72
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",BTN,Bhutan,bhutan,2019,2.09
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",BTN,Bhutan,bhutan,2020,2.13
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",BTN,Bhutan,bhutan,2021,2.21
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",BTN,Bhutan,bhutan,2022,2.19
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",BTN,Bhutan,bhutan,2023,2.16
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",BOL,Bolivia,bolivia,2014,1.12
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",BOL,Bolivia,bolivia,2015,1.18
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",BOL,Bolivia,bolivia,2016,1.23
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",BOL,Bolivia,bolivia,2017,1.26
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",BOL,Bolivia,bolivia,2018,1.26
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",BOL,Bolivia,bolivia,2019,1.28
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",BOL,Bolivia,bolivia,2020,1.37
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",BOL,Bolivia,bolivia,2021,1.37
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",BOL,Bolivia,bolivia,2022,1.39
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",BOL,Bolivia,bolivia,2023,1.49
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",BIH,Bosnia and Herzegovina,bosnia-and-herzegovina,2014,2.35
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",BIH,Bosnia and Herzegovina,bosnia-and-herzegovina,2015,2.37
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",BIH,Bosnia and Herzegovina,bosnia-and-herzegovina,2016,2.39
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",BIH,Bosnia and Herzegovina,bosnia-and-herzegovina,2017,2.39
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",BIH,Bosnia and Herzegovina,bosnia-and-herzegovina,2018,2.39
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",BIH,Bosnia and Herzegovina,bosnia-and-herzegovina,2019,2.35
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",BWA,Botswana,botswana,2014,2.57
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",BWA,Botswana,botswana,2015,2.61
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",BWA,Botswana,botswana,2016,2.57
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",BWA,Botswana,botswana,2017,2.54
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",BWA,Botswana,botswana,2018,2.5
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",BWA,Botswana,botswana,2019,2.47
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",BWA,Botswana,botswana,2020,2.43
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",BWA,Botswana,botswana,2021,2.39
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",BWA,Botswana,botswana,2022,2.36
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",BRA,Brazil,brazil,2014,2.48
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",BRA,Brazil,brazil,2015,2.39
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",BRA,Brazil,brazil,2016,2.36
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",BRA,Brazil,brazil,2017,2.34
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",BRA,Brazil,brazil,2018,2.3
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",BRA,Brazil,brazil,2019,2.29
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",BRA,Brazil,brazil,2020,2.49
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",BRA,Brazil,brazil,2021,2.52
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",BRN,Brunei Darussalam,brunei-darussalam,2014,2.69
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",BRN,Brunei Darussalam,brunei-darussalam,2015,3.06
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",BRN,Brunei Darussalam,brunei-darussalam,2016,3.1
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",BRN,Brunei Darussalam,brunei-darussalam,2017,3.34
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",BRN,Brunei Darussalam,brunei-darussalam,2018,3.42
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",BRN,Brunei Darussalam,brunei-darussalam,2019,3.66
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",BRN,Brunei Darussalam,brunei-darussalam,2020,3.84
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",BRN,Brunei Darussalam,brunei-darussalam,2021,3.82
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",BRN,Brunei Darussalam,brunei-darussalam,2022,4.19
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",BRN,Brunei Darussalam,brunei-darussalam,2023,3.58
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",BGR,Bulgaria,bulgaria,2014,7.13
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",BGR,Bulgaria,bulgaria,2015,7.24
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",BGR,Bulgaria,bulgaria,2016,7.27
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",BGR,Bulgaria,bulgaria,2017,7.45
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",BGR,Bulgaria,bulgaria,2018,7.57
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",BGR,Bulgaria,bulgaria,2019,7.74
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",BGR,Bulgaria,bulgaria,2020,7.82
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",BGR,Bulgaria,bulgaria,2021,7.92
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",BGR,Bulgaria,bulgaria,2022,8.01
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",BGR,Bulgaria,bulgaria,2023,8.2
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",BFA,Burkina Faso,burkina-faso,2020,0.2
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",BDI,Burundi,burundi,2014,0.69
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",CPV,Cabo Verde,cabo-verde,2014,2.05
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",CPV,Cabo Verde,cabo-verde,2015,2.08
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",CPV,Cabo Verde,cabo-verde,2016,2.07
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",CPV,Cabo Verde,cabo-verde,2017,2.1
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",CPV,Cabo Verde,cabo-verde,2018,2.19
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",CPV,Cabo Verde,cabo-verde,2019,2.14
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",CPV,Cabo Verde,cabo-verde,2022,2.21
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",KHM,Cambodia,cambodia,2015,0.83
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",KHM,Cambodia,cambodia,2018,0.73
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",CMR,Cameroon,cameroon,2016,2.65
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",CAN,Canada,canada,2014,2.66
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",CAN,Canada,canada,2015,2.6
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",CAN,Canada,canada,2016,2.58
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",CAN,Canada,canada,2017,2.51
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",CAN,Canada,canada,2018,2.54
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",CAN,Canada,canada,2019,2.51
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",CAN,Canada,canada,2020,2.54
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",CAN,Canada,canada,2021,2.57
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",CAN,Canada,canada,2022,2.54
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",TCD,Chad,chad,2015,0.47
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",TCD,Chad,chad,2017,0.44
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",TCD,Chad,chad,2020,0.15
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",CHL,Chile,chile,2014,2.11
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",CHL,Chile,chile,2015,2.13
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",CHL,Chile,chile,2016,2.11
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",CHL,Chile,chile,2017,2.09
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",CHL,Chile,chile,2018,2.05
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",CHL,Chile,chile,2019,2.02
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",CHL,Chile,chile,2020,2.02
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",CHL,Chile,chile,2021,1.98
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",CHL,Chile,chile,2022,1.95
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",CHL,Chile,chile,2023,1.94
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",CHN,China,china,2014,3.57
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",CHN,China,china,2015,3.82
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",CHN,China,china,2016,4.05
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",CHN,China,china,2017,4.33
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",CHN,China,china,2018,4.59
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",CHN,China,china,2019,4.82
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",CHN,China,china,2020,5
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",CHN,China,china,2021,5.2
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",CHN,China,china,2022,5.38
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",CHN,China,china,2023,5.63
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",COL,Colombia,colombia,2014,1.63
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",COL,Colombia,colombia,2015,1.65
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",COL,Colombia,colombia,2016,1.72
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",COL,Colombia,colombia,2017,1.74
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",COL,Colombia,colombia,2018,1.73
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",COL,Colombia,colombia,2019,1.75
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",COL,Colombia,colombia,2020,1.7
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",CRI,Costa Rica,costa-rica,2014,1.17
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",CRI,Costa Rica,costa-rica,2015,1.16
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",CRI,Costa Rica,costa-rica,2016,1.16
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",CRI,Costa Rica,costa-rica,2017,1.15
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",CRI,Costa Rica,costa-rica,2018,1.12
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",CRI,Costa Rica,costa-rica,2019,1.11
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",CRI,Costa Rica,costa-rica,2020,1.17
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",CRI,Costa Rica,costa-rica,2021,1.2
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",CRI,Costa Rica,costa-rica,2022,1.14
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",HRV,Croatia,croatia,2014,5.93
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",HRV,Croatia,croatia,2015,5.6
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",HRV,Croatia,croatia,2016,5.54
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",HRV,Croatia,croatia,2017,5.61
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",HRV,Croatia,croatia,2018,5.7
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",HRV,Croatia,croatia,2019,5.78
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",HRV,Croatia,croatia,2020,5.8
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",HRV,Croatia,croatia,2021,5.71
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",HRV,Croatia,croatia,2022,5.76
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",HRV,Croatia,croatia,2023,5.6
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",CUB,Cuba,cuba,2014,4.03
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",CUB,Cuba,cuba,2015,4.07
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",CUB,Cuba,cuba,2016,4.15
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",CUB,Cuba,cuba,2017,4.17
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",CUB,Cuba,cuba,2018,4.19
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",CUB,Cuba,cuba,2019,4.21
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",CUB,Cuba,cuba,2020,4.23
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",CUB,Cuba,cuba,2021,4.27
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",CUB,Cuba,cuba,2022,4.32
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",CUB,Cuba,cuba,2023,4.33
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",CYP,Cyprus,cyprus,2014,2.42
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",CYP,Cyprus,cyprus,2015,2.37
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",CYP,Cyprus,cyprus,2016,2.36
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",CYP,Cyprus,cyprus,2017,2.26
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",CYP,Cyprus,cyprus,2018,2.18
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",CYP,Cyprus,cyprus,2019,2.13
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",CYP,Cyprus,cyprus,2020,2.17
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",CYP,Cyprus,cyprus,2021,2.13
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",CYP,Cyprus,cyprus,2022,2.15
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",CZE,Czechia,czechia,2014,6.73
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",CZE,Czechia,czechia,2015,6.73
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",CZE,Czechia,czechia,2016,6.73
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",CZE,Czechia,czechia,2017,6.71
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",CZE,Czechia,czechia,2018,6.72
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",CZE,Czechia,czechia,2019,6.7
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",CZE,Czechia,czechia,2020,6.63
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",CZE,Czechia,czechia,2021,6.65
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",CZE,Czechia,czechia,2022,6.54
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",DNK,Denmark,denmark,2015,2.53
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",DNK,Denmark,denmark,2016,2.6
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",DNK,Denmark,denmark,2017,2.61
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",DNK,Denmark,denmark,2018,2.61
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",DNK,Denmark,denmark,2019,2.59
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",DNK,Denmark,denmark,2020,2.59
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",DNK,Denmark,denmark,2021,2.51
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",DNK,Denmark,denmark,2022,2.48
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",DNK,Denmark,denmark,2023,2.43
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",DJI,Djibouti,djibouti,2014,1.18
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",DJI,Djibouti,djibouti,2015,1.26
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",DJI,Djibouti,djibouti,2016,1.44
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",DJI,Djibouti,djibouti,2017,1.42
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",DJI,Djibouti,djibouti,2018,1.4
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",DMA,Dominica,dominica,2014,3.92
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",DMA,Dominica,dominica,2015,3.68
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",DMA,Dominica,dominica,2016,3.72
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",DMA,Dominica,dominica,2017,3.37
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",DMA,Dominica,dominica,2018,3.23
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",DMA,Dominica,dominica,2019,3.18
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",DMA,Dominica,dominica,2020,3.2
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",DMA,Dominica,dominica,2021,3.21
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",DMA,Dominica,dominica,2022,3.95
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",DMA,Dominica,dominica,2023,3.97
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",DOM,Dominican Republic,dominican-republic,2014,1.52
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",DOM,Dominican Republic,dominican-republic,2015,1.51
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",DOM,Dominican Republic,dominican-republic,2016,1.37
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",DOM,Dominican Republic,dominican-republic,2017,1.48
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",DOM,Dominican Republic,dominican-republic,2018,1.24
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",DOM,Dominican Republic,dominican-republic,2019,1.25
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",DOM,Dominican Republic,dominican-republic,2020,1.42
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",DOM,Dominican Republic,dominican-republic,2021,1.51
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",DOM,Dominican Republic,dominican-republic,2022,1.51
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",DOM,Dominican Republic,dominican-republic,2023,0.75
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",ECU,Ecuador,ecuador,2014,1.54
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",ECU,Ecuador,ecuador,2015,1.52
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",ECU,Ecuador,ecuador,2016,1.38
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",ECU,Ecuador,ecuador,2017,1.4
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",ECU,Ecuador,ecuador,2018,1.4
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",ECU,Ecuador,ecuador,2019,1.39
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",ECU,Ecuador,ecuador,2020,1.32
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",ECU,Ecuador,ecuador,2021,1.31
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",ECU,Ecuador,ecuador,2022,1.31
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",ECU,Ecuador,ecuador,2023,1.32
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",EGY,"Egypt, Arab Rep.",egypt-arab-rep,2014,1.34
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",EGY,"Egypt, Arab Rep.",egypt-arab-rep,2015,1.25
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",EGY,"Egypt, Arab Rep.",egypt-arab-rep,2016,1.25
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",EGY,"Egypt, Arab Rep.",egypt-arab-rep,2017,1.27
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",EGY,"Egypt, Arab Rep.",egypt-arab-rep,2018,1.24
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",EGY,"Egypt, Arab Rep.",egypt-arab-rep,2019,1.19
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",EGY,"Egypt, Arab Rep.",egypt-arab-rep,2020,1.11
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",EGY,"Egypt, Arab Rep.",egypt-arab-rep,2021,1.06
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",SLV,El Salvador,el-salvador,2014,1.38
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",SLV,El Salvador,el-salvador,2015,1.04
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",SLV,El Salvador,el-salvador,2016,1.08
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",SLV,El Salvador,el-salvador,2017,1.07
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",SLV,El Salvador,el-salvador,2018,1.08
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",SLV,El Salvador,el-salvador,2019,1.07
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",SLV,El Salvador,el-salvador,2020,1.09
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",SLV,El Salvador,el-salvador,2021,1.17
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",SLV,El Salvador,el-salvador,2022,1.2
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",SLV,El Salvador,el-salvador,2023,1.21
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",ERI,Eritrea,eritrea,2014,1.24
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",ERI,Eritrea,eritrea,2015,1.23
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",ERI,Eritrea,eritrea,2016,1.23
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",ERI,Eritrea,eritrea,2017,1.23
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",ERI,Eritrea,eritrea,2018,1.16
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",ERI,Eritrea,eritrea,2019,1.09
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",ERI,Eritrea,eritrea,2020,1.08
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",ERI,Eritrea,eritrea,2021,1.06
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",ERI,Eritrea,eritrea,2022,1.04
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",ERI,Eritrea,eritrea,2023,1.02
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",EST,Estonia,estonia,2014,4.9
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",EST,Estonia,estonia,2015,4.82
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",EST,Estonia,estonia,2016,4.69
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",EST,Estonia,estonia,2017,4.61
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",EST,Estonia,estonia,2018,4.53
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",EST,Estonia,estonia,2019,4.53
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",EST,Estonia,estonia,2020,4.46
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",EST,Estonia,estonia,2021,4.39
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",EST,Estonia,estonia,2022,4.19
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",EST,Estonia,estonia,2023,4.13
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",ETH,Ethiopia,ethiopia,2016,0.33
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",FJI,Fiji,fiji,2014,1.88
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",FJI,Fiji,fiji,2015,1.88
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",FJI,Fiji,fiji,2016,1.89
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",FJI,Fiji,fiji,2017,1.89
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",FIN,Finland,finland,2014,4.53
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",FIN,Finland,finland,2015,4.28
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",FIN,Finland,finland,2016,3.97
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",FIN,Finland,finland,2017,3.75
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",FIN,Finland,finland,2018,3.61
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",FIN,Finland,finland,2019,3.35
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",FIN,Finland,finland,2020,2.75
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",FIN,Finland,finland,2021,2.76
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",FIN,Finland,finland,2022,2.61
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",FRA,France,france,2014,6.35
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",FRA,France,france,2015,6.28
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",FRA,France,france,2016,6.21
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",FRA,France,france,2017,6.12
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",FRA,France,france,2018,6.04
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",FRA,France,france,2019,5.96
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",FRA,France,france,2020,5.86
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",FRA,France,france,2021,5.77
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",FRA,France,france,2022,5.65
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",GMB,"Gambia, The",gambia-the,2014,1.05
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",GMB,"Gambia, The",gambia-the,2015,1.02
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",GMB,"Gambia, The",gambia-the,2016,1.08
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",GMB,"Gambia, The",gambia-the,2019,0.96
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",GMB,"Gambia, The",gambia-the,2020,1.14
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",GMB,"Gambia, The",gambia-the,2021,1.18
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",GMB,"Gambia, The",gambia-the,2023,1.11
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",GEO,Georgia,georgia,2014,3.08
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",GEO,Georgia,georgia,2015,3.38
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",GEO,Georgia,georgia,2016,3.64
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",GEO,Georgia,georgia,2017,3.98
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",GEO,Georgia,georgia,2018,4.22
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",GEO,Georgia,georgia,2019,4.61
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",GEO,Georgia,georgia,2020,4.9
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",GEO,Georgia,georgia,2021,5.44
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",GEO,Georgia,georgia,2022,4.72
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",GEO,Georgia,georgia,2023,4.04
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",DEU,Germany,germany,2014,8.19
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",DEU,Germany,germany,2015,8.09
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",DEU,Germany,germany,2016,8.02
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",DEU,Germany,germany,2017,7.96
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",DEU,Germany,germany,2018,7.94
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",DEU,Germany,germany,2019,7.87
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",DEU,Germany,germany,2020,7.77
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",DEU,Germany,germany,2021,7.71
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",DEU,Germany,germany,2022,7.64
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",DEU,Germany,germany,2023,7.55
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",GHA,Ghana,ghana,2014,0.71
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",GHA,Ghana,ghana,2015,0.69
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",GRC,Greece,greece,2014,4.24
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",GRC,Greece,greece,2015,4.25
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",GRC,Greece,greece,2016,4.2
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",GRC,Greece,greece,2017,4.21
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",GRC,Greece,greece,2018,4.2
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",GRC,Greece,greece,2019,4.15
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",GRC,Greece,greece,2020,4.2
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",GRC,Greece,greece,2021,4.23
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",GRC,Greece,greece,2022,4.27
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",GRD,Grenada,grenada,2014,3.54
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",GRD,Grenada,grenada,2015,3.52
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",GRD,Grenada,grenada,2016,3.33
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",GRD,Grenada,grenada,2017,3.33
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",GRD,Grenada,grenada,2018,3.34
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",GRD,Grenada,grenada,2021,3.02
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",GRD,Grenada,grenada,2022,3.01
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",GRD,Grenada,grenada,2023,3.01
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",GTM,Guatemala,guatemala,2014,0.62
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",GTM,Guatemala,guatemala,2015,0.59
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",GTM,Guatemala,guatemala,2017,0.45
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",GTM,Guatemala,guatemala,2018,0.44
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",GTM,Guatemala,guatemala,2019,0.47
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",GTM,Guatemala,guatemala,2020,0.43
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",GTM,Guatemala,guatemala,2021,0.44
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",GTM,Guatemala,guatemala,2022,0.44
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",GTM,Guatemala,guatemala,2023,0.45
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",GUY,Guyana,guyana,2014,1.74
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",GUY,Guyana,guyana,2015,1.75
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",GUY,Guyana,guyana,2016,1.74
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",GUY,Guyana,guyana,2017,1.73
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",GUY,Guyana,guyana,2018,1.68
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",GUY,Guyana,guyana,2019,2.15
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",GUY,Guyana,guyana,2020,2.22
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",GUY,Guyana,guyana,2021,2.55
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",GUY,Guyana,guyana,2022,2.53
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",GUY,Guyana,guyana,2023,3.24
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",HTI,Haiti,haiti,2018,5.29
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",HTI,Haiti,haiti,2019,4.89
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",HTI,Haiti,haiti,2020,5.06
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",HTI,Haiti,haiti,2021,4.8
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",HTI,Haiti,haiti,2022,4.68
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",HTI,Haiti,haiti,2023,4.9
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",HND,Honduras,honduras,2014,0.61
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",HND,Honduras,honduras,2015,0.6
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",HND,Honduras,honduras,2016,0.63
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",HND,Honduras,honduras,2017,0.64
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",HND,Honduras,honduras,2018,0.65
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",HND,Honduras,honduras,2019,0.65
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",HND,Honduras,honduras,2020,0.71
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",HND,Honduras,honduras,2021,0.66
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",HND,Honduras,honduras,2022,0.62
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",HND,Honduras,honduras,2023,0.53
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",HUN,Hungary,hungary,2014,6.99
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",HUN,Hungary,hungary,2015,7
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",HUN,Hungary,hungary,2016,7
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",HUN,Hungary,hungary,2017,7.02
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",HUN,Hungary,hungary,2018,6.95
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",HUN,Hungary,hungary,2019,6.91
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",HUN,Hungary,hungary,2020,6.76
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",HUN,Hungary,hungary,2021,6.79
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",HUN,Hungary,hungary,2022,6.63
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",ISL,Iceland,iceland,2014,3.16
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",ISL,Iceland,iceland,2015,3.12
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",ISL,Iceland,iceland,2016,3.13
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",ISL,Iceland,iceland,2017,3.06
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",ISL,Iceland,iceland,2018,2.87
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",ISL,Iceland,iceland,2019,2.8
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",ISL,Iceland,iceland,2020,2.83
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",IND,India,india,2014,1.72
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",IND,India,india,2015,1.7
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",IND,India,india,2016,1.68
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",IND,India,india,2017,1.66
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",IND,India,india,2018,1.64
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",IND,India,india,2019,1.62
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",IND,India,india,2020,1.61
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",IND,India,india,2021,1.59
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",IDN,Indonesia,indonesia,2014,0.91
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",IDN,Indonesia,indonesia,2015,0.95
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",IDN,Indonesia,indonesia,2016,0.97
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",IDN,Indonesia,indonesia,2017,1.02
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",IDN,Indonesia,indonesia,2018,1.15
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",IDN,Indonesia,indonesia,2019,1.16
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",IDN,Indonesia,indonesia,2020,1.38
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",IDN,Indonesia,indonesia,2021,1.34
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",IDN,Indonesia,indonesia,2022,1.4
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",IDN,Indonesia,indonesia,2023,1.37
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",IRN,"Iran, Islamic Rep.",iran-islamic-rep,2014,1.78
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",IRN,"Iran, Islamic Rep.",iran-islamic-rep,2015,1.79
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",IRN,"Iran, Islamic Rep.",iran-islamic-rep,2016,1.88
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",IRN,"Iran, Islamic Rep.",iran-islamic-rep,2017,1.9
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",IRN,"Iran, Islamic Rep.",iran-islamic-rep,2018,1.93
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",IRN,"Iran, Islamic Rep.",iran-islamic-rep,2019,1.85
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",IRQ,Iraq,iraq,2014,1.1
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",IRQ,Iraq,iraq,2017,1.06
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",IRQ,Iraq,iraq,2018,1.06
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",IRL,Ireland,ireland,2014,2.57
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",IRL,Ireland,ireland,2015,2.92
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",IRL,Ireland,ireland,2016,2.95
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",IRL,Ireland,ireland,2017,2.97
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",IRL,Ireland,ireland,2018,2.97
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",IRL,Ireland,ireland,2019,2.88
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",IRL,Ireland,ireland,2020,2.89
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",IRL,Ireland,ireland,2021,2.9
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",IRL,Ireland,ireland,2022,2.94
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",IRL,Ireland,ireland,2023,2.96
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",ISR,Israel,israel,2014,3.2
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",ISR,Israel,israel,2015,3.15
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",ISR,Israel,israel,2016,3.11
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",ISR,Israel,israel,2017,3.14
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",ISR,Israel,israel,2018,3.1
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",ISR,Israel,israel,2019,3.1
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",ISR,Israel,israel,2020,3.06
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",ISR,Israel,israel,2021,3.05
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",ISR,Israel,israel,2022,3.13
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",ISR,Israel,israel,2023,3.14
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",ITA,Italy,italy,2014,3.22
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",ITA,Italy,italy,2015,3.2
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",ITA,Italy,italy,2016,3.18
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",ITA,Italy,italy,2017,3.19
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",ITA,Italy,italy,2018,3.15
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",ITA,Italy,italy,2019,3.14
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",ITA,Italy,italy,2020,3.16
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",ITA,Italy,italy,2021,3.09
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",ITA,Italy,italy,2022,3.06
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",JAM,Jamaica,jamaica,2014,1.68
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",JAM,Jamaica,jamaica,2015,1.71
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",JAM,Jamaica,jamaica,2016,1.73
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",JAM,Jamaica,jamaica,2017,1.71
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",JAM,Jamaica,jamaica,2018,1.69
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",JAM,Jamaica,jamaica,2019,1.72
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",JAM,Jamaica,jamaica,2020,1.71
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",JAM,Jamaica,jamaica,2021,1.67
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",JAM,Jamaica,jamaica,2022,1.71
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",JAM,Jamaica,jamaica,2023,1.65
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",JPN,Japan,japan,2014,13.18
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",JPN,Japan,japan,2015,13.15
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",JPN,Japan,japan,2016,13.09
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",JPN,Japan,japan,2017,13.01
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",JPN,Japan,japan,2018,12.93
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",JPN,Japan,japan,2019,12.79
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",JPN,Japan,japan,2020,12.62
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",JPN,Japan,japan,2021,12.6
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",JPN,Japan,japan,2022,12.59
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",JOR,Jordan,jordan,2014,1.41
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",JOR,Jordan,jordan,2015,1.38
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",JOR,Jordan,jordan,2016,1.37
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",JOR,Jordan,jordan,2017,1.45
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",JOR,Jordan,jordan,2018,1.41
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",JOR,Jordan,jordan,2019,1.36
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",JOR,Jordan,jordan,2020,1.38
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",JOR,Jordan,jordan,2021,1.39
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",JOR,Jordan,jordan,2022,1.42
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",JOR,Jordan,jordan,2023,1.41
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",KAZ,Kazakhstan,kazakhstan,2014,5.91
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",KAZ,Kazakhstan,kazakhstan,2015,5.67
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",KAZ,Kazakhstan,kazakhstan,2016,5.45
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",KAZ,Kazakhstan,kazakhstan,2017,5.33
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",KAZ,Kazakhstan,kazakhstan,2018,5.2
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",KAZ,Kazakhstan,kazakhstan,2019,5.01
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",KAZ,Kazakhstan,kazakhstan,2020,6.54
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",KEN,Kenya,kenya,2019,1.33
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",KIR,Kiribati,kiribati,2016,1.86
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",PRK,"Korea, Dem. People's Rep.",korea-dem-peoples-rep,2018,12.8
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",KOR,"Korea, Rep.",korea-rep,2014,11.63
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",KOR,"Korea, Rep.",korea-rep,2015,11.62
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",KOR,"Korea, Rep.",korea-rep,2016,11.97
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",KOR,"Korea, Rep.",korea-rep,2017,12.26
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",KOR,"Korea, Rep.",korea-rep,2018,12.43
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",KOR,"Korea, Rep.",korea-rep,2019,12.43
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",KOR,"Korea, Rep.",korea-rep,2020,12.65
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",KOR,"Korea, Rep.",korea-rep,2021,12.75
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",KOR,"Korea, Rep.",korea-rep,2022,12.81
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",KWT,Kuwait,kuwait,2014,2.25
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",KWT,Kuwait,kuwait,2015,2.18
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",KWT,Kuwait,kuwait,2016,2.08
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",KWT,Kuwait,kuwait,2017,2.05
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",KWT,Kuwait,kuwait,2018,2.01
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",KWT,Kuwait,kuwait,2019,2
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",KWT,Kuwait,kuwait,2020,2.33
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",KGZ,Kyrgyz Republic,kyrgyz-republic,2014,4.67
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",KGZ,Kyrgyz Republic,kyrgyz-republic,2015,4.48
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",KGZ,Kyrgyz Republic,kyrgyz-republic,2016,4.45
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",KGZ,Kyrgyz Republic,kyrgyz-republic,2017,4.33
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",KGZ,Kyrgyz Republic,kyrgyz-republic,2018,4.2
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",KGZ,Kyrgyz Republic,kyrgyz-republic,2019,4.09
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",KGZ,Kyrgyz Republic,kyrgyz-republic,2020,4.04
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",KGZ,Kyrgyz Republic,kyrgyz-republic,2021,4.05
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",KGZ,Kyrgyz Republic,kyrgyz-republic,2022,3.9
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",KGZ,Kyrgyz Republic,kyrgyz-republic,2023,3.73
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",LAO,Lao PDR,lao-pdr,2014,1.08
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",LAO,Lao PDR,lao-pdr,2015,1.15
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",LAO,Lao PDR,lao-pdr,2016,1.21
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",LAO,Lao PDR,lao-pdr,2017,1.58
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",LAO,Lao PDR,lao-pdr,2018,1.46
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",LAO,Lao PDR,lao-pdr,2019,1.68
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",LAO,Lao PDR,lao-pdr,2020,1.27
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",LAO,Lao PDR,lao-pdr,2021,1.31
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",LAO,Lao PDR,lao-pdr,2022,1.29
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",LAO,Lao PDR,lao-pdr,2023,1.71
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",LVA,Latvia,latvia,2014,5.66
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",LVA,Latvia,latvia,2015,5.69
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",LVA,Latvia,latvia,2016,5.72
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",LVA,Latvia,latvia,2017,5.57
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",LVA,Latvia,latvia,2018,5.49
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",LVA,Latvia,latvia,2019,5.42
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",LVA,Latvia,latvia,2020,5.28
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",LVA,Latvia,latvia,2021,5.16
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",LVA,Latvia,latvia,2022,5.02
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",LVA,Latvia,latvia,2023,4.95
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",LBN,Lebanon,lebanon,2014,2.85
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",LBN,Lebanon,lebanon,2015,3.37
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",LBN,Lebanon,lebanon,2016,2.73
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",LBN,Lebanon,lebanon,2017,2.73
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",LBN,Lebanon,lebanon,2018,2.73
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",LBN,Lebanon,lebanon,2019,2.73
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",LBN,Lebanon,lebanon,2020,2.73
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",LBN,Lebanon,lebanon,2021,2.73
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",LBR,Liberia,liberia,2016,0.63
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",LBR,Liberia,liberia,2018,1.64
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",LBR,Liberia,liberia,2021,1.59
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",LBY,Libya,libya,2014,3.7
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",LBY,Libya,libya,2015,3.7
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",LBY,Libya,libya,2016,3.7
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",LBY,Libya,libya,2017,3.2
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",LBY,Libya,libya,2018,3.2
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",LBY,Libya,libya,2019,3.2
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",LBY,Libya,libya,2020,3.2
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",LBY,Libya,libya,2021,3.2
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",LBY,Libya,libya,2022,3.5
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",LTU,Lithuania,lithuania,2014,7.26
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",LTU,Lithuania,lithuania,2015,6.96
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",LTU,Lithuania,lithuania,2016,6.69
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",LTU,Lithuania,lithuania,2017,6.56
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",LTU,Lithuania,lithuania,2018,6.43
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",LTU,Lithuania,lithuania,2019,6.34
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",LTU,Lithuania,lithuania,2020,6.01
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",LTU,Lithuania,lithuania,2021,6.07
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",LTU,Lithuania,lithuania,2022,5.71
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",LUX,Luxembourg,luxembourg,2014,5.05
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",LUX,Luxembourg,luxembourg,2015,4.96
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",LUX,Luxembourg,luxembourg,2016,4.81
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",LUX,Luxembourg,luxembourg,2017,4.66
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",LUX,Luxembourg,luxembourg,2018,4.51
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",LUX,Luxembourg,luxembourg,2019,4.26
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",LUX,Luxembourg,luxembourg,2020,4.19
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",LUX,Luxembourg,luxembourg,2021,4.14
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",LUX,Luxembourg,luxembourg,2022,3.99
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",LUX,Luxembourg,luxembourg,2023,3.95
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",MDG,Madagascar,madagascar,2014,0.32
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",MYS,Malaysia,malaysia,2014,1.85
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",MYS,Malaysia,malaysia,2015,1.86
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",MYS,Malaysia,malaysia,2016,1.88
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",MYS,Malaysia,malaysia,2017,1.89
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",MYS,Malaysia,malaysia,2018,1.9
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",MYS,Malaysia,malaysia,2019,1.9
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",MYS,Malaysia,malaysia,2020,1.93
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",MYS,Malaysia,malaysia,2021,1.97
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",MYS,Malaysia,malaysia,2022,1.94
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",MYS,Malaysia,malaysia,2023,1.96
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",MDV,Maldives,maldives,2015,4.95
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",MDV,Maldives,maldives,2016,4.94
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",MDV,Maldives,maldives,2017,4.94
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",MDV,Maldives,maldives,2018,4.95
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",MDV,Maldives,maldives,2019,6.36
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",MDV,Maldives,maldives,2020,5.04
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",MDV,Maldives,maldives,2021,4.56
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",MLI,Mali,mali,2014,0.25
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",MLI,Mali,mali,2015,0.25
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",MLI,Mali,mali,2016,0.23
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",MLI,Mali,mali,2017,0.22
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",MLI,Mali,mali,2018,0.25
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",MLT,Malta,malta,2014,4.59
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",MLT,Malta,malta,2015,4.59
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",MLT,Malta,malta,2016,4.67
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",MLT,Malta,malta,2017,4.49
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",MLT,Malta,malta,2018,4.31
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",MLT,Malta,malta,2019,4.1
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",MLT,Malta,malta,2020,4.36
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",MLT,Malta,malta,2021,4.1
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",MLT,Malta,malta,2022,4.09
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",MUS,Mauritius,mauritius,2014,3.43
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",MUS,Mauritius,mauritius,2015,3.47
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",MUS,Mauritius,mauritius,2016,3.51
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",MUS,Mauritius,mauritius,2017,3.52
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",MUS,Mauritius,mauritius,2018,3.56
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",MUS,Mauritius,mauritius,2019,3.66
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",MUS,Mauritius,mauritius,2020,3.68
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",MUS,Mauritius,mauritius,2021,3.75
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",MUS,Mauritius,mauritius,2022,3.77
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",MUS,Mauritius,mauritius,2023,3.8
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",MEX,Mexico,mexico,2014,1.01
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",MEX,Mexico,mexico,2015,1
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",MEX,Mexico,mexico,2016,1
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",MEX,Mexico,mexico,2017,0.99
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",MEX,Mexico,mexico,2018,0.98
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",MEX,Mexico,mexico,2019,0.96
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",MEX,Mexico,mexico,2020,1
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",MEX,Mexico,mexico,2021,1.01
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",MEX,Mexico,mexico,2022,1.01
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",MDA,Moldova,moldova,2014,6.02
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",MDA,Moldova,moldova,2015,5.72
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",MDA,Moldova,moldova,2016,5.81
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",MDA,Moldova,moldova,2017,5.76
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",MDA,Moldova,moldova,2018,5.75
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",MDA,Moldova,moldova,2019,5.8
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",MDA,Moldova,moldova,2020,5.59
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",MDA,Moldova,moldova,2021,5.73
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",MDA,Moldova,moldova,2022,5.69
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",MDA,Moldova,moldova,2023,5.54
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",MCO,Monaco,monaco,2014,21.99
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",MNG,Mongolia,mongolia,2014,7.06
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",MNG,Mongolia,mongolia,2015,7.3
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",MNG,Mongolia,mongolia,2016,7.55
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",MNG,Mongolia,mongolia,2017,7.7
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",MNG,Mongolia,mongolia,2018,7.86
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",MNG,Mongolia,mongolia,2019,7.94
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",MNG,Mongolia,mongolia,2020,8.23
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",MNG,Mongolia,mongolia,2021,10.57
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",MNG,Mongolia,mongolia,2022,8.75
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",MNG,Mongolia,mongolia,2023,8.58
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",MNE,Montenegro,montenegro,2014,3.87
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",MNE,Montenegro,montenegro,2015,3.89
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",MNE,Montenegro,montenegro,2016,3.92
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",MNE,Montenegro,montenegro,2017,3.88
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",MNE,Montenegro,montenegro,2018,3.95
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",MNE,Montenegro,montenegro,2019,3.92
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",MNE,Montenegro,montenegro,2020,3.94
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",MNE,Montenegro,montenegro,2021,3.91
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",MNE,Montenegro,montenegro,2022,3.82
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",MAR,Morocco,morocco,2017,0.72
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",MAR,Morocco,morocco,2018,0.71
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",MAR,Morocco,morocco,2019,0.7
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",MAR,Morocco,morocco,2020,0.74
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",MAR,Morocco,morocco,2021,0.72
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",MAR,Morocco,morocco,2022,0.73
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",MAR,Morocco,morocco,2023,0.73
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",MOZ,Mozambique,mozambique,2014,0.81
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",MOZ,Mozambique,mozambique,2015,0.78
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",MOZ,Mozambique,mozambique,2016,0.79
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",MOZ,Mozambique,mozambique,2017,0.77
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",MOZ,Mozambique,mozambique,2018,0.77
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",MOZ,Mozambique,mozambique,2019,0.72
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",MOZ,Mozambique,mozambique,2020,0.71
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",MOZ,Mozambique,mozambique,2021,0.74
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",MMR,Myanmar,myanmar,2014,0.94
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",MMR,Myanmar,myanmar,2015,1.07
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",MMR,Myanmar,myanmar,2016,1.07
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",MMR,Myanmar,myanmar,2017,1.06
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",MMR,Myanmar,myanmar,2018,1.06
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",MMR,Myanmar,myanmar,2019,1.05
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",MMR,Myanmar,myanmar,2020,1.07
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",NPL,Nepal,nepal,2014,0.27
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",NPL,Nepal,nepal,2015,0.25
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",NPL,Nepal,nepal,2016,0.28
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",NPL,Nepal,nepal,2017,0.29
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",NPL,Nepal,nepal,2018,0.29
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",NPL,Nepal,nepal,2019,0.29
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",NPL,Nepal,nepal,2020,0.28
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",NPL,Nepal,nepal,2021,0.39
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",NPL,Nepal,nepal,2022,0.53
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",NPL,Nepal,nepal,2023,0.54
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",NLD,Netherlands,netherlands,2014,3.51
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",NLD,Netherlands,netherlands,2015,3.46
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",NLD,Netherlands,netherlands,2016,3.38
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",NLD,Netherlands,netherlands,2017,3.24
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",NLD,Netherlands,netherlands,2018,3.15
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",NLD,Netherlands,netherlands,2019,2.99
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",NLD,Netherlands,netherlands,2020,2.88
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",NLD,Netherlands,netherlands,2021,2.92
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",NLD,Netherlands,netherlands,2022,2.42
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",NZL,New Zealand,new-zealand,2014,2.74
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",NZL,New Zealand,new-zealand,2015,2.7
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",NZL,New Zealand,new-zealand,2016,2.72
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",NZL,New Zealand,new-zealand,2017,2.7
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",NZL,New Zealand,new-zealand,2018,2.59
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",NZL,New Zealand,new-zealand,2019,2.54
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",NZL,New Zealand,new-zealand,2020,2.5
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",NZL,New Zealand,new-zealand,2021,2.67
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",NZL,New Zealand,new-zealand,2022,2.57
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",NZL,New Zealand,new-zealand,2023,2.51
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",NIC,Nicaragua,nicaragua,2014,0.96
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",NIC,Nicaragua,nicaragua,2015,0.92
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",NIC,Nicaragua,nicaragua,2016,0.91
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",NIC,Nicaragua,nicaragua,2017,0.92
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",NIC,Nicaragua,nicaragua,2018,0.95
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",NIC,Nicaragua,nicaragua,2019,0.98
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",NIC,Nicaragua,nicaragua,2020,0.97
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",NIC,Nicaragua,nicaragua,2021,0.92
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",NIC,Nicaragua,nicaragua,2022,0.97
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",NER,Niger,niger,2014,0.29
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",NER,Niger,niger,2015,0.26
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",NER,Niger,niger,2016,0.3
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",NER,Niger,niger,2017,0.18
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",NER,Niger,niger,2018,0.24
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",NER,Niger,niger,2019,0.29
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",NER,Niger,niger,2020,0.28
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",MKD,North Macedonia,north-macedonia,2014,4.55
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",MKD,North Macedonia,north-macedonia,2015,4.59
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",MKD,North Macedonia,north-macedonia,2016,4.62
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",MKD,North Macedonia,north-macedonia,2017,4.57
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",MKD,North Macedonia,north-macedonia,2018,4.56
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",MKD,North Macedonia,north-macedonia,2019,4.67
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",MKD,North Macedonia,north-macedonia,2020,4.76
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",MKD,North Macedonia,north-macedonia,2021,4.74
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",NOR,Norway,norway,2014,3.84
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",NOR,Norway,norway,2015,3.76
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",NOR,Norway,norway,2016,3.68
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",NOR,Norway,norway,2017,3.6
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",NOR,Norway,norway,2018,3.52
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",NOR,Norway,norway,2019,3.48
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",NOR,Norway,norway,2020,3.4
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",NOR,Norway,norway,2021,3.4
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",NOR,Norway,norway,2022,3.35
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",NOR,Norway,norway,2023,3.3
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",OMN,Oman,oman,2014,1.22
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",OMN,Oman,oman,2015,1.19
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",OMN,Oman,oman,2016,1.15
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",OMN,Oman,oman,2017,1.11
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",OMN,Oman,oman,2018,1.09
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",OMN,Oman,oman,2019,1.1
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",OMN,Oman,oman,2020,1.16
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",OMN,Oman,oman,2021,1.15
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",OMN,Oman,oman,2022,1.05
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",OMN,Oman,oman,2023,0.99
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",PAK,Pakistan,pakistan,2014,0.47
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",PAK,Pakistan,pakistan,2015,0.46
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",PAK,Pakistan,pakistan,2016,0.49
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",PAK,Pakistan,pakistan,2017,0.5
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",PAK,Pakistan,pakistan,2018,0.5
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",PAK,Pakistan,pakistan,2019,0.5
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",PAK,Pakistan,pakistan,2020,0.63
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",PAN,Panama,panama,2014,2.05
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",PAN,Panama,panama,2015,2.09
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",PAN,Panama,panama,2016,2.06
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",PAN,Panama,panama,2017,2.15
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",PAN,Panama,panama,2018,1.96
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",PAN,Panama,panama,2019,1.94
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",PAN,Panama,panama,2020,1.92
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",PAN,Panama,panama,2021,2.18
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",PAN,Panama,panama,2022,2.07
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",PAN,Panama,panama,2023,1.95
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",PNG,Papua New Guinea,papua-new-guinea,2019,0.17
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",PNG,Papua New Guinea,papua-new-guinea,2023,0.62
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",PRY,Paraguay,paraguay,2014,0.89
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",PRY,Paraguay,paraguay,2015,0.85
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",PRY,Paraguay,paraguay,2016,0.89
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",PRY,Paraguay,paraguay,2017,0.89
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",PRY,Paraguay,paraguay,2018,0.9
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",PRY,Paraguay,paraguay,2019,0.91
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",PRY,Paraguay,paraguay,2020,1.01
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",PRY,Paraguay,paraguay,2021,1.13
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",PRY,Paraguay,paraguay,2022,1.04
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",PER,Peru,peru,2014,1.6
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",PER,Peru,peru,2015,1.6
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",PER,Peru,peru,2016,1.64
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",PER,Peru,peru,2017,1.63
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",PER,Peru,peru,2018,1.61
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",PER,Peru,peru,2019,1.6
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",PER,Peru,peru,2020,1.67
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",PER,Peru,peru,2021,1.63
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",PER,Peru,peru,2022,1.59
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",PER,Peru,peru,2023,1.56
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",PHL,Philippines,philippines,2014,0.92
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",PHL,Philippines,philippines,2015,0.93
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",PHL,Philippines,philippines,2016,1.03
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",PHL,Philippines,philippines,2017,0.98
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",PHL,Philippines,philippines,2018,0.94
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",PHL,Philippines,philippines,2019,0.98
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",PHL,Philippines,philippines,2020,0.99
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",PHL,Philippines,philippines,2021,0.97
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",POL,Poland,poland,2014,6.58
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",POL,Poland,poland,2015,6.59
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",POL,Poland,poland,2016,6.59
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",POL,Poland,poland,2017,6.58
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",POL,Poland,poland,2018,6.49
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",POL,Poland,poland,2019,6.13
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",POL,Poland,poland,2020,6.15
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",POL,Poland,poland,2021,6.22
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",POL,Poland,poland,2022,6.04
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",PRT,Portugal,portugal,2014,3.32
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",PRT,Portugal,portugal,2015,3.36
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",PRT,Portugal,portugal,2016,3.39
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",PRT,Portugal,portugal,2017,3.38
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",PRT,Portugal,portugal,2018,3.43
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",PRT,Portugal,portugal,2019,3.49
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",PRT,Portugal,portugal,2020,3.47
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",PRT,Portugal,portugal,2021,3.49
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",PRT,Portugal,portugal,2022,3.48
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",QAT,Qatar,qatar,2014,1.08
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",QAT,Qatar,qatar,2015,1.01
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",QAT,Qatar,qatar,2016,1.01
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",QAT,Qatar,qatar,2017,0.94
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",QAT,Qatar,qatar,2018,1.03
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",QAT,Qatar,qatar,2019,1.12
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",QAT,Qatar,qatar,2021,1.3
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",QAT,Qatar,qatar,2022,1.25
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",ROU,Romania,romania,2014,6.69
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",ROU,Romania,romania,2015,6.77
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",ROU,Romania,romania,2016,6.81
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",ROU,Romania,romania,2017,6.86
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",ROU,Romania,romania,2018,6.92
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",ROU,Romania,romania,2019,7.01
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",ROU,Romania,romania,2020,7.07
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",ROU,Romania,romania,2021,7.16
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",ROU,Romania,romania,2022,7.23
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",RUS,Russian Federation,russian-federation,2014,7.85
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",RUS,Russian Federation,russian-federation,2015,7.55
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",RUS,Russian Federation,russian-federation,2016,7.37
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",RUS,Russian Federation,russian-federation,2017,7.21
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",RUS,Russian Federation,russian-federation,2018,7.14
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",RUS,Russian Federation,russian-federation,2019,7.03
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",RUS,Russian Federation,russian-federation,2020,7.05
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",RUS,Russian Federation,russian-federation,2021,6.99
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",RUS,Russian Federation,russian-federation,2022,6.84
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",RUS,Russian Federation,russian-federation,2023,6.81
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",RWA,Rwanda,rwanda,2014,0.71
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",RWA,Rwanda,rwanda,2015,0.74
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",RWA,Rwanda,rwanda,2016,0.73
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",RWA,Rwanda,rwanda,2017,0.72
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",RWA,Rwanda,rwanda,2018,0.73
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",RWA,Rwanda,rwanda,2019,0.73
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",RWA,Rwanda,rwanda,2020,0.74
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",RWA,Rwanda,rwanda,2021,0.74
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",RWA,Rwanda,rwanda,2022,0.73
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",RWA,Rwanda,rwanda,2023,0.75
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",SMR,San Marino,san-marino,2014,3.35
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",STP,São Tomé and Principe,sao-tome-and-principe,2019,2.91
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",SAU,Saudi Arabia,saudi-arabia,2014,2.34
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",SAU,Saudi Arabia,saudi-arabia,2015,2.32
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",SAU,Saudi Arabia,saudi-arabia,2016,2.31
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",SAU,Saudi Arabia,saudi-arabia,2017,2.37
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",SAU,Saudi Arabia,saudi-arabia,2018,2.48
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",SAU,Saudi Arabia,saudi-arabia,2019,2.53
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",SAU,Saudi Arabia,saudi-arabia,2020,2.54
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",SAU,Saudi Arabia,saudi-arabia,2021,2.46
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",SAU,Saudi Arabia,saudi-arabia,2022,2.44
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",SAU,Saudi Arabia,saudi-arabia,2023,2.41
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",SEN,Senegal,senegal,2015,0.68
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",SEN,Senegal,senegal,2016,0.72
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",SEN,Senegal,senegal,2019,0.71
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",SRB,Serbia,serbia,2014,5.45
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",SRB,Serbia,serbia,2015,5.52
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",SRB,Serbia,serbia,2016,5.54
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",SRB,Serbia,serbia,2017,5.57
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",SRB,Serbia,serbia,2018,5.61
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",SRB,Serbia,serbia,2019,5.67
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",SRB,Serbia,serbia,2020,5.69
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",SRB,Serbia,serbia,2021,5.76
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",SRB,Serbia,serbia,2022,5.78
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",SYC,Seychelles,seychelles,2014,2.89
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",SYC,Seychelles,seychelles,2015,2.82
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",SYC,Seychelles,seychelles,2016,2.75
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",SYC,Seychelles,seychelles,2017,2.69
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",SYC,Seychelles,seychelles,2018,2.9
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",SYC,Seychelles,seychelles,2019,2.88
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",SYC,Seychelles,seychelles,2020,2.8
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",SYC,Seychelles,seychelles,2021,2.74
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",SYC,Seychelles,seychelles,2022,2.68
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",SYC,Seychelles,seychelles,2023,2.63
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",SGP,Singapore,singapore,2014,2.25
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",SGP,Singapore,singapore,2015,2.4
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",SGP,Singapore,singapore,2016,2.5
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",SGP,Singapore,singapore,2017,2.49
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",SGP,Singapore,singapore,2018,2.58
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",SGP,Singapore,singapore,2019,2.69
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",SGP,Singapore,singapore,2020,2.77
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",SGP,Singapore,singapore,2021,2.84
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",SGP,Singapore,singapore,2022,2.83
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",SGP,Singapore,singapore,2023,2.81
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",SVK,Slovak Republic,slovak-republic,2014,5.79
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",SVK,Slovak Republic,slovak-republic,2015,5.75
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",SVK,Slovak Republic,slovak-republic,2016,5.79
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",SVK,Slovak Republic,slovak-republic,2017,5.82
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",SVK,Slovak Republic,slovak-republic,2018,5.7
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",SVK,Slovak Republic,slovak-republic,2019,5.76
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",SVK,Slovak Republic,slovak-republic,2020,5.69
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",SVK,Slovak Republic,slovak-republic,2021,5.68
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",SVK,Slovak Republic,slovak-republic,2022,5.65
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",SVK,Slovak Republic,slovak-republic,2023,5.57
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",SVN,Slovenia,slovenia,2014,4.55
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",SVN,Slovenia,slovenia,2015,4.52
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",SVN,Slovenia,slovenia,2016,4.5
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",SVN,Slovenia,slovenia,2017,4.51
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",SVN,Slovenia,slovenia,2018,4.44
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",SVN,Slovenia,slovenia,2019,4.44
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",SVN,Slovenia,slovenia,2020,4.28
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",SVN,Slovenia,slovenia,2021,4.24
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",SVN,Slovenia,slovenia,2022,4.11
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",SOM,"Somalia, Fed. Rep.",somalia-fed-rep,2014,0.87
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",SOM,"Somalia, Fed. Rep.",somalia-fed-rep,2015,0.87
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",SOM,"Somalia, Fed. Rep.",somalia-fed-rep,2016,0.87
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",SOM,"Somalia, Fed. Rep.",somalia-fed-rep,2017,0.87
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",SOM,"Somalia, Fed. Rep.",somalia-fed-rep,2018,0.87
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",SOM,"Somalia, Fed. Rep.",somalia-fed-rep,2019,0.87
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",ESP,Spain,spain,2014,2.95
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",ESP,Spain,spain,2015,2.96
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",ESP,Spain,spain,2016,2.95
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",ESP,Spain,spain,2017,2.96
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",ESP,Spain,spain,2018,2.95
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",ESP,Spain,spain,2019,2.93
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",ESP,Spain,spain,2020,2.94
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",ESP,Spain,spain,2021,2.94
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",ESP,Spain,spain,2022,2.94
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",ESP,Spain,spain,2023,2.91
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",LKA,Sri Lanka,sri-lanka,2014,3.72
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",LKA,Sri Lanka,sri-lanka,2015,3.71
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",LKA,Sri Lanka,sri-lanka,2016,3.72
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",LKA,Sri Lanka,sri-lanka,2017,3.77
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",LKA,Sri Lanka,sri-lanka,2018,3.81
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",LKA,Sri Lanka,sri-lanka,2019,3.86
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",LKA,Sri Lanka,sri-lanka,2020,3.87
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",LKA,Sri Lanka,sri-lanka,2021,3.98
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",LKA,Sri Lanka,sri-lanka,2022,3.94
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",LKA,Sri Lanka,sri-lanka,2023,3.93
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",KNA,St. Kitts and Nevis,st-kitts-and-nevis,2014,5.07
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",KNA,St. Kitts and Nevis,st-kitts-and-nevis,2015,5.07
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",KNA,St. Kitts and Nevis,st-kitts-and-nevis,2016,5.07
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",KNA,St. Kitts and Nevis,st-kitts-and-nevis,2017,5.08
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",KNA,St. Kitts and Nevis,st-kitts-and-nevis,2018,5.08
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",KNA,St. Kitts and Nevis,st-kitts-and-nevis,2019,4.39
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",KNA,St. Kitts and Nevis,st-kitts-and-nevis,2020,4.39
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",KNA,St. Kitts and Nevis,st-kitts-and-nevis,2021,4.4
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",KNA,St. Kitts and Nevis,st-kitts-and-nevis,2022,3.98
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",KNA,St. Kitts and Nevis,st-kitts-and-nevis,2023,3.98
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",LCA,St. Lucia,st-lucia,2015,1.43
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",LCA,St. Lucia,st-lucia,2017,1.32
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",LCA,St. Lucia,st-lucia,2020,1.75
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",LCA,St. Lucia,st-lucia,2021,1.98
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",LCA,St. Lucia,st-lucia,2022,1.09
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",VCT,St. Vincent and the Grenadines,st-vincent-and-the-grenadines,2014,2.45
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",VCT,St. Vincent and the Grenadines,st-vincent-and-the-grenadines,2015,4.43
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",VCT,St. Vincent and the Grenadines,st-vincent-and-the-grenadines,2016,4.46
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",VCT,St. Vincent and the Grenadines,st-vincent-and-the-grenadines,2019,3.99
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",VCT,St. Vincent and the Grenadines,st-vincent-and-the-grenadines,2020,4.02
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",VCT,St. Vincent and the Grenadines,st-vincent-and-the-grenadines,2021,4.26
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",VCT,St. Vincent and the Grenadines,st-vincent-and-the-grenadines,2022,3.21
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",SDN,Sudan,sudan,2014,0.8
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",SDN,Sudan,sudan,2015,0.67
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",SDN,Sudan,sudan,2016,0.67
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",SDN,Sudan,sudan,2017,0.74
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",SDN,Sudan,sudan,2018,0.66
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",SDN,Sudan,sudan,2019,0.66
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",SDN,Sudan,sudan,2020,0.66
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",SDN,Sudan,sudan,2021,0.66
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",SUR,Suriname,suriname,2014,2.93
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",SUR,Suriname,suriname,2015,2.9
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",SUR,Suriname,suriname,2016,2.8
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",SUR,Suriname,suriname,2017,2.83
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",SUR,Suriname,suriname,2018,2.85
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",SUR,Suriname,suriname,2019,2.69
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",SUR,Suriname,suriname,2020,2.87
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",SUR,Suriname,suriname,2021,2.82
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",SUR,Suriname,suriname,2022,2.87
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",SWE,Sweden,sweden,2014,2.54
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",SWE,Sweden,sweden,2015,2.44
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",SWE,Sweden,sweden,2016,2.34
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",SWE,Sweden,sweden,2017,2.21
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",SWE,Sweden,sweden,2018,2.13
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",SWE,Sweden,sweden,2019,2.07
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",SWE,Sweden,sweden,2020,2.05
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",SWE,Sweden,sweden,2021,2
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",SWE,Sweden,sweden,2022,1.9
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",CHE,Switzerland,switzerland,2014,4.73
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",CHE,Switzerland,switzerland,2015,4.73
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",CHE,Switzerland,switzerland,2016,4.69
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",CHE,Switzerland,switzerland,2017,4.65
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",CHE,Switzerland,switzerland,2018,4.63
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",CHE,Switzerland,switzerland,2019,4.59
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",CHE,Switzerland,switzerland,2020,4.48
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",CHE,Switzerland,switzerland,2021,4.43
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",CHE,Switzerland,switzerland,2022,4.41
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",CHE,Switzerland,switzerland,2023,4.38
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",SYR,Syrian Arab Republic,syrian-arab-republic,2014,1.5
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",SYR,Syrian Arab Republic,syrian-arab-republic,2015,1.47
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",SYR,Syrian Arab Republic,syrian-arab-republic,2016,1.46
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",SYR,Syrian Arab Republic,syrian-arab-republic,2017,1.4
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",SYR,Syrian Arab Republic,syrian-arab-republic,2018,1.26
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",SYR,Syrian Arab Republic,syrian-arab-republic,2019,1.26
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",SYR,Syrian Arab Republic,syrian-arab-republic,2020,1.39
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",SYR,Syrian Arab Republic,syrian-arab-republic,2021,1.43
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",TJK,Tajikistan,tajikistan,2014,4.59
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",TJK,Tajikistan,tajikistan,2015,4.52
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",TJK,Tajikistan,tajikistan,2016,4.49
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",TJK,Tajikistan,tajikistan,2017,4.41
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",TJK,Tajikistan,tajikistan,2018,4.34
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",TJK,Tajikistan,tajikistan,2019,4.26
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",TJK,Tajikistan,tajikistan,2020,4.26
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",TJK,Tajikistan,tajikistan,2021,4.22
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",TJK,Tajikistan,tajikistan,2022,4.22
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",TJK,Tajikistan,tajikistan,2023,4.04
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",TZA,Tanzania,tanzania,2014,0.68
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",TZA,Tanzania,tanzania,2016,0.46
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",TZA,Tanzania,tanzania,2018,0.44
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",TZA,Tanzania,tanzania,2019,0.62
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",TZA,Tanzania,tanzania,2020,0.64
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",TZA,Tanzania,tanzania,2021,0.64
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",TZA,Tanzania,tanzania,2022,0.84
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",THA,Thailand,thailand,2014,2.14
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",THA,Thailand,thailand,2015,2.13
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",THA,Thailand,thailand,2016,2
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",THA,Thailand,thailand,2017,2.12
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",THA,Thailand,thailand,2018,2.1
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",THA,Thailand,thailand,2019,2.21
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",THA,Thailand,thailand,2020,2.32
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",THA,Thailand,thailand,2021,2.34
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",THA,Thailand,thailand,2022,2.39
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",THA,Thailand,thailand,2023,2.39
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",TLS,Timor-Leste,timor-leste,2015,0.39
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",TLS,Timor-Leste,timor-leste,2017,0.42
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",TLS,Timor-Leste,timor-leste,2018,0.42
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",TLS,Timor-Leste,timor-leste,2019,0.41
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",TLS,Timor-Leste,timor-leste,2020,0.4
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",TLS,Timor-Leste,timor-leste,2021,0.39
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",TLS,Timor-Leste,timor-leste,2022,0.39
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",TLS,Timor-Leste,timor-leste,2023,0.38
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",TGO,Togo,togo,2014,0.61
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",TGO,Togo,togo,2015,0.64
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",TGO,Togo,togo,2016,0.65
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",TGO,Togo,togo,2017,0.64
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",TGO,Togo,togo,2018,0.63
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",TGO,Togo,togo,2019,0.56
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",TGO,Togo,togo,2020,0.37
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",TGO,Togo,togo,2021,0.41
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",TGO,Togo,togo,2022,0.33
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",TTO,Trinidad and Tobago,trinidad-and-tobago,2014,2.85
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",TTO,Trinidad and Tobago,trinidad-and-tobago,2015,2.43
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",TTO,Trinidad and Tobago,trinidad-and-tobago,2016,2.46
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",TTO,Trinidad and Tobago,trinidad-and-tobago,2017,2.47
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",TTO,Trinidad and Tobago,trinidad-and-tobago,2018,2.44
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",TTO,Trinidad and Tobago,trinidad-and-tobago,2019,1.95
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",TTO,Trinidad and Tobago,trinidad-and-tobago,2020,1.97
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",TTO,Trinidad and Tobago,trinidad-and-tobago,2021,1.65
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",TTO,Trinidad and Tobago,trinidad-and-tobago,2022,1.96
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",TTO,Trinidad and Tobago,trinidad-and-tobago,2023,2.37
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",TUN,Tunisia,tunisia,2014,1.79
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",TUN,Tunisia,tunisia,2015,1.8
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",TUN,Tunisia,tunisia,2016,1.79
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",TUN,Tunisia,tunisia,2017,1.81
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",TUN,Tunisia,tunisia,2018,1.82
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",TUN,Tunisia,tunisia,2019,1.82
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",TUN,Tunisia,tunisia,2020,2.42
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",TUN,Tunisia,tunisia,2021,2.46
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",TUN,Tunisia,tunisia,2023,1.82
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",TUR,Türkiye,turkiye,2014,2.65
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",TUR,Türkiye,turkiye,2015,2.62
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",TUR,Türkiye,turkiye,2016,2.67
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",TUR,Türkiye,turkiye,2017,2.72
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",TUR,Türkiye,turkiye,2018,2.75
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",TUR,Türkiye,turkiye,2019,2.78
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",TUR,Türkiye,turkiye,2020,2.92
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",TUR,Türkiye,turkiye,2021,2.94
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",TUR,Türkiye,turkiye,2022,3.01
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",TUR,Türkiye,turkiye,2023,3.05
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",TKM,Turkmenistan,turkmenistan,2014,3.52
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",TKM,Turkmenistan,turkmenistan,2015,3.94
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",TKM,Turkmenistan,turkmenistan,2016,3.88
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",TKM,Turkmenistan,turkmenistan,2017,3.86
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",TKM,Turkmenistan,turkmenistan,2018,3.82
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",TKM,Turkmenistan,turkmenistan,2019,3.73
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",TKM,Turkmenistan,turkmenistan,2020,3.68
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",TKM,Turkmenistan,turkmenistan,2021,3.6
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",UKR,Ukraine,ukraine,2014,7.31
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",UKR,Ukraine,ukraine,2015,7.27
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",UKR,Ukraine,ukraine,2016,6.91
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",UKR,Ukraine,ukraine,2017,6.8
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",UKR,Ukraine,ukraine,2018,6.68
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",UKR,Ukraine,ukraine,2019,6.56
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",UKR,Ukraine,ukraine,2020,6.15
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",UKR,Ukraine,ukraine,2021,5.53
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",UKR,Ukraine,ukraine,2022,6.14
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",ARE,United Arab Emirates,united-arab-emirates,2014,1.29
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",ARE,United Arab Emirates,united-arab-emirates,2015,1.43
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",ARE,United Arab Emirates,united-arab-emirates,2016,1.39
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",ARE,United Arab Emirates,united-arab-emirates,2017,1.46
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",ARE,United Arab Emirates,united-arab-emirates,2018,1.6
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",ARE,United Arab Emirates,united-arab-emirates,2019,1.83
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",ARE,United Arab Emirates,united-arab-emirates,2020,1.91
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",ARE,United Arab Emirates,united-arab-emirates,2021,1.88
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",ARE,United Arab Emirates,united-arab-emirates,2022,1.87
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",GBR,United Kingdom,united-kingdom,2014,2.72
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",GBR,United Kingdom,united-kingdom,2015,2.6
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",GBR,United Kingdom,united-kingdom,2016,2.56
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",GBR,United Kingdom,united-kingdom,2017,2.53
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",GBR,United Kingdom,united-kingdom,2018,2.48
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",GBR,United Kingdom,united-kingdom,2019,2.44
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",GBR,United Kingdom,united-kingdom,2020,2.42
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",GBR,United Kingdom,united-kingdom,2021,2.41
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",GBR,United Kingdom,united-kingdom,2022,2.42
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",USA,United States,united-states,2014,2.79
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",USA,United States,united-states,2015,2.75
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",USA,United States,united-states,2016,2.72
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",USA,United States,united-states,2017,2.8
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",USA,United States,united-states,2018,2.76
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",USA,United States,united-states,2019,2.72
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",USA,United States,united-states,2020,2.71
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",USA,United States,united-states,2021,2.7
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",USA,United States,united-states,2022,2.68
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",URY,Uruguay,uruguay,2014,2.5
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",URY,Uruguay,uruguay,2015,2.48
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",URY,Uruguay,uruguay,2016,2.51
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",URY,Uruguay,uruguay,2017,2.47
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",URY,Uruguay,uruguay,2018,2.52
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",URY,Uruguay,uruguay,2019,2.5
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",URY,Uruguay,uruguay,2020,2.52
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",URY,Uruguay,uruguay,2021,2.5
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",URY,Uruguay,uruguay,2022,2.51
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",URY,Uruguay,uruguay,2023,2.44
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",UZB,Uzbekistan,uzbekistan,2014,4.33
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",UZB,Uzbekistan,uzbekistan,2015,4.22
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",UZB,Uzbekistan,uzbekistan,2016,4.22
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",UZB,Uzbekistan,uzbekistan,2017,4.26
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",UZB,Uzbekistan,uzbekistan,2018,4.74
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",UZB,Uzbekistan,uzbekistan,2019,4.65
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",UZB,Uzbekistan,uzbekistan,2020,4.77
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",UZB,Uzbekistan,uzbekistan,2021,4.83
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",UZB,Uzbekistan,uzbekistan,2022,4.78
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",UZB,Uzbekistan,uzbekistan,2023,4.89
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",VEN,"Venezuela, RB",venezuela-rb,2014,0.79
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",VEN,"Venezuela, RB",venezuela-rb,2015,0.75
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",VEN,"Venezuela, RB",venezuela-rb,2016,0.88
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",VEN,"Venezuela, RB",venezuela-rb,2017,0.91
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",VEN,"Venezuela, RB",venezuela-rb,2018,1.09
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",VEN,"Venezuela, RB",venezuela-rb,2019,0.93
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",VEN,"Venezuela, RB",venezuela-rb,2020,0.99
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",VNM,Viet Nam,viet-nam,2014,2.42
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",VNM,Viet Nam,viet-nam,2015,2.51
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",VNM,Viet Nam,viet-nam,2016,2.47
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",VNM,Viet Nam,viet-nam,2017,2.52
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",PSE,West Bank and Gaza,west-bank-and-gaza,2014,1.31
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",PSE,West Bank and Gaza,west-bank-and-gaza,2015,1.28
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",PSE,West Bank and Gaza,west-bank-and-gaza,2016,1.28
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",PSE,West Bank and Gaza,west-bank-and-gaza,2017,1.32
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",PSE,West Bank and Gaza,west-bank-and-gaza,2018,1.33
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",PSE,West Bank and Gaza,west-bank-and-gaza,2019,1.29
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",PSE,West Bank and Gaza,west-bank-and-gaza,2020,1.28
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",PSE,West Bank and Gaza,west-bank-and-gaza,2021,1.49
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",PSE,West Bank and Gaza,west-bank-and-gaza,2022,1.3
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",YEM,"Yemen, Rep.",yemen-rep,2014,0.54
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",YEM,"Yemen, Rep.",yemen-rep,2021,0.41
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",YEM,"Yemen, Rep.",yemen-rep,2022,0.48
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",YEM,"Yemen, Rep.",yemen-rep,2023,0.46
+SH.MED.BEDS.ZS,Hospital beds,"per 1,000 people",ZWE,Zimbabwe,zimbabwe,2014,1.95
