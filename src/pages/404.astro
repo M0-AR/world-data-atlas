@@ -1,5 +1,6 @@
 ---
 import BaseLayout from "../layouts/BaseLayout.astro";
+import { withBase } from "../lib/urls";
 ---
 <BaseLayout title="Page not found" description="The page you were looking for is not here." noindex>
   <section class="section">
@@ -11,13 +12,13 @@ import BaseLayout from "../layouts/BaseLayout.astro";
         or search for what you need.
       </p>
       <div class="hero-actions">
-        <a class="button" href="/">Go to the home page</a>
-        <a class="button button-secondary" href="/search/">Search the site</a>
+        <a class="button" href={withBase("/")}>Go to the home page</a>
+        <a class="button button-secondary" href={withBase("/search/")}>Search the site</a>
       </div>
       <div class="grid-3" style="margin-top: 2rem;">
-        <a class="card card-link" href="/countries/"><h3>Countries</h3><p class="small muted" style="margin: 0;">217 country profiles.</p></a>
-        <a class="card card-link" href="/indicators/"><h3>Indicators</h3><p class="small muted" style="margin: 0;">50 sourced indicators.</p></a>
-        <a class="card card-link" href="/sources/"><h3>Sources</h3><p class="small muted" style="margin: 0;">Methods and license.</p></a>
+        <a class="card card-link" href={withBase("/countries/")}><h3>Countries</h3><p class="small muted" style="margin: 0;">217 country profiles.</p></a>
+        <a class="card card-link" href={withBase("/indicators/")}><h3>Indicators</h3><p class="small muted" style="margin: 0;">50 sourced indicators.</p></a>
+        <a class="card card-link" href={withBase("/sources/")}><h3>Sources</h3><p class="small muted" style="margin: 0;">Methods and license.</p></a>
       </div>
     </div>
   </section>

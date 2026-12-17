@@ -2,6 +2,7 @@
 import type { Country, Indicator, Point, Series } from "../lib/data";
 import { formatValue, formatYear, unitSuffix } from "../lib/format";
 import Sparkline from "./Sparkline.astro";
+import { withBase } from "../lib/urls";
 
 interface Props {
   country: Country;
@@ -15,7 +16,7 @@ const unit = unitSuffix(indicator);
 <div class="chart-card">
   <div class="chart-head">
     <div>
-      <h3><a href={`/indicators/${indicator.slug}/`}>{indicator.shortName}</a></h3>
+      <h3><a href={withBase(`/indicators/${indicator.slug}/`)}>{indicator.shortName}</a></h3>
       <div class="tiny">{indicator.unit}</div>
     </div>
     <div class="value">

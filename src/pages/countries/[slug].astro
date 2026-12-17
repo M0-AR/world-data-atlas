@@ -15,6 +15,7 @@ import {
 } from "../../lib/data";
 import type { Country } from "../../lib/data";
 import { formatValue } from "../../lib/format";
+import { withBase } from "../../lib/urls";
 
 export function getStaticPaths() {
   return countries.map(country => ({ params: { slug: country.slug }, props: { country } }));
@@ -76,8 +77,8 @@ const schema = {
         {dataYears.max && ` Latest values cover up to ${dataYears.max}.`}
       </p>
       <div class="hero-actions">
-        <a class="button button-small" href={`/compare/?a=${country.slug}&b=${compareB}`}>Compare {country.name}</a>
-        <a class="button button-secondary button-small" href={`/data/indicators/population.csv`}>Download data</a>
+        <a class="button button-small" href={withBase(`/compare/?a=${country.slug}&b=${compareB}`)}>Compare {country.name}</a>
+        <a class="button button-secondary button-small" href={withBase(`/data/indicators/population.csv`)}>Download data</a>
       </div>
     </div>
   </section>
@@ -166,7 +167,7 @@ const schema = {
               <tr><th colspan="4" scope="colgroup">{group.name}</th></tr>
               {group.rows.map(({ indicator, point }) => (
                 <tr>
-                  <td><a href={`/indicators/${indicator.slug}/`}>{indicator.name}</a></td>
+                  <td><a href={withBase(`/indicators/${indicator.slug}/`)}>{indicator.name}</a></td>
                   <td class="num">{formatValue(indicator, point?.[1] ?? null, { compact: true })}</td>
                   <td class="num">{point ? point[0] : "—"}</td>
                   <td class="small muted">{indicator.unit}</td>

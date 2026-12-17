@@ -14,6 +14,7 @@ import {
 } from "../../lib/data";
 import type { Indicator } from "../../lib/data";
 import { formatDate, formatValue } from "../../lib/format";
+import { withBase } from "../../lib/urls";
 
 export function getStaticPaths() {
   return indicators.map(indicator => ({ params: { slug: indicator.slug }, props: { indicator } }));
@@ -45,7 +46,7 @@ const schema = {
     <div class="container">
       <Breadcrumbs items={[{ href: "/", label: "Home" }, { href: "/indicators/", label: "Indicators" }, { label: indicator.name }]} />
       <div style="display: flex; flex-wrap: wrap; gap: 0.4rem; margin-bottom: 0.8rem;">
-        <a class="badge badge-accent" href={`/indicators/?category=${indicator.categorySlug}`}>{indicator.category}</a>
+        <a class="badge badge-accent" href={withBase(`/indicators/?category=${indicator.categorySlug}`)}>{indicator.category}</a>
         <span class="badge badge-outline">{indicator.unit}</span>
         <span class="badge badge-outline">{stats.count} of {meta.countryCount} countries</span>
       </div>
@@ -172,7 +173,7 @@ const schema = {
             {top.map(row => (
               <tr>
                 <td class="rank">{row.rank}</td>
-                <td><a href={`/countries/${row.country.slug}/`}>{row.country.name}</a></td>
+                <td><a href={withBase(`/countries/${row.country.slug}/`)}>{row.country.name}</a></td>
                 <td class="num">{formatValue(indicator, row.point[1], { compact: true, withUnit: true })}</td>
                 <td class="num">{row.point[0]}</td>
               </tr>
@@ -197,7 +198,7 @@ const schema = {
               {ranking.map(row => (
                 <tr>
                   <td class="rank">{row.rank}</td>
-                  <td><a href={`/countries/${row.country.slug}/`}>{row.country.name}</a></td>
+                  <td><a href={withBase(`/countries/${row.country.slug}/`)}>{row.country.name}</a></td>
                   <td class="num">{formatValue(indicator, row.point[1], { compact: true, withUnit: true })}</td>
                   <td class="num">{row.point[0]}</td>
                 </tr>
@@ -207,8 +208,8 @@ const schema = {
         </div>
       </details>
       <p class="tiny" style="margin-top: 0.8rem;">
-        Need two countries side by side? <a href="/compare/">Open the comparison tool</a> or download
-        <a href={`/data/indicators/${indicator.slug}.csv`}>this indicator as CSV</a>.
+        Need two countries side by side? <a href={withBase("/compare/")}>Open the comparison tool</a> or download
+        <a href={withBase(`/data/indicators/${indicator.slug}.csv`)}>this indicator as CSV</a>.
       </p>
     </div>
   </section>
@@ -221,7 +222,7 @@ const schema = {
             <p class="eyebrow">Related</p>
             <h2>More in {indicator.category}</h2>
           </div>
-          <a class="button button-secondary button-small" href={`/indicators/?category=${indicator.categorySlug}`}>All in this theme</a>
+          <a class="button button-secondary button-small" href={withBase(`/indicators/?category=${indicator.categorySlug}`)}>All in this theme</a>
         </div>
         <div class="indicator-grid" style="list-style: none; padding: 0;">
           {related.map(item => <IndicatorCard indicator={item} />)}

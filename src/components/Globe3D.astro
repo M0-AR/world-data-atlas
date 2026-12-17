@@ -1,0 +1,95 @@
+---
+import { getIndicatorByCode, getIndicatorStats } from "../lib/data";
+import { formatValue } from "../lib/format";
+import { withBase } from "../lib/urls";
+
+const codes = [
+  "SP.POP.TOTL",
+  "SP.DYN.LE00.IN",
+  "NY.GDP.MKTP.CD",
+  "EN.ATM.CO2E.PC",
+  "AG.LND.FRST.ZS",
+  "IT.NET.USER.ZS"
+];
+const palette = ["#67d5bf", "#d8b968", "#7bb5e8", "#e89a6b", "#8fd67b", "#c7a6f0"];
+const positions: Array<[number, number]> = [
+  [18, -20],
+  [50, 80],
+  [32, -95],
+  [-12, 20],
+  [-28, -60],
+  [8, 115]
+];
+
+const nodes = codes
+  .map((code, index) => {
+    const indicator = getIndicatorByCode(code);
+    if (!indicator) return null;
+    const stats = getIndicatorStats(code);
+    const value = formatValue(indicator, stats.aggregate, { compact: true, withUnit: true });
+    return {
+      id: indicator.slug,
+      label: indicator.shortName,
+      value,
+      year: stats.medianYear,
+      description: indicator.description,
+      href: withBase(`/indicators/${indicator.slug}/`),
+      color: palette[index % palette.length],
+      lat: positions[index][0],
+      lon: positions[index][1],
+      radius: 1.3,
+      size: 18
+    };
+  })
+  .filter((node): node is NonNullable<typeof node> => Boolean(node));
+---
+<div class="globe-shell" data-globe data-globe-shell>
+  <div class="globe-frame">
+    <canvas
+      class="globe-canvas"
+      tabindex="0"
+      role="application"
+      aria-label="Interactive 3D globe showing six world indicators. Use arrow keys to rotate, plus and minus to zoom, Home to reset, or choose an indicator from the list below."
+    ></canvas>
+    <div class="atl3d-labels" data-globe-labels aria-hidden="true"></div>
+    <div class="globe-fallback" data-globe-fallback hidden>
+      <div class="globe-fallback-orbit" aria-hidden="true"><span></span></div>
+      <p class="small" style="margin: 0;"><strong>3D view unavailable.</strong> The six world indicators are still available in the list below.</p>
+    </div>
+    <div class="globe-hud">
+      <span class="dot" aria-hidden="true"></span>
+      <span>Live 3D globe</span>
+      <span class="globe-hint">Drag to orbit</span>
+    </div>
+    <div class="globe-controls" role="group" aria-label="3D globe controls">
+      <button type="button" class="globe-btn" data-globe-pause>Pause 3D</button>
+      <button type="button" class="globe-btn" data-globe-reset>Reset</button>
+      <button type="button" class="globe-btn globe-btn-icon" data-globe-zoom-in aria-label="Zoom in">+</button>
+      <button type="button" class="globe-btn globe-btn-icon" data-globe-zoom-out aria-label="Zoom out">−</button>
+    </div>
+  </div>
+
+  <div class="globe-legend" role="group" aria-label="World indicators shown on the globe">
+    {nodes.map(node => (
+      <button type="button" class="globe-node" data-globe-node={node.id} style={`--node-color:${node.color}`}>
+        <span class="globe-node-dot" aria-hidden="true"></span>
+        <span>
+          <strong>{node.label}</strong>
+          <small>{node.value}{node.year ? ` · ${node.year}` : ""}</small>
+        </span>
+      </button>
+    ))}
+  </div>
+
+  <div class="globe-caption">
+    <p class="small" data-globe-caption-text style="margin: 0;">
+      Six signals, one planet. Choose an indicator to focus its beacon and see its definition.
+    </p>
+    <a class="small" data-globe-caption-link hidden href="#">Open indicator page</a>
+  </div>
+  <p class="sr-only" role="status" data-globe-status></p>
+  <script type="application/json" data-globe-data is:inline set:html={JSON.stringify(nodes)}></script>
+</div>
+<script>
+  import "../scripts/globe";
+</script>

@@ -3,6 +3,7 @@ import BaseLayout from "../layouts/BaseLayout.astro";
 import Breadcrumbs from "../components/Breadcrumbs.astro";
 import { site } from "../lib/site";
 import { meta } from "../lib/data";
+import { withBase } from "../lib/urls";
 
 const description = `Search ${meta.countryCount} country profiles and ${meta.indicatorCount} indicators in the World Data Atlas.`;
 const schema = {
@@ -28,7 +29,7 @@ const schema = {
   </section>
   <section class="section-tight">
     <div class="container" style="max-width: 860px;">
-      <form class="search-page-form" action="/search/" method="get" role="search" data-search-form>
+      <form class="search-page-form" action={withBase("/search/")} method="get" role="search" data-search-form>
         <label class="sr-only" for="page-search-input">Search countries and indicators</label>
         <input id="page-search-input" name="q" type="search" placeholder="Try “Japan”, “life expectancy” or “health”…" autocomplete="off" spellcheck="false" />
         <button class="button" type="submit">Search</button>
@@ -36,13 +37,13 @@ const schema = {
       <p class="tiny" aria-live="polite" data-search-status>Search {meta.countryCount} countries, {meta.indicatorCount} indicators and 6 themes.</p>
       <ul class="search-results" data-search-page-results></ul>
       <noscript>
-        <p class="note">Search needs JavaScript. You can also browse <a href="/countries/">all countries</a> or <a href="/indicators/">all indicators</a>.</p>
+        <p class="note">Search needs JavaScript. You can also browse <a href={withBase("/countries/")}>all countries</a> or <a href={withBase("/indicators/")}>all indicators</a>.</p>
       </noscript>
       <div style="margin-top: 2rem;">
         <p class="eyebrow">Popular searches</p>
         <div style="display: flex; flex-wrap: wrap; gap: 0.5rem;">
           {["population", "life expectancy", "gdp per capita", "internet", "health", "japan", "nigeria", "brazil"].map(term => (
-            <a class="badge badge-outline" href={`/search/?q=${encodeURIComponent(term)}`}>{term}</a>
+            <a class="badge badge-outline" href={withBase(`/search/?q=${encodeURIComponent(term)}`)}>{term}</a>
           ))}
         </div>
       </div>
@@ -50,6 +51,7 @@ const schema = {
   </section>
 </BaseLayout>
 <script>
+  import { withBase } from "../lib/urls";
   type Entry = { title: string; subtitle: string; url: string; type: string; keywords?: string };
   const form = document.querySelector<HTMLFormElement>("[data-search-form]");
   const input = document.querySelector<HTMLInputElement>("#page-search-input");
@@ -118,7 +120,7 @@ const schema = {
       }
     };
 
-    fetch("/search-index.json")
+    fetch(withBase("/search-index.json"))
       .then(response => {
         if (!response.ok) throw new Error(`HTTP ${response.status}`);
         return response.json() as Promise<Entry[]>;

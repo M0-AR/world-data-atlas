@@ -1,5 +1,6 @@
 ---
 import { site } from "../lib/site";
+import { withBase } from "../lib/urls";
 import { meta } from "../lib/data";
 import { formatDate } from "../lib/format";
 const year = new Date().getFullYear();
@@ -8,7 +9,7 @@ const year = new Date().getFullYear();
   <div class="container">
     <div class="footer-grid">
       <div>
-        <a class="brand" href="/">
+        <a class="brand" href={withBase("/")}>
           <span class="brand-mark" aria-hidden="true">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7">
               <circle cx="12" cy="12" r="8.5"></circle>
@@ -27,18 +28,19 @@ const year = new Date().getFullYear();
       <div>
         <h2>Explore</h2>
         <ul>
-          <li><a href="/countries/">Countries</a></li>
-          <li><a href="/indicators/">Indicators</a></li>
-          <li><a href="/compare/">Compare</a></li>
-          <li><a href="/search/">Search</a></li>
+          <li><a href={withBase("/countries/")}>Countries</a></li>
+          <li><a href={withBase("/indicators/")}>Indicators</a></li>
+          <li><a href={withBase("/compare/")}>Compare</a></li>
+          <li><a href={withBase("/search/")}>Search</a></li>
+          <li><a href={withBase("/preview.html")}>Interactive tour</a></li>
         </ul>
       </div>
       <div>
         <h2>Project</h2>
         <ul>
-          <li><a href="/sources/">Sources &amp; methods</a></li>
-          <li><a href="/downloads/">Download data</a></li>
-          <li><a href="/sources/#license">License</a></li>
+          <li><a href={withBase("/sources/")}>Sources &amp; methods</a></li>
+          <li><a href={withBase("/downloads/")}>Download data</a></li>
+          <li><a href={withBase("/sources/#license")}>License</a></li>
           {site.githubUrl && <li><a href={site.githubUrl}>Source code</a></li>}
         </ul>
       </div>

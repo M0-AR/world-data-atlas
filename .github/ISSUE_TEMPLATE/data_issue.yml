@@ -1,0 +1,48 @@
+name: Data issue
+description: Report a wrong value, unit, year, label, source or coverage problem.
+labels: [data]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Data corrections are welcome. Please include the indicator, economy, year and the source that supports the correction.
+  - type: input
+    id: indicator
+    attributes:
+      label: Indicator
+      placeholder: Life expectancy at birth (SP.DYN.LE00.IN)
+    validations:
+      required: true
+  - type: input
+    id: economy
+    attributes:
+      label: Economy or country
+      placeholder: United States
+    validations:
+      required: true
+  - type: input
+    id: year
+    attributes:
+      label: Year
+      placeholder: "2023"
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: What is wrong?
+      description: Explain the current value and what it should be, including unit and year.
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Supporting source
+      description: Link to the World Bank WDI page, bulk file or official methodology note.
+    validations:
+      required: true
+  - type: textarea
+    id: notes
+    attributes:
+      label: Additional context
+      description: Method changes, revisions, missing values or related indicators.

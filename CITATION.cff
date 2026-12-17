@@ -1,0 +1,34 @@
+cff-version: 1.2.0
+message: "If you use World Data Atlas in teaching, research or reporting, please cite it as below."
+title: "World Data Atlas"
+type: software
+version: 0.1.0
+date-released: 2026-12-17
+license: MIT
+repository-code: "https://github.com/M0-AR/world-data-atlas"
+url: "https://m0-ar.github.io/world-data-atlas/"
+abstract: >-
+  A local-first static atlas of 217 economies and 50 World Bank World
+  Development Indicators, with 109,615 yearly observations, sourced country
+  and indicator pages, a 3D explorer, an interactive tour, a data-literacy
+  mission and a 12-question Academy. Site code is MIT licensed; World Bank
+  data is generally CC BY 4.0 subject to the World Bank terms of use.
+keywords:
+  - open data
+  - world development indicators
+  - world bank
+  - data literacy
+  - static site
+  - astro
+authors:
+  - name: "World Data Atlas contributors"
+references:
+  - type: dataset
+    title: "World Development Indicators"
+    authors:
+      - name: "World Bank"
+    publisher:
+      name: "World Bank"
+    url: "https://data.worldbank.org/"
+    license: "CC BY 4.0"
+    notes: "Bulk WDI downloads archived on 2026-12-16; see the Sources page in the app for per-series terms and exceptions."

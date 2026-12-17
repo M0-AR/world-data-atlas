@@ -4,6 +4,7 @@ import Breadcrumbs from "../components/Breadcrumbs.astro";
 import { site } from "../lib/site";
 import { indicators, meta } from "../lib/data";
 import { formatDate, formatNumber } from "../lib/format";
+import { withBase } from "../lib/urls";
 
 const sortedIndicators = [...indicators].sort((a, b) => a.category.localeCompare(b.category) || a.name.localeCompare(b.name));
 const description = "Download World Data Atlas data as JSON or CSV: latest country values, per-indicator series, the full dataset and a Frictionless data package.";
@@ -40,31 +41,31 @@ const schema = {
           <h2 style="font-size: 1.25rem;">Complete dataset (JSON)</h2>
           <p class="small muted">Metadata, countries, indicators and every yearly observation from {meta.yearStart} onward.</p>
           <p class="tiny">{formatNumber(meta.observationCount)} observations · {meta.indicatorCount} indicators · {meta.countryCount} countries</p>
-          <a class="button button-small" href="/data/world-data-atlas.json" download>Download world-data-atlas.json</a>
+          <a class="button button-small" href={withBase("/data/world-data-atlas.json")} download>Download world-data-atlas.json</a>
         </div>
         <div class="card">
           <h2 style="font-size: 1.25rem;">Latest values (CSV)</h2>
           <p class="small muted">One row per indicator and country with a latest value. Includes year, region, income group and unit.</p>
           <p class="tiny">Long format · UTF-8 · ready for spreadsheets and SQL</p>
-          <a class="button button-small" href="/data/latest.csv" download>Download latest.csv</a>
+          <a class="button button-small" href={withBase("/data/latest.csv")} download>Download latest.csv</a>
         </div>
         <div class="card">
           <h2 style="font-size: 1.25rem;">Comparison payload (JSON)</h2>
           <p class="small muted">The compact object used by the comparison tool: countries, indicators and latest values only.</p>
           <p class="tiny">Smaller than the complete dataset · easy to load in a script</p>
-          <a class="button button-secondary button-small" href="/data/compare.json" download>Download compare.json</a>
+          <a class="button button-secondary button-small" href={withBase("/data/compare.json")} download>Download compare.json</a>
         </div>
         <div class="card">
           <h2 style="font-size: 1.25rem;">Data package (JSON)</h2>
           <p class="small muted">A Frictionless-style package descriptor with resource paths, license, source and field metadata.</p>
           <p class="tiny">For reproducible pipelines · {meta.license}</p>
-          <a class="button button-secondary button-small" href="/datapackage.json" download>Download datapackage.json</a>
+          <a class="button button-secondary button-small" href={withBase("/datapackage.json")} download>Download datapackage.json</a>
         </div>
       </div>
 
       <div class="note" style="margin-top: 1.5rem;">
         <p class="small" style="margin-bottom: 0.4rem;"><strong>Attribution.</strong> Cite World Data Atlas and the World Bank World Development Indicators, and keep the CC BY 4.0 notice. Example: “World Data Atlas (2026). Data from World Bank WDI, accessed {formatDate(meta.sourceUpdated)}. CC BY 4.0.”</p>
-        <p class="tiny" style="margin: 0;">Missing values are omitted from CSV files and stored as null in JSON. Values are not imputed. See <a href="/sources/#license">sources and license</a> for details.</p>
+        <p class="tiny" style="margin: 0;">Missing values are omitted from CSV files and stored as null in JSON. Values are not imputed. See <a href={withBase("/sources/#license")}>sources and license</a> for details.</p>
       </div>
 
       <h2 style="margin-top: 2.5rem;">Per-indicator CSV</h2>
@@ -84,11 +85,11 @@ const schema = {
           <tbody>
             {sortedIndicators.map(indicator => (
               <tr>
-                <td><a href={`/indicators/${indicator.slug}/`}>{indicator.name}</a></td>
+                <td><a href={withBase(`/indicators/${indicator.slug}/`)}>{indicator.name}</a></td>
                 <td class="small muted">{indicator.category}</td>
                 <td class="small muted">{indicator.unit}</td>
                 <td class="num">{indicator.coveragePct}%</td>
-                <td><a href={`/data/indicators/${indicator.slug}.csv`} download>CSV</a></td>
+                <td><a href={withBase(`/data/indicators/${indicator.slug}.csv`)} download>CSV</a></td>
               </tr>
             ))}
           </tbody>

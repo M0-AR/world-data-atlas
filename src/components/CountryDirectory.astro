@@ -2,6 +2,7 @@
 import type { Country } from "../lib/data";
 import { getLatest } from "../lib/data";
 import { formatNumber } from "../lib/format";
+import { withBase } from "../lib/urls";
 
 interface Props { countries: Country[] }
 const { countries } = Astro.props;
@@ -42,7 +43,7 @@ const rows = [...countries].sort((a, b) => a.name.localeCompare(b.name));
         data-region={country.region}
         data-population={point?.[1] ?? 0}
       >
-        <a href={`/countries/${country.slug}/`}>
+        <a href={withBase(`/countries/${country.slug}/`)}>
           <span>
             <span class="name">{country.name}</span>
             <span class="region">{country.region} · {country.income}</span>

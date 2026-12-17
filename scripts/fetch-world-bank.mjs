@@ -265,7 +265,7 @@ const datapackage = {
   resources: [
     {
       name: "world-data-atlas",
-      path: "/data/world-data-atlas.json",
+      path: "data/world-data-atlas.json",
       profile: "data-resource",
       format: "json",
       mediatype: "application/json",
@@ -273,7 +273,7 @@ const datapackage = {
     },
     {
       name: "latest-values",
-      path: "/data/latest.csv",
+      path: "data/latest.csv",
       profile: "tabular-data-resource",
       format: "csv",
       mediatype: "text/csv",
@@ -281,7 +281,7 @@ const datapackage = {
     },
     {
       name: "compare-data",
-      path: "/data/compare.json",
+      path: "data/compare.json",
       profile: "data-resource",
       format: "json",
       mediatype: "application/json",
@@ -289,7 +289,7 @@ const datapackage = {
     },
     ...indicators.map(indicator => ({
       name: `indicator-${indicator.slug}`,
-      path: `/data/indicators/${indicator.slug}.csv`,
+      path: `data/indicators/${indicator.slug}.csv`,
       profile: "tabular-data-resource",
       format: "csv",
       mediatype: "text/csv",

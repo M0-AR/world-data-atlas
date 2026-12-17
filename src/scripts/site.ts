@@ -1,3 +1,5 @@
+import { withBase } from "../lib/urls";
+
 type SearchEntry = {
   title: string;
   subtitle: string;
@@ -10,7 +12,7 @@ let searchIndexPromise: Promise<SearchEntry[]> | null = null;
 
 function loadSearchIndex() {
   if (!searchIndexPromise) {
-    searchIndexPromise = fetch("/search-index.json")
+    searchIndexPromise = fetch(withBase("/search-index.json"))
       .then(response => {
         if (!response.ok) throw new Error(`Search index returned ${response.status}`);
         return response.json() as Promise<SearchEntry[]>;

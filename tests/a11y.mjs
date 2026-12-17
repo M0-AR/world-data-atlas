@@ -18,6 +18,7 @@ const pages = [
   { label: "Search", path: "/search/?q=population", waitFor: ".search-results li" },
   { label: "Sources", path: "/sources/" },
   { label: "Downloads", path: "/downloads/" },
+  { label: "Preview tour", path: "/preview.html" },
   { label: "Not found", path: "/404/" }
 ];
 

@@ -1,0 +1,39 @@
+name: Feature request
+description: Suggest a new page, workflow, chart or accessibility improvement.
+labels: [enhancement]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem or need
+      description: What are you trying to do that the atlas does not support yet?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed change
+      description: Describe the smallest useful change and who it helps.
+    validations:
+      required: true
+  - type: dropdown
+    id: audience
+    attributes:
+      label: Main audience
+      options:
+        - Business leaders
+        - Researchers and analysts
+        - Educators and students
+        - Journalists and policy teams
+        - Contributors and maintainers
+        - Other
+    validations:
+      required: true
+  - type: checkboxes
+    id: constraints
+    attributes:
+      label: Project constraints
+      options:
+        - label: This does not require third-party scripts, trackers or analytics.
+        - label: This can work as a static page with no server.
+        - label: This respects reduced motion and WCAG 2.2 AA expectations.

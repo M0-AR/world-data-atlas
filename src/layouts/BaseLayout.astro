@@ -3,6 +3,7 @@ import "../styles/global.css";
 import Header from "../components/Header.astro";
 import Footer from "../components/Footer.astro";
 import { site } from "../lib/site";
+import { withBase } from "../lib/urls";
 
 interface Props {
   title: string;
@@ -14,8 +15,13 @@ interface Props {
 
 const { title, description = site.description, image = "/og-default.png", noindex = false, schema } = Astro.props;
 const pageTitle = title === site.name ? title : `${title} — ${site.name}`;
-const canonical = new URL(Astro.url.pathname, Astro.site ?? Astro.url.origin).href;
-const imageUrl = new URL(image, Astro.site ?? Astro.url.origin).href;
+const origin = Astro.site ? new URL(Astro.site).origin : Astro.url.origin;
+const base = import.meta.env.BASE_URL || "/";
+const canonicalPath = Astro.url.pathname.startsWith(base)
+  ? Astro.url.pathname
+  : `${base.replace(/\/$/, "")}${Astro.url.pathname}`;
+const canonical = new URL(canonicalPath, origin).href;
+const imageUrl = new URL(withBase(image), origin).href;
 const schemaJson = schema ? JSON.stringify(Array.isArray(schema) ? schema : [schema]) : null;
 ---
 <!doctype html>
@@ -39,7 +45,7 @@ const schemaJson = schema ? JSON.stringify(Array.isArray(schema) ? schema : [sch
     <meta name="twitter:title" content={pageTitle} />
     <meta name="twitter:description" content={description} />
     <meta name="twitter:image" content={imageUrl} />
-    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="icon" href={withBase("/favicon.svg")} type="image/svg+xml" />
     {schemaJson && <script type="application/ld+json" set:html={schemaJson} />}
   </head>
   <body>

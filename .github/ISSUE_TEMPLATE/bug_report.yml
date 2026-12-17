@@ -1,0 +1,49 @@
+name: Bug report
+description: Report a broken page, accessibility problem or incorrect behavior.
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting a problem. Please do not include secrets or private data.
+  - type: input
+    id: url
+    attributes:
+      label: Page or URL
+      description: Which page or file is affected?
+      placeholder: /countries/united-states/ or /preview.html
+    validations:
+      required: true
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened?
+      description: Describe what you saw and what you expected instead.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: Include browser, device, keyboard or screen-reader details if relevant.
+      placeholder: |
+        1. Open ...
+        2. Select ...
+        3. See ...
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      options:
+        - Site page
+        - Interactive tour (preview.html)
+        - 3D explorer or mission
+        - Academy quiz
+        - Data or download
+        - Accessibility
+        - Build or deployment
+        - Other
+    validations:
+      required: true

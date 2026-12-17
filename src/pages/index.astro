@@ -1,10 +1,12 @@
 ---
 import BaseLayout from "../layouts/BaseLayout.astro";
 import WorldClock from "../components/WorldClock.astro";
+import Globe3D from "../components/Globe3D.astro";
 import StatCard from "../components/StatCard.astro";
 import { site } from "../lib/site";
 import { categories, countries, getIndicatorByCode, getLatest, getLatestValueCount, getRegionStats, getWorldStats, meta } from "../lib/data";
 import { formatDate, formatNumber, formatValue } from "../lib/format";
+import { withBase } from "../lib/urls";
 
 const world = getWorldStats();
 const population = getIndicatorByCode("SP.POP.TOTL")!;
@@ -59,8 +61,9 @@ const schema = {
           education, environment and connectivity — with every figure tied to its year and definition.
         </p>
         <div class="hero-actions">
-          <a class="button" href="/countries/">Explore countries</a>
-          <a class="button button-secondary" href="/compare/">Compare two countries</a>
+          <a class="button" href={withBase("/countries/")}>Explore countries</a>
+          <a class="button button-secondary" href={withBase("/preview.html")}>Open the interactive tour</a>
+          <a class="button button-secondary" href={withBase("/compare/")}>Compare two countries</a>
         </div>
         <p class="hero-note tiny">
           Built from the World Bank's World Development Indicators. No trackers, no paywall, no invented live numbers.
@@ -100,8 +103,38 @@ const schema = {
       </div>
       <p class="tiny" style="margin-top: 0.8rem;">
         Aggregates are calculated from the latest available country values. They are not official World Bank aggregates,
-        and country years can differ. <a href="/sources/#methodology">Read the method</a>.
+        and country years can differ. <a href={withBase("/sources/#methodology")}>Read the method</a>.
       </p>
+    </div>
+  </section>
+
+  <section class="section section-rule globe-section">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">3D explorer</p>
+          <h2 id="globe-heading">Six signals. One planet. Every value sourced.</h2>
+        </div>
+        <a class="button button-secondary button-small" href={withBase("/preview.html")}>Open the interactive tour</a>
+      </div>
+      <div class="globe-layout">
+        <div class="globe-copy">
+          <p class="lede">
+            The world is not a spreadsheet. Orbit a live 3D globe built from real World Bank indicators,
+            choose a beacon, and see the value, its year and its definition — without a single invented live number.
+          </p>
+          <ul class="globe-points">
+            <li><strong>Real values, real years.</strong> Each beacon is a sourced WDI indicator with its unit, aggregate method and latest year.</li>
+            <li><strong>Learn by building.</strong> In the full tour, a data-literacy mission turns correct answers into glowing neural links around the planet.</li>
+            <li><strong>Useful without 3D.</strong> Keyboard orbit controls, reduced-motion support and a text indicator list keep everything accessible.</li>
+          </ul>
+          <div class="hero-actions">
+            <a class="button button-small" href={withBase("/preview.html#mission")}>Play the 3D mission</a>
+            <a class="button button-secondary button-small" href={withBase("/preview.html#academy")}>Start the academy</a>
+          </div>
+        </div>
+        <Globe3D />
+      </div>
     </div>
   </section>
 
@@ -112,11 +145,11 @@ const schema = {
           <p class="eyebrow">Country profiles</p>
           <h2>Start with a place.</h2>
         </div>
-        <a class="button button-secondary button-small" href="/countries/">All {meta.countryCount} countries</a>
+        <a class="button button-secondary button-small" href={withBase("/countries/")}>All {meta.countryCount} countries</a>
       </div>
       <div class="grid-3">
         {spotlight.map(({ country, population: pop, life, gdpPerCapita: income }) => (
-          <a class="card card-link" href={`/countries/${country.slug}/`}>
+          <a class="card card-link" href={withBase(`/countries/${country.slug}/`)}>
             <span class="badge badge-outline">{country.region}</span>
             <h3 style="margin-top: 0.7rem;">{country.name}</h3>
             <p class="tiny" style="margin-bottom: 0.7rem;">{country.income}</p>
@@ -145,11 +178,11 @@ const schema = {
           <p class="eyebrow">Themes</p>
           <h2>Follow a question across countries.</h2>
         </div>
-        <a class="button button-secondary button-small" href="/indicators/">All indicators</a>
+        <a class="button button-secondary button-small" href={withBase("/indicators/")}>All indicators</a>
       </div>
       <div class="grid-3">
         {categories.map(category => (
-          <a class="card card-link" href={`/indicators/?category=${category.slug}`}>
+          <a class="card card-link" href={withBase(`/indicators/?category=${category.slug}`)}>
             <span class="badge badge-accent">{category.count} indicators</span>
             <h3 style="margin-top: 0.7rem;">{category.name}</h3>
             <p class="small muted" style="margin: 0;">{categoryBlurbs[category.slug]}</p>
@@ -231,7 +264,7 @@ const schema = {
         <p class="small" style="margin-bottom: 1rem;">
           Pick any two countries to see their latest values side by side, with years, gaps and differences kept visible.
         </p>
-        <a class="button" href="/compare/">Open the comparison tool</a>
+        <a class="button" href={withBase("/compare/")}>Open the comparison tool</a>
       </div>
     </div>
   </section>

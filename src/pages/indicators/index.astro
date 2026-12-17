@@ -4,6 +4,7 @@ import Breadcrumbs from "../../components/Breadcrumbs.astro";
 import IndicatorDirectory from "../../components/IndicatorDirectory.astro";
 import { site } from "../../lib/site";
 import { categories, indicators, meta } from "../../lib/data";
+import { withBase } from "../../lib/urls";
 
 const schema = {
   "@context": "https://schema.org",
@@ -26,7 +27,7 @@ const schema = {
       </p>
       <div style="display: flex; flex-wrap: wrap; gap: 0.4rem; margin-top: 1rem;">
         {categories.map(category => (
-          <a class="badge badge-outline" href={`/indicators/?category=${category.slug}`}>{category.name} · {category.count}</a>
+          <a class="badge badge-outline" href={withBase(`/indicators/?category=${category.slug}`)}>{category.name} · {category.count}</a>
         ))}
       </div>
     </div>

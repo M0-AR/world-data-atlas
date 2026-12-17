@@ -3,7 +3,7 @@
   "title": "World Data Atlas",
   "description": "Country-level development indicators from the World Bank World Development Indicators, prepared for a static public data atlas.",
   "version": "0.1.0",
-  "created": "2026-12-17T11:17:49.740Z",
+  "created": "2026-12-17T12:11:04.173Z",
   "sources": [
     {
       "title": "World Bank, World Development Indicators",
@@ -21,7 +21,7 @@
   "resources": [
     {
       "name": "world-data-atlas",
-      "path": "/data/world-data-atlas.json",
+      "path": "data/world-data-atlas.json",
       "profile": "data-resource",
       "format": "json",
       "mediatype": "application/json",
@@ -29,7 +29,7 @@
     },
     {
       "name": "latest-values",
-      "path": "/data/latest.csv",
+      "path": "data/latest.csv",
       "profile": "tabular-data-resource",
       "format": "csv",
       "mediatype": "text/csv",
@@ -37,7 +37,7 @@
     },
     {
       "name": "compare-data",
-      "path": "/data/compare.json",
+      "path": "data/compare.json",
       "profile": "data-resource",
       "format": "json",
       "mediatype": "application/json",
@@ -45,7 +45,7 @@
     },
     {
       "name": "indicator-population",
-      "path": "/data/indicators/population.csv",
+      "path": "data/indicators/population.csv",
       "profile": "tabular-data-resource",
       "format": "csv",
       "mediatype": "text/csv",
@@ -53,7 +53,7 @@
     },
     {
       "name": "indicator-population-growth",
-      "path": "/data/indicators/population-growth.csv",
+      "path": "data/indicators/population-growth.csv",
       "profile": "tabular-data-resource",
       "format": "csv",
       "mediatype": "text/csv",
@@ -61,7 +61,7 @@
     },
     {
       "name": "indicator-population-ages-0-14",
-      "path": "/data/indicators/population-ages-0-14.csv",
+      "path": "data/indicators/population-ages-0-14.csv",
       "profile": "tabular-data-resource",
       "format": "csv",
       "mediatype": "text/csv",
@@ -69,7 +69,7 @@
     },
     {
       "name": "indicator-population-ages-15-64",
-      "path": "/data/indicators/population-ages-15-64.csv",
+      "path": "data/indicators/population-ages-15-64.csv",
       "profile": "tabular-data-resource",
       "format": "csv",
       "mediatype": "text/csv",
@@ -77,7 +77,7 @@
     },
     {
       "name": "indicator-population-ages-65-plus",
-      "path": "/data/indicators/population-ages-65-plus.csv",
+      "path": "data/indicators/population-ages-65-plus.csv",
       "profile": "tabular-data-resource",
       "format": "csv",
       "mediatype": "text/csv",
@@ -85,7 +85,7 @@
     },
     {
       "name": "indicator-urban-population",
-      "path": "/data/indicators/urban-population.csv",
+      "path": "data/indicators/urban-population.csv",
       "profile": "tabular-data-resource",
       "format": "csv",
       "mediatype": "text/csv",
@@ -93,7 +93,7 @@
     },
     {
       "name": "indicator-birth-rate",
-      "path": "/data/indicators/birth-rate.csv",
+      "path": "data/indicators/birth-rate.csv",
       "profile": "tabular-data-resource",
       "format": "csv",
       "mediatype": "text/csv",
@@ -101,7 +101,7 @@
     },
     {
       "name": "indicator-death-rate",
-      "path": "/data/indicators/death-rate.csv",
+      "path": "data/indicators/death-rate.csv",
       "profile": "tabular-data-resource",
       "format": "csv",
       "mediatype": "text/csv",
@@ -109,7 +109,7 @@
     },
     {
       "name": "indicator-fertility-rate",
-      "path": "/data/indicators/fertility-rate.csv",
+      "path": "data/indicators/fertility-rate.csv",
       "profile": "tabular-data-resource",
       "format": "csv",
       "mediatype": "text/csv",
@@ -117,7 +117,7 @@
     },
     {
       "name": "indicator-life-expectancy",
-      "path": "/data/indicators/life-expectancy.csv",
+      "path": "data/indicators/life-expectancy.csv",
       "profile": "tabular-data-resource",
       "format": "csv",
       "mediatype": "text/csv",
@@ -125,7 +125,7 @@
     },
     {
       "name": "indicator-life-expectancy-female",
-      "path": "/data/indicators/life-expectancy-female.csv",
+      "path": "data/indicators/life-expectancy-female.csv",
       "profile": "tabular-data-resource",
       "format": "csv",
       "mediatype": "text/csv",
@@ -133,7 +133,7 @@
     },
     {
       "name": "indicator-life-expectancy-male",
-      "path": "/data/indicators/life-expectancy-male.csv",
+      "path": "data/indicators/life-expectancy-male.csv",
       "profile": "tabular-data-resource",
       "format": "csv",
       "mediatype": "text/csv",
@@ -141,7 +141,7 @@
     },
     {
       "name": "indicator-women-in-parliament",
-      "path": "/data/indicators/women-in-parliament.csv",
+      "path": "data/indicators/women-in-parliament.csv",
       "profile": "tabular-data-resource",
       "format": "csv",
       "mediatype": "text/csv",
@@ -149,7 +149,7 @@
     },
     {
       "name": "indicator-gdp",
-      "path": "/data/indicators/gdp.csv",
+      "path": "data/indicators/gdp.csv",
       "profile": "tabular-data-resource",
       "format": "csv",
       "mediatype": "text/csv",
@@ -157,7 +157,7 @@
     },
     {
       "name": "indicator-gdp-growth",
-      "path": "/data/indicators/gdp-growth.csv",
+      "path": "data/indicators/gdp-growth.csv",
       "profile": "tabular-data-resource",
       "format": "csv",
       "mediatype": "text/csv",
@@ -165,7 +165,7 @@
     },
     {
       "name": "indicator-gdp-per-capita",
-      "path": "/data/indicators/gdp-per-capita.csv",
+      "path": "data/indicators/gdp-per-capita.csv",
       "profile": "tabular-data-resource",
       "format": "csv",
       "mediatype": "text/csv",
@@ -173,7 +173,7 @@
     },
     {
       "name": "indicator-gdp-per-capita-growth",
-      "path": "/data/indicators/gdp-per-capita-growth.csv",
+      "path": "data/indicators/gdp-per-capita-growth.csv",
       "profile": "tabular-data-resource",
       "format": "csv",
       "mediatype": "text/csv",
@@ -181,7 +181,7 @@
     },
     {
       "name": "indicator-gni-per-capita",
-      "path": "/data/indicators/gni-per-capita.csv",
+      "path": "data/indicators/gni-per-capita.csv",
       "profile": "tabular-data-resource",
       "format": "csv",
       "mediatype": "text/csv",
@@ -189,7 +189,7 @@
     },
     {
       "name": "indicator-agriculture-value-added",
-      "path": "/data/indicators/agriculture-value-added.csv",
+      "path": "data/indicators/agriculture-value-added.csv",
       "profile": "tabular-data-resource",
       "format": "csv",
       "mediatype": "text/csv",
@@ -197,7 +197,7 @@
     },
     {
       "name": "indicator-industry-value-added",
-      "path": "/data/indicators/industry-value-added.csv",
+      "path": "data/indicators/industry-value-added.csv",
       "profile": "tabular-data-resource",
       "format": "csv",
       "mediatype": "text/csv",
@@ -205,7 +205,7 @@
     },
     {
       "name": "indicator-services-value-added",
-      "path": "/data/indicators/services-value-added.csv",
+      "path": "data/indicators/services-value-added.csv",
       "profile": "tabular-data-resource",
       "format": "csv",
       "mediatype": "text/csv",
@@ -213,7 +213,7 @@
     },
     {
       "name": "indicator-exports",
-      "path": "/data/indicators/exports.csv",
+      "path": "data/indicators/exports.csv",
       "profile": "tabular-data-resource",
       "format": "csv",
       "mediatype": "text/csv",
@@ -221,7 +221,7 @@
     },
     {
       "name": "indicator-imports",
-      "path": "/data/indicators/imports.csv",
+      "path": "data/indicators/imports.csv",
       "profile": "tabular-data-resource",
       "format": "csv",
       "mediatype": "text/csv",
@@ -229,7 +229,7 @@
     },
     {
       "name": "indicator-trade",
-      "path": "/data/indicators/trade.csv",
+      "path": "data/indicators/trade.csv",
       "profile": "tabular-data-resource",
       "format": "csv",
       "mediatype": "text/csv",
@@ -237,7 +237,7 @@
     },
     {
       "name": "indicator-inflation",
-      "path": "/data/indicators/inflation.csv",
+      "path": "data/indicators/inflation.csv",
       "profile": "tabular-data-resource",
       "format": "csv",
       "mediatype": "text/csv",
@@ -245,7 +245,7 @@
     },
     {
       "name": "indicator-foreign-direct-investment",
-      "path": "/data/indicators/foreign-direct-investment.csv",
+      "path": "data/indicators/foreign-direct-investment.csv",
       "profile": "tabular-data-resource",
       "format": "csv",
       "mediatype": "text/csv",
@@ -253,7 +253,7 @@
     },
     {
       "name": "indicator-infant-mortality",
-      "path": "/data/indicators/infant-mortality.csv",
+      "path": "data/indicators/infant-mortality.csv",
       "profile": "tabular-data-resource",
       "format": "csv",
       "mediatype": "text/csv",
@@ -261,7 +261,7 @@
     },
     {
       "name": "indicator-under-5-mortality",
-      "path": "/data/indicators/under-5-mortality.csv",
+      "path": "data/indicators/under-5-mortality.csv",
       "profile": "tabular-data-resource",
       "format": "csv",
       "mediatype": "text/csv",
@@ -269,7 +269,7 @@
     },
     {
       "name": "indicator-maternal-mortality",
-      "path": "/data/indicators/maternal-mortality.csv",
+      "path": "data/indicators/maternal-mortality.csv",
       "profile": "tabular-data-resource",
       "format": "csv",
       "mediatype": "text/csv",
@@ -277,7 +277,7 @@
     },
     {
       "name": "indicator-tuberculosis-incidence",
-      "path": "/data/indicators/tuberculosis-incidence.csv",
+      "path": "data/indicators/tuberculosis-incidence.csv",
       "profile": "tabular-data-resource",
       "format": "csv",
       "mediatype": "text/csv",
@@ -285,7 +285,7 @@
     },
     {
       "name": "indicator-physicians",
-      "path": "/data/indicators/physicians.csv",
+      "path": "data/indicators/physicians.csv",
       "profile": "tabular-data-resource",
       "format": "csv",
       "mediatype": "text/csv",
@@ -293,7 +293,7 @@
     },
     {
       "name": "indicator-hospital-beds",
-      "path": "/data/indicators/hospital-beds.csv",
+      "path": "data/indicators/hospital-beds.csv",
       "profile": "tabular-data-resource",
       "format": "csv",
       "mediatype": "text/csv",
@@ -301,7 +301,7 @@
     },
     {
       "name": "indicator-health-expenditure",
-      "path": "/data/indicators/health-expenditure.csv",
+      "path": "data/indicators/health-expenditure.csv",
       "profile": "tabular-data-resource",
       "format": "csv",
       "mediatype": "text/csv",
@@ -309,7 +309,7 @@
     },
     {
       "name": "indicator-measles-immunization",
-      "path": "/data/indicators/measles-immunization.csv",
+      "path": "data/indicators/measles-immunization.csv",
       "profile": "tabular-data-resource",
       "format": "csv",
       "mediatype": "text/csv",
@@ -317,7 +317,7 @@
     },
     {
       "name": "indicator-primary-school-enrollment",
-      "path": "/data/indicators/primary-school-enrollment.csv",
+      "path": "data/indicators/primary-school-enrollment.csv",
       "profile": "tabular-data-resource",
       "format": "csv",
       "mediatype": "text/csv",
@@ -325,7 +325,7 @@
     },
     {
       "name": "indicator-secondary-school-enrollment",
-      "path": "/data/indicators/secondary-school-enrollment.csv",
+      "path": "data/indicators/secondary-school-enrollment.csv",
       "profile": "tabular-data-resource",
       "format": "csv",
       "mediatype": "text/csv",
@@ -333,7 +333,7 @@
     },
     {
       "name": "indicator-tertiary-school-enrollment",
-      "path": "/data/indicators/tertiary-school-enrollment.csv",
+      "path": "data/indicators/tertiary-school-enrollment.csv",
       "profile": "tabular-data-resource",
       "format": "csv",
       "mediatype": "text/csv",
@@ -341,7 +341,7 @@
     },
     {
       "name": "indicator-education-expenditure",
-      "path": "/data/indicators/education-expenditure.csv",
+      "path": "data/indicators/education-expenditure.csv",
       "profile": "tabular-data-resource",
       "format": "csv",
       "mediatype": "text/csv",
@@ -349,7 +349,7 @@
     },
     {
       "name": "indicator-electricity-access",
-      "path": "/data/indicators/electricity-access.csv",
+      "path": "data/indicators/electricity-access.csv",
       "profile": "tabular-data-resource",
       "format": "csv",
       "mediatype": "text/csv",
@@ -357,7 +357,7 @@
     },
     {
       "name": "indicator-population-density",
-      "path": "/data/indicators/population-density.csv",
+      "path": "data/indicators/population-density.csv",
       "profile": "tabular-data-resource",
       "format": "csv",
       "mediatype": "text/csv",
@@ -365,7 +365,7 @@
     },
     {
       "name": "indicator-co2-emissions",
-      "path": "/data/indicators/co2-emissions.csv",
+      "path": "data/indicators/co2-emissions.csv",
       "profile": "tabular-data-resource",
       "format": "csv",
       "mediatype": "text/csv",
@@ -373,7 +373,7 @@
     },
     {
       "name": "indicator-co2-emissions-per-capita",
-      "path": "/data/indicators/co2-emissions-per-capita.csv",
+      "path": "data/indicators/co2-emissions-per-capita.csv",
       "profile": "tabular-data-resource",
       "format": "csv",
       "mediatype": "text/csv",
@@ -381,7 +381,7 @@
     },
     {
       "name": "indicator-forest-area",
-      "path": "/data/indicators/forest-area.csv",
+      "path": "data/indicators/forest-area.csv",
       "profile": "tabular-data-resource",
       "format": "csv",
       "mediatype": "text/csv",
@@ -389,7 +389,7 @@
     },
     {
       "name": "indicator-renewable-energy",
-      "path": "/data/indicators/renewable-energy.csv",
+      "path": "data/indicators/renewable-energy.csv",
       "profile": "tabular-data-resource",
       "format": "csv",
       "mediatype": "text/csv",
@@ -397,7 +397,7 @@
     },
     {
       "name": "indicator-agricultural-land",
-      "path": "/data/indicators/agricultural-land.csv",
+      "path": "data/indicators/agricultural-land.csv",
       "profile": "tabular-data-resource",
       "format": "csv",
       "mediatype": "text/csv",
@@ -405,7 +405,7 @@
     },
     {
       "name": "indicator-arable-land-per-person",
-      "path": "/data/indicators/arable-land-per-person.csv",
+      "path": "data/indicators/arable-land-per-person.csv",
       "profile": "tabular-data-resource",
       "format": "csv",
       "mediatype": "text/csv",
@@ -413,7 +413,7 @@
     },
     {
       "name": "indicator-pm25-air-pollution",
-      "path": "/data/indicators/pm25-air-pollution.csv",
+      "path": "data/indicators/pm25-air-pollution.csv",
       "profile": "tabular-data-resource",
       "format": "csv",
       "mediatype": "text/csv",
@@ -421,7 +421,7 @@
     },
     {
       "name": "indicator-internet-users",
-      "path": "/data/indicators/internet-users.csv",
+      "path": "data/indicators/internet-users.csv",
       "profile": "tabular-data-resource",
       "format": "csv",
       "mediatype": "text/csv",
@@ -429,7 +429,7 @@
     },
     {
       "name": "indicator-mobile-subscriptions",
-      "path": "/data/indicators/mobile-subscriptions.csv",
+      "path": "data/indicators/mobile-subscriptions.csv",
       "profile": "tabular-data-resource",
       "format": "csv",
       "mediatype": "text/csv",
@@ -437,7 +437,7 @@
     },
     {
       "name": "indicator-fixed-broadband",
-      "path": "/data/indicators/fixed-broadband.csv",
+      "path": "data/indicators/fixed-broadband.csv",
       "profile": "tabular-data-resource",
       "format": "csv",
       "mediatype": "text/csv",

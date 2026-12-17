@@ -1,5 +1,6 @@
 ---
 import type { Country } from "../lib/data";
+import { withBase } from "../lib/urls";
 
 interface Props {
   countries: Country[];
@@ -31,11 +32,12 @@ const { countries, initialA, initialB } = Astro.props;
   <p class="empty-state">Loading comparison…</p>
 </div>
 <noscript>
-  <p class="note">Comparison needs JavaScript. You can still browse individual <a href="/countries/">country profiles</a> and <a href="/indicators/">indicator rankings</a>.</p>
+  <p class="note">Comparison needs JavaScript. You can still browse individual <a href={withBase("/countries/")}>country profiles</a> and <a href={withBase("/indicators/")}>indicator rankings</a>.</p>
 </noscript>
 <script>
   import type { Country, Indicator, Point } from "../lib/data";
   import { formatDifference, formatValue, formatYear } from "../lib/format";
+  import { withBase } from "../lib/urls";
 
   type CompareData = {
     countries: Country[];
@@ -103,7 +105,7 @@ const { countries, initialA, initialB } = Astro.props;
           const row = document.createElement("tr");
           const nameCell = document.createElement("td");
           const link = el("a", indicator.name);
-          link.href = `/indicators/${indicator.slug}/`;
+          link.href = withBase(`/indicators/${indicator.slug}/`);
           const unit = el("div", indicator.unit, "tiny");
           nameCell.append(link, unit);
 
@@ -186,7 +188,7 @@ const { countries, initialA, initialB } = Astro.props;
     });
     downloadButton?.addEventListener("click", downloadCsv);
 
-    fetch("/data/compare.json")
+    fetch(withBase("/data/compare.json"))
       .then(response => {
         if (!response.ok) throw new Error(`HTTP ${response.status}`);
         return response.json() as Promise<CompareData>;

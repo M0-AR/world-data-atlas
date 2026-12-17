@@ -5,13 +5,14 @@
   "type": "module",
   "scripts": {
     "dev": "astro dev",
-    "build": "npm run data:validate && astro check && astro build",
+    "build": "npm run data:validate && astro check && astro build && node scripts/postbuild.mjs",
     "preview": "astro preview",
     "check": "astro check",
     "data:fetch": "node scripts/fetch-world-bank.mjs",
     "data:validate": "node scripts/validate-data.mjs",
     "test:a11y": "node tests/a11y.mjs",
-    "test:interactions": "node tests/interactions.mjs"
+    "test:interactions": "node tests/interactions.mjs",
+    "test:preview": "node tests/preview.mjs"
   },
   "dependencies": {
     "@astrojs/sitemap": "3.7.8",
