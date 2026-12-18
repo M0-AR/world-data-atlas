@@ -317,6 +317,7 @@ WDI bulk ZIPs
   → dist/ static output
        + preview.html and assets/ copied by scripts/postbuild.mjs
        + .nojekyll for GitHub Pages
+       + committed docs/ copy published by GitHub Pages
 ```
 
 - **Pages and components:** `src/pages/` defines every route; `src/components/` holds the header, footer, cards, charts, directory, compare tool, world clock and `Globe3D.astro`.
@@ -336,6 +337,7 @@ WDI bulk ZIPs
 ```text
 .github/        CI and GitHub Pages workflows, issue and PR templates
 assets/         preview HTML assets, synced 3D engine, demo posters, GIFs and MP4s
+docs/           published GitHub Pages build (generated from dist/ with base path)
 preview.html    standalone interactive tour, copied into dist/ by postbuild
 src/
   components/   header, footer, cards, charts, directory, compare, clock, Globe3D
@@ -396,21 +398,22 @@ Run `npm run build` before the browser suites so `dist/` contains the latest pre
 
 ### GitHub Pages (primary)
 
-The repository includes `.github/workflows/pages.yml`. On every push to `main` it builds with:
+This repository publishes the built site from the committed `docs/` directory on `main` (**Settings → Pages → Source: Deploy from a branch → `main`, `/docs`**). To refresh the published copy after a change:
 
-```text
-SITE_URL=https://m0-ar.github.io
-BASE_PATH=/world-data-atlas/
+```sh
+SITE_URL=https://m0-ar.github.io BASE_PATH=/world-data-atlas/ npm run build
+rm -rf docs && cp -a dist docs
+git add docs && git commit -m "Publish built site from docs" && git push
 ```
 
-and publishes `dist/` through GitHub Pages Actions.
+`scripts/postbuild.mjs` writes `.nojekyll` and copies `preview.html` and `assets/` into `dist/`, so the tour, its iframes and demo media work under the subpath.
 
 Live URLs:
 
 - Site: <https://m0-ar.github.io/world-data-atlas/>
 - Interactive tour: <https://m0-ar.github.io/world-data-atlas/preview.html>
 
-One-time repository setup: in **Settings → Pages**, set **Source** to **GitHub Actions** (the workflow runs on the next push to `main` or from **Actions → Deploy to GitHub Pages → Run workflow**). `scripts/postbuild.mjs` writes `.nojekyll` and copies `preview.html` and `assets/` into `dist/`, so the tour, its iframes and demo media work under the subpath.
+`.github/workflows/pages.yml` is also included. Where GitHub Actions is available on the account, switch **Settings → Pages → Source** to **GitHub Actions** to build and deploy `dist/` on each push instead of committing `docs/`; use one publishing path at a time so the branch copy and Actions deployment do not compete.
 
 ### Cloudflare Pages (continued readiness)
 
