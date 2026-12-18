@@ -251,6 +251,8 @@ export function getWorldStats(): WorldStats {
   const growthRate = getIndicatorStats("SP.POP.GROW").aggregate;
   const birthsPerYear = population !== null && birthRate !== null ? (population * birthRate) / 1000 : null;
   const deathsPerYear = population !== null && deathRate !== null ? (population * deathRate) / 1000 : null;
+  const netGrowthRate =
+    population !== null && birthsPerYear !== null && deathsPerYear !== null ? ((birthsPerYear - deathsPerYear) / population) * 100 : null;
 
   return {
     population: population !== null ? ([populationYear ?? 0, population] as Point) : null,
@@ -263,7 +265,7 @@ export function getWorldStats(): WorldStats {
     internetUsersYear,
     birthsPerYear,
     deathsPerYear,
-    annualGrowthRate: growthRate,
+    annualGrowthRate: netGrowthRate ?? growthRate,
     countriesReporting: countries.length
   };
 }

@@ -1,0 +1,258 @@
+---
+import { countries, observations } from "../lib/data";
+import { formatCurrency, formatNumber } from "../lib/format";
+import { withBase } from "../lib/urls";
+
+const GDP_PER_CAPITA = "NY.GDP.PCAP.CD";
+const LIFE_EXPECTANCY = "SP.DYN.LE00.IN";
+const FERTILITY = "SP.DYN.TFRT.IN";
+const POPULATION = "SP.POP.TOTL";
+const years = Array.from({ length: 11 }, (_, index) => 2014 + index);
+
+type BubbleRow = {
+  code: string;
+  name: string;
+  slug: string;
+  region: string;
+  year: number;
+  x: number;
+  life: number;
+  fertility: number;
+  population: number;
+};
+
+const rows: BubbleRow[] = [];
+for (const country of countries) {
+  const gdp = new Map(observations[GDP_PER_CAPITA]?.[country.code] ?? []);
+  const life = new Map(observations[LIFE_EXPECTANCY]?.[country.code] ?? []);
+  const fertility = new Map(observations[FERTILITY]?.[country.code] ?? []);
+  const population = new Map(observations[POPULATION]?.[country.code] ?? []);
+  for (const year of years) {
+    const x = gdp.get(year);
+    const lifeValue = life.get(year);
+    const fertilityValue = fertility.get(year);
+    const pop = population.get(year);
+    if (
+      typeof x !== "number" || !Number.isFinite(x) || x <= 0 ||
+      typeof lifeValue !== "number" || !Number.isFinite(lifeValue) ||
+      typeof fertilityValue !== "number" || !Number.isFinite(fertilityValue) ||
+      typeof pop !== "number" || !Number.isFinite(pop) || pop <= 0
+    ) continue;
+    rows.push({
+      code: country.code,
+      name: country.name,
+      slug: country.slug,
+      region: country.region,
+      year,
+      x,
+      life: lifeValue,
+      fertility: fertilityValue,
+      population: pop
+    });
+  }
+}
+
+const REGION_COLORS: Record<string, string> = {
+  "East Asia & Pacific": "#0f766e",
+  "Europe & Central Asia": "#2563eb",
+  "Latin America & Caribbean": "#d97706",
+  "Middle East & North Africa": "#dc2626",
+  "North America": "#7c3aed",
+  "South Asia": "#db2777",
+  "Sub-Saharan Africa": "#65a30d"
+};
+const regionNames = Object.keys(REGION_COLORS).filter(region => rows.some(row => row.region === region));
+
+const WIDTH = 760;
+const HEIGHT = 480;
+const MARGIN = { top: 22, right: 22, bottom: 56, left: 70 };
+const PLOT_WIDTH = WIDTH - MARGIN.left - MARGIN.right;
+const PLOT_HEIGHT = HEIGHT - MARGIN.top - MARGIN.bottom;
+const X_DOMAIN: [number, number] = [200, 300000];
+const Y_DOMAINS = { life: [15, 90] as [number, number], fertility: [0, 7.5] as [number, number] };
+const MAX_POPULATION = rows.reduce((maximum, row) => Math.max(maximum, row.population), 0);
+const X_TICKS = [200, 500, 1000, 2000, 5000, 10000, 20000, 50000, 100000, 200000];
+const Y_TICKS = { life: [20, 40, 60, 80], fertility: [0, 2, 4, 6] };
+
+const xScale = (value: number) => {
+  const minimum = Math.log10(X_DOMAIN[0]);
+  const maximum = Math.log10(X_DOMAIN[1]);
+  return MARGIN.left + ((Math.log10(value) - minimum) / (maximum - minimum)) * PLOT_WIDTH;
+};
+const yScale = (metric: "life" | "fertility", value: number) => {
+  const [minimum, maximum] = Y_DOMAINS[metric];
+  return MARGIN.top + (1 - (value - minimum) / (maximum - minimum)) * PLOT_HEIGHT;
+};
+const radius = (population: number) => Math.max(2, 2 + 30 * Math.sqrt(population / MAX_POPULATION));
+const xLabel = (value: number) => (value >= 1000 ? `$${value / 1000}k` : `$${value}`);
+const buildGrid = (metric: "life" | "fertility") => {
+  const lines: string[] = [];
+  for (const tick of Y_TICKS[metric]) {
+    const y = yScale(metric, tick).toFixed(1);
+    lines.push(
+      `<line class="bubble-grid-line" x1="${MARGIN.left}" x2="${WIDTH - MARGIN.right}" y1="${y}" y2="${y}"></line>`,
+      `<text class="bubble-axis-label" x="${MARGIN.left - 10}" y="${Number(y) + 4}" text-anchor="end">${tick}</text>`
+    );
+  }
+  for (const tick of X_TICKS) {
+    const x = xScale(tick).toFixed(1);
+    lines.push(
+      `<line class="bubble-grid-line" x1="${x}" x2="${x}" y1="${MARGIN.top}" y2="${HEIGHT - MARGIN.bottom}"></line>`,
+      `<text class="bubble-axis-label" x="${x}" y="${HEIGHT - MARGIN.bottom + 20}" text-anchor="middle">${xLabel(tick)}</text>`
+    );
+  }
+  const yTitle = metric === "life" ? "Life expectancy (years)" : "Fertility rate (births per woman)";
+  lines.push(
+    `<text class="bubble-axis-title" x="${MARGIN.left + PLOT_WIDTH / 2}" y="${HEIGHT - 12}" text-anchor="middle">GDP per capita (current US$, log scale)</text>`,
+    `<text class="bubble-axis-title" transform="translate(18 ${MARGIN.top + PLOT_HEIGHT / 2}) rotate(-90)" text-anchor="middle">${yTitle}</text>`
+  );
+  return lines.join("");
+};
+
+const initialYear = 2024;
+const initialRows = rows
+  .filter(row => row.year === initialYear)
+  .sort((a, b) => b.population - a.population);
+const initialPointsMarkup = initialRows
+  .map(row => {
+    const x = xScale(row.x).toFixed(1);
+    const y = yScale("life", row.life).toFixed(1);
+    const r = radius(row.population).toFixed(1);
+    const color = REGION_COLORS[row.region] ?? "#64748b";
+    return `<g class="bubble-point" aria-hidden="true"><circle cx="${x}" cy="${y}" r="${r}" fill="${color}" fill-opacity="0.56" stroke="${color}" stroke-width="1.25"></circle></g>`;
+  })
+  .join("");
+const initialDescription = `Each bubble is a country in ${initialYear}. The horizontal axis shows GDP per capita on a logarithmic scale; the vertical axis shows life expectancy. Bubble area represents population, and color represents region. ${initialRows.length} countries are plotted. Use the data table below for exact values and keyboard-accessible country links.`;
+
+const chartConfig = {
+  base: withBase("/"),
+  years,
+  width: WIDTH,
+  height: HEIGHT,
+  margin: MARGIN,
+  xDomain: X_DOMAIN,
+  yDomains: Y_DOMAINS,
+  xTicks: X_TICKS,
+  yTicks: Y_TICKS,
+  maxPopulation: MAX_POPULATION,
+  colors: REGION_COLORS,
+  rows
+};
+const chartJson = JSON.stringify(chartConfig).replace(/</g, "\\u003c");
+---
+
+<section class="section section-rule bubble-section" id="countries-in-motion" aria-labelledby="motion-heading">
+  <div class="container">
+    <div class="section-head">
+      <div>
+        <p class="eyebrow">Countries in motion</p>
+        <h2 id="motion-heading">A decade of change in one view.</h2>
+      </div>
+      <p class="tiny bubble-intro">
+        Every bubble is a country. Move across the years to watch income, health, family size and population change together.
+      </p>
+    </div>
+
+    <div class="bubble-controls" data-bubble-controls>
+      <fieldset class="bubble-metric">
+        <legend class="tiny">Vertical axis</legend>
+        <div class="bubble-metric-options">
+          <label><input type="radio" name="bubble-metric" value="life" checked /> Life expectancy</label>
+          <label><input type="radio" name="bubble-metric" value="fertility" /> Fertility rate</label>
+        </div>
+      </fieldset>
+      <div class="bubble-year-control">
+        <label class="tiny" for="bubble-year">Year</label>
+        <input id="bubble-year" type="range" min="2014" max="2024" step="1" value="2024" data-bubble-year />
+        <output for="bubble-year" data-bubble-year-output>2024</output>
+      </div>
+      <button type="button" class="button button-secondary button-small" data-bubble-play aria-pressed="false">Play 2014–2024</button>
+    </div>
+
+    <div class="bubble-layout">
+      <div class="bubble-figure-col">
+        <div class="bubble-chart-wrap" role="group" aria-label="Bubble chart: scroll horizontally to view all countries" tabindex="0">
+          <svg
+            class="bubble-svg"
+            viewBox={`0 0 ${WIDTH} ${HEIGHT}`}
+            role="img"
+            aria-labelledby="bubble-title bubble-desc"
+            data-bubble-svg
+          >
+            <title id="bubble-title">Countries by GDP per capita and life expectancy, {initialYear}</title>
+            <desc id="bubble-desc">{initialDescription}</desc>
+            <g data-bubble-grid set:html={buildGrid("life")}></g>
+            <g data-bubble-points aria-hidden="true" set:html={initialPointsMarkup}></g>
+          </svg>
+          <div class="bubble-tooltip" data-bubble-tooltip hidden></div>
+        </div>
+        <div class="bubble-legend" data-bubble-legend role="group" aria-label="Regions">
+          {regionNames.map(region => (
+            <span class="legend-item">
+              <span class="legend-dot" style={`background:${REGION_COLORS[region]}`}></span>{region}
+            </span>
+          ))}
+        </div>
+        <p class="tiny bubble-note">
+          Bubble area is population ({initialRows.length} countries plotted in {initialYear}). GDP per capita is in current US$.
+          The vertical axis switches between life expectancy and fertility. Chart values are rounded visually; the table below has exact numbers.
+        </p>
+      </div>
+
+      <aside class="bubble-aside" aria-label="Chart details">
+        <h3>How to read it</h3>
+        <p class="small">
+          Each country’s position shows its income per person and life expectancy or fertility for the selected year.
+          Bigger bubbles are more populous; color marks region. Move the year slider to compare 2014 with 2024.
+        </p>
+        <dl class="snapshot-list bubble-stats">
+          <div><dt>Year shown</dt><dd data-bubble-year-label>2024</dd></div>
+          <div><dt>Countries plotted</dt><dd data-bubble-count>{initialRows.length}</dd></div>
+          <div><dt>Horizontal</dt><dd>GDP per capita, log scale</dd></div>
+          <div><dt>Vertical</dt><dd data-bubble-metric-label>Life expectancy</dd></div>
+          <div><dt>Bubble size</dt><dd>Population</dd></div>
+          <div><dt>Data</dt><dd>World Bank WDI, 2014–2024</dd></div>
+        </dl>
+        <p class="tiny">
+          Some countries drop out of a year when any of the four series is unavailable. Missing means missing; no values are imputed.
+        </p>
+      </aside>
+    </div>
+
+    <details class="details bubble-table-details">
+      <summary>View data table: countries plotted in 2024</summary>
+      <div class="table-wrap" style="margin-top: 0.6rem;">
+        <table data-bubble-table>
+          <caption data-bubble-caption>Countries plotted in 2024, sorted by population. Links open country profiles.</caption>
+          <thead>
+            <tr>
+              <th scope="col">Country</th>
+              <th scope="col">Region</th>
+              <th scope="col">GDP per capita (US$)</th>
+              <th scope="col">Life expectancy (years)</th>
+              <th scope="col">Fertility (births per woman)</th>
+              <th scope="col">Population</th>
+            </tr>
+          </thead>
+          <tbody data-bubble-tbody>
+            {initialRows.map(row => (
+              <tr>
+                <th scope="row"><a href={withBase(`/countries/${row.slug}/`)}>{row.name}</a></th>
+                <td>{row.region}</td>
+                <td>{formatCurrency(row.x, 0)}</td>
+                <td>{formatNumber(row.life, 1)}</td>
+                <td>{formatNumber(row.fertility, 2)}</td>
+                <td>{formatNumber(row.population, 0, true)}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+    </details>
+
+    <script is:inline id="bubble-data" type="application/json" set:html={chartJson}></script>
+  </div>
+</section>
+<script>
+  import "../scripts/bubble-chart";
+</script>

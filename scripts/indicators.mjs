@@ -77,7 +77,8 @@ export const indicators = [
     categorySlug: "population",
     unit: "per 1,000 people",
     decimals: 1,
-    description: "Annual number of live births per 1,000 people in the population."
+    description: "Annual number of live births per 1,000 people in the population.",
+    aggregation: "weighted"
   },
   {
     code: "SP.DYN.CDRT.IN",
@@ -88,7 +89,8 @@ export const indicators = [
     categorySlug: "population",
     unit: "per 1,000 people",
     decimals: 1,
-    description: "Annual number of deaths per 1,000 people in the population."
+    description: "Annual number of deaths per 1,000 people in the population.",
+    aggregation: "weighted"
   },
   {
     code: "SP.DYN.TFRT.IN",

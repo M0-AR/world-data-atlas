@@ -1,0 +1,264 @@
+---
+import { worldSnapshot } from "../lib/dashboard";
+import { formatCurrency, formatNumber } from "../lib/format";
+import { withBase } from "../lib/urls";
+
+const snapshot = worldSnapshot;
+const SECONDS_PER_YEAR = 365.25 * 24 * 60 * 60;
+
+type LiveCard = {
+  id: string;
+  label: string;
+  kind: "today" | "children" | "older" | "online" | "mobile" | "broadband" | "countdown";
+  format?: "number" | "usd" | "kt";
+  total?: number | null;
+  target?: number;
+  rate?: number | null;
+  note: string;
+};
+
+type LiveGroup = {
+  id: string;
+  title: string;
+  description: string;
+  cards: LiveCard[];
+};
+
+const compactUsd = (value: number | null) => formatCurrency(value, 1, true);
+const oneDecimal = (value: number | null) => formatNumber(value, 1);
+
+const perSecond = (annual: number | null, currency = false) => {
+  if (annual === null) return "rate unavailable";
+  const rate = annual / SECONDS_PER_YEAR;
+  return currency
+    ? `${formatCurrency(rate, rate >= 1000 ? 0 : 2)} per second`
+    : `${formatNumber(rate, rate >= 1 ? 1 : 2)} per second`;
+};
+
+const groups: LiveGroup[] = [
+  {
+    id: "people",
+    title: "People",
+    description: "Arrivals, departures and age groups — estimated from published rates.",
+    cards: [
+      {
+        id: "births-today",
+        label: "Births today",
+        kind: "today",
+        format: "number",
+        total: snapshot.annualBirths,
+        note: `≈ ${perSecond(snapshot.annualBirths)} · ${oneDecimal(snapshot.birthRate.value)} births per 1,000 people (${snapshot.birthRate.year ?? "—"}), population-weighted, applied to the latest population`
+      },
+      {
+        id: "deaths-today",
+        label: "Deaths today",
+        kind: "today",
+        format: "number",
+        total: snapshot.annualDeaths,
+        note: `≈ ${perSecond(snapshot.annualDeaths)} · ${oneDecimal(snapshot.deathRate.value)} deaths per 1,000 people (${snapshot.deathRate.year ?? "—"}), population-weighted, applied to the latest population`
+      },
+      {
+        id: "net-population-today",
+        label: "Net population gain today",
+        kind: "today",
+        format: "number",
+        total: snapshot.netAnnual,
+        note: `≈ ${perSecond(snapshot.netAnnual)} · Births minus deaths as they occur. The latest rate implies ${oneDecimal(snapshot.growthRate)}% annual growth.`
+      },
+      {
+        id: "children-now",
+        label: "Children (0–14) alive now",
+        kind: "children",
+        format: "number",
+        rate: snapshot.childrenShare.value,
+        note: `${oneDecimal(snapshot.childrenShare.value)}% of people are aged 0–14 (${snapshot.childrenShare.year ?? "—"}, population-weighted), applied to the live population estimate`
+      },
+      {
+        id: "older-now",
+        label: "People aged 65+ now",
+        kind: "older",
+        format: "number",
+        rate: snapshot.olderShare.value,
+        note: `${oneDecimal(snapshot.olderShare.value)}% of people are aged 65 or older (${snapshot.olderShare.year ?? "—"}, population-weighted), applied to the live population estimate`
+      },
+      {
+        id: "countdown-8-3-billion",
+        label: "Countdown to 8.3 billion people",
+        kind: "countdown",
+        target: 8_300_000_000,
+        note: "Time left at the current net gain of births minus deaths. This is a linear estimate, not a forecast."
+      }
+    ]
+  },
+  {
+    id: "economy",
+    title: "Economy & trade",
+    description: "Output and spending spread evenly across the year at the latest annual pace.",
+    cards: [
+      {
+        id: "gdp-today",
+        label: "GDP produced today",
+        kind: "today",
+        format: "usd",
+        total: snapshot.gdp.value,
+        note: `≈ ${perSecond(snapshot.gdp.value, true)} · World GDP ${compactUsd(snapshot.gdp.value)} (${snapshot.gdp.year ?? "—"}) spread across the year`
+      },
+      {
+        id: "exports-today",
+        label: "Exports today",
+        kind: "today",
+        format: "usd",
+        total: snapshot.exports.total,
+        note: `≈ ${perSecond(snapshot.exports.total, true)} · ${compactUsd(snapshot.exports.total)} exports of goods and services · GDP × share for ${snapshot.exports.count} countries with a matching year (median ${snapshot.exports.year ?? "—"})`
+      },
+      {
+        id: "imports-today",
+        label: "Imports today",
+        kind: "today",
+        format: "usd",
+        total: snapshot.imports.total,
+        note: `≈ ${perSecond(snapshot.imports.total, true)} · ${compactUsd(snapshot.imports.total)} imports of goods and services · GDP × share for ${snapshot.imports.count} countries with a matching year (median ${snapshot.imports.year ?? "—"})`
+      },
+      {
+        id: "health-spending-today",
+        label: "Health spending today",
+        kind: "today",
+        format: "usd",
+        total: snapshot.healthSpending.total,
+        note: `≈ ${perSecond(snapshot.healthSpending.total, true)} · ${compactUsd(snapshot.healthSpending.total)} current health expenditure · GDP × share for ${snapshot.healthSpending.count} countries with a matching year (median ${snapshot.healthSpending.year ?? "—"})`
+      },
+      {
+        id: "education-spending-today",
+        label: "Education spending today",
+        kind: "today",
+        format: "usd",
+        total: snapshot.educationSpending.total,
+        note: `≈ ${perSecond(snapshot.educationSpending.total, true)} · ${compactUsd(snapshot.educationSpending.total)} government education expenditure · GDP × share for ${snapshot.educationSpending.count} countries with a matching year (median ${snapshot.educationSpending.year ?? "—"})`
+      },
+      {
+        id: "fdi-today",
+        label: "Foreign direct investment today",
+        kind: "today",
+        format: "usd",
+        total: snapshot.fdi.value,
+        note: `≈ ${perSecond(snapshot.fdi.value, true)} · ${compactUsd(snapshot.fdi.value)} net inflows (${snapshot.fdi.year ?? "—"}, ${snapshot.fdi.count} countries). Net flows can be negative for a country.`
+      },
+      {
+        id: "agriculture-today",
+        label: "Agriculture output today",
+        kind: "today",
+        format: "usd",
+        total: snapshot.agriculture.total,
+        note: `≈ ${perSecond(snapshot.agriculture.total, true)} · ${compactUsd(snapshot.agriculture.total)} value added · GDP × share for ${snapshot.agriculture.count} countries with a matching year (median ${snapshot.agriculture.year ?? "—"})`
+      },
+      {
+        id: "industry-today",
+        label: "Industry output today",
+        kind: "today",
+        format: "usd",
+        total: snapshot.industry.total,
+        note: `≈ ${perSecond(snapshot.industry.total, true)} · ${compactUsd(snapshot.industry.total)} value added · GDP × share for ${snapshot.industry.count} countries with a matching year (median ${snapshot.industry.year ?? "—"})`
+      },
+      {
+        id: "services-today",
+        label: "Services output today",
+        kind: "today",
+        format: "usd",
+        total: snapshot.services.total,
+        note: `≈ ${perSecond(snapshot.services.total, true)} · ${compactUsd(snapshot.services.total)} value added · GDP × share for ${snapshot.services.count} countries with a matching year (median ${snapshot.services.year ?? "—"})`
+      }
+    ]
+  },
+  {
+    id: "connectivity",
+    title: "Connectivity",
+    description: "Who is online and how many connections are in use — scaled to the live population estimate.",
+    cards: [
+      {
+        id: "people-online-now",
+        label: "People online right now",
+        kind: "online",
+        format: "number",
+        rate: snapshot.internetShare.value,
+        note: `${oneDecimal(snapshot.internetShare.value)}% of people use the internet (${snapshot.internetShare.year ?? "—"}, population-weighted), applied to the live population estimate`
+      },
+      {
+        id: "mobile-connections-now",
+        label: "Mobile connections in use",
+        kind: "mobile",
+        format: "number",
+        rate: snapshot.mobilePer100.value,
+        note: `${oneDecimal(snapshot.mobilePer100.value)} mobile subscriptions per 100 people (${snapshot.mobilePer100.year ?? "—"}, population-weighted), applied to the live population estimate. Subscriptions can exceed people.`
+      },
+      {
+        id: "broadband-connections-now",
+        label: "Fixed broadband subscriptions",
+        kind: "broadband",
+        format: "number",
+        rate: snapshot.broadbandPer100.value,
+        note: `${oneDecimal(snapshot.broadbandPer100.value)} fixed broadband subscriptions per 100 people (${snapshot.broadbandPer100.year ?? "—"}, population-weighted), applied to the live population estimate`
+      }
+    ]
+  }
+];
+---
+
+<section class="section section-rule live-section" id="live" aria-labelledby="live-heading">
+  <div class="container">
+    <div class="section-head live-head">
+      <div>
+        <p class="eyebrow">The world today</p>
+        <h2 id="live-heading">Live counters, from published totals.</h2>
+      </div>
+      <div class="live-controls">
+        <span class="badge badge-outline">Estimates · not a live register</span>
+        <button type="button" class="button button-secondary button-small" data-live-toggle aria-pressed="false">Pause live counters</button>
+      </div>
+    </div>
+    <p class="lede live-lede">
+      Every counter below ticks once a second. Each one spreads the latest published annual total from the World Bank snapshot
+      evenly across the year; counts labelled “today” run from your local midnight. They are estimates from official figures,
+      not a live register of events.
+    </p>
+    <div
+      data-live-root
+      data-live-population={snapshot.population.value ?? undefined}
+      data-live-growth={snapshot.growthRate ?? undefined}
+      data-live-net={snapshot.netAnnual ?? undefined}
+    >
+      {groups.map(group => (
+        <div class="live-group" role="group" aria-labelledby={`live-${group.id}`}>
+          <div class="live-group-head">
+            <h3 id={`live-${group.id}`}>{group.title}</h3>
+            <p class="tiny">{group.description}</p>
+          </div>
+          <div class="live-grid">
+            {group.cards.map(card => (
+              <article class="live-card">
+                <p class="live-label">{card.label}</p>
+                <p
+                  class="live-value"
+                  data-live-counter
+                  data-live-kind={card.kind}
+                  data-live-format={card.format ?? "number"}
+                  data-live-total={card.total !== undefined && card.total !== null ? card.total : undefined}
+                  data-live-target={card.target}
+                  data-live-rate={card.rate !== undefined && card.rate !== null ? card.rate : undefined}
+                >—</p>
+                <p class="live-note tiny">{card.note}</p>
+              </article>
+            ))}
+          </div>
+        </div>
+      ))}
+    </div>
+    <p class="tiny live-footnote">
+      Method: annual totals are divided by the length of a year (365.25 days) and multiplied by the time elapsed.
+      Population-weighted rates come from the same snapshot. See the <a href={withBase("/sources/#methodology")}>methodology</a> and individual indicator pages for definitions and country coverage.
+      {snapshot.co2.value !== null ? ` CO₂ totals are omitted here because the archived series is not current; see the indicator board below.` : ""}
+    </p>
+  </div>
+</section>
+<script>
+  import "../scripts/live-counters";
+</script>

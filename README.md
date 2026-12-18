@@ -19,7 +19,7 @@ World Data Atlas makes official development data usable in a meeting, a classroo
 | Coverage | 217 economies, 50 indicators, yearly series from 2014 onward plus the latest available value per country and indicator |
 | Data snapshot | World Bank WDI bulk downloads dated 2026-12-16, generated 2026-12-17 (committed in `src/data/` and `public/datapackage.json`) |
 | Trust | Definitions, units, years, coverage, source links, method notes and the CO₂ archive caveat on the page where they apply |
-| Interaction | Live product tour, WebGL 3D explorer with keyboard controls, 3D mission game, Academy quiz, compare tool, search |
+| Interaction | Live counters, year-by-year bubble chart, 50-indicator board, live product tour, WebGL 3D explorer with keyboard controls, 3D mission game, Academy quiz, compare tool, search |
 | Accessibility | WCAG 2.2 AA target, keyboard patterns, reduced-motion support, text fallback when WebGL is unavailable, axe-core checks on desktop and mobile |
 | Runtime | Static files only, no servers, accounts, analytics, remote fonts or third-party scripts |
 | Output | 275 static pages plus JSON, CSV, Frictionless `datapackage.json`, `search-index.json`, sitemap and `robots.txt` |
@@ -79,6 +79,12 @@ World Data Atlas makes official development data usable in a meeting, a classroo
 - Keyboard controls, pause and play, reset view, zoom buttons and a skip-animation link.
 - Respects `prefers-reduced-motion`: animation starts paused and the user chooses when to play.
 - Loads a small dependency-free engine from `public/assets/atlas-3d.js`; if WebGL fails, the section stays usable as a readable data summary.
+
+### Live counters, bubble chart and indicator board
+
+- **Live counters (`#live`)**: eighteen cards estimate current flows and stocks from the latest published annual totals and population-weighted rates: births, deaths, net population, children, older people, people online, mobile and broadband connections, GDP, trade, health, education, agriculture, industry, services, foreign direct investment and a countdown to 8.3 billion people. “Today” counters run from local midnight, every card states its assumption and year, the section can be paused or resumed, and reduced-motion visitors start paused. CO₂ totals are omitted here because the archived series is not current.
+- **Countries in motion (`#countries-in-motion`)**: an 11-year (2014–2024) bubble chart with GDP per capita on a logarithmic horizontal axis, life expectancy or fertility on the vertical axis, bubble size by population and color by region. It includes a year slider, manual play/pause animation, hover tooltip, region legend and counts that reflect only countries with all four series available. Plot points are decorative; exact values and keyboard-accessible country links live in the expandable data table.
+- **Indicator board (`#indicator-board`)**: one row for each of the 50 indicators with the latest world summary, median year, population-weighted/median/sum method, and the highest and lowest reporting countries with values and years. Every row links to the indicator page, and the CO₂ archive caveat is repeated.
 
 ### 3D data-literacy mission
 
@@ -274,7 +280,7 @@ If you can walk someone through those seven steps and explain the limits, you ar
 - **Coverage:** 217 economies, 50 curated indicators, 109,615 yearly observations from 2014 onward in the series files, and 10,400 latest values. 174 of the latest values are older than 2014.
 - **No silent zeros:** missing values stay missing everywhere: pages, charts, comparisons, CSV and JSON.
 - **Units and years:** each observation keeps its year; each indicator keeps its definition, unit, source link and coverage.
-- **Methods:** world summaries separate population-weighted averages from medians; country rankings include the underlying table.
+- **Methods:** crude birth and death rates are population-weighted before annual totals are calculated; world summaries separate population-weighted averages from medians; country rankings include the underlying table.
 - **CO₂ caveat:** the WDI bulk archive labels the CO₂ per person series as archived WDI data. The atlas shows the published values and links the metadata; the live World Bank API currently marks the series as archived or deleted.
 - **License:** WDI data is generally published under CC BY 4.0 with exceptions documented by the World Bank. See the [World Bank terms of use for datasets](https://www.worldbank.org/en/about/legal/terms-of-use-for-datasets) and the Sources page inside the app.
 
@@ -320,11 +326,12 @@ WDI bulk ZIPs
        + committed docs/ copy published by GitHub Pages
 ```
 
-- **Pages and components:** `src/pages/` defines every route; `src/components/` holds the header, footer, cards, charts, directory, compare tool, world clock and `Globe3D.astro`.
+- **Pages and components:** `src/pages/` defines every route; `src/components/` holds the header, footer, cards, charts, directory, compare tool, world clock, `LiveCounters.astro`, `BubbleChart.astro`, `IndicatorBoard.astro` and `Globe3D.astro`.
 - **Static endpoints:** `src/pages/data/*.ts` and `src/pages/search-index.json.ts` emit data during build.
 - **Base-path support:** `src/lib/urls.ts` exposes `BASE_PATH` and `withBase()`; `astro.config.mjs` reads `SITE_URL` and `BASE_PATH`. Internal links, assets, data fetches, canonical URLs, favicon, `robots.txt`, sitemap and preview iframe URLs respect the configured base.
 - **3D engine:** `public/assets/atlas-3d.js` exposes `window.Atlas3D.createGlobe(canvas, options)` with node/link rendering, labels, selection, zoom, pause, reset, reduced-motion handling, a text fallback and debug state. `assets/atlas-3d.js` is the matching copy used by the standalone preview; keep both files identical.
 - **Main-site controller:** `src/scripts/globe.ts` loads the engine, maps the six featured indicators to nodes, manages legend/caption/controls and handles fallback.
+- **Home data panels:** `src/lib/dashboard.ts` computes the world snapshot and matched-year totals for the live counters and indicator board; `src/scripts/live-counters.ts` and `src/scripts/bubble-chart.ts` drive the two interactive home sections.
 - **Interactive tour:** root `preview.html` is a standalone page with relative URLs in `assets/preview.css`, `assets/preview.js`, `assets/atlas-3d.js` and `assets/demo/`. `scripts/postbuild.mjs` copies `preview.html` and `assets/` into `dist/`, so the tour is served by the same static host.
 - **Preview tabs:** `assets/preview.js` lazy-loads each tab's real page into an iframe, resets the iframe when switching tabs, and keeps an accessible tab list, poster fallback, overlay, and full-screen link.
 - **Mission and Academy:** `assets/preview.js` contains the mission state machine, concept network, localStorage persistence, quiz scoring and announcements. Facts are fetched from `data/compare.json` with fallback constants.
@@ -340,12 +347,12 @@ assets/         preview HTML assets, synced 3D engine, demo posters, GIFs and MP
 docs/           published GitHub Pages build (generated from dist/ with base path)
 preview.html    standalone interactive tour, copied into dist/ by postbuild
 src/
-  components/   header, footer, cards, charts, directory, compare, clock, Globe3D
+  components/   header, footer, cards, charts, directory, compare, clock, live counters, bubble chart, indicator board, Globe3D
   data/         generated JSON data (committed)
   layouts/      BaseLayout with SEO, Open Graph, JSON-LD
-  lib/          data helpers, number formatting, site config, URL/base helpers
+  lib/          data helpers, dashboard summaries, number formatting, site config, URL/base helpers
   pages/        routes, data endpoints, robots.txt, sitemap sources
-  scripts/      client-side search, menu, filters, compare, clock, home globe
+  scripts/      client-side search, menu, filters, compare, clock, home globe, live counters, bubble chart
   styles/       global CSS (light/dark, responsive, print)
 public/         favicon, OG image, _headers, datapackage.json, assets/atlas-3d.js
 scripts/        World Bank fetch, validation, indicator metadata, postbuild
@@ -387,8 +394,8 @@ BASE_PATH=/world-data-atlas npm run test:preview
 
 ## Testing
 
-- **`tests/a11y.mjs`** runs axe-core with WCAG 2.2 A/AA tags across desktop and mobile viewports on the main pages, interactive states such as open search and mobile menu, and the interactive tour. It also checks that the tour and rendered states introduce no new violations.
-- **`tests/interactions.mjs`** covers header search, directory filters, compare deep links, swap and CSV export, world clock pause and resume, mobile navigation, generated endpoints, `robots.txt`, security headers and 404 handling.
+- **`tests/a11y.mjs`** runs axe-core with WCAG 2.2 A/AA tags across desktop and mobile viewports on the main pages, interactive states such as open search, mobile menu and the open bubble data table, and the interactive tour. It also checks that the tour and rendered states introduce no new violations.
+- **`tests/interactions.mjs`** covers header search, directory filters, compare deep links, swap and CSV export, world clock pause and resume, live counter pause and resume, bubble chart year/metric/play/table/navigation behavior, the 50-row indicator board, reduced-motion startup, mobile navigation and overflow, generated endpoints, `robots.txt`, security headers and 404 handling.
 - **`tests/preview.mjs`** executes 35 checks against the tour and base path: tab switching and lazy iframe loading, poster fallback, mission progress, score, persistence, reload restore, restart, pause/reset controls, quiz feedback, scoring titles, restart, reduced motion, mobile layout, WebGL fallback and axe checks. It runs Chromium and can disable WebGL for the fallback checks.
 - **CI:** `.github/workflows/ci.yml` installs dependencies and Chromium, builds, and runs all three suites on pushes to `main` and on pull requests.
 

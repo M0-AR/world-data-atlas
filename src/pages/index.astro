@@ -2,6 +2,9 @@
 import BaseLayout from "../layouts/BaseLayout.astro";
 import WorldClock from "../components/WorldClock.astro";
 import Globe3D from "../components/Globe3D.astro";
+import LiveCounters from "../components/LiveCounters.astro";
+import BubbleChart from "../components/BubbleChart.astro";
+import IndicatorBoard from "../components/IndicatorBoard.astro";
 import StatCard from "../components/StatCard.astro";
 import { site } from "../lib/site";
 import { categories, countries, getIndicatorByCode, getLatest, getLatestValueCount, getRegionStats, getWorldStats, meta } from "../lib/data";
@@ -137,6 +140,12 @@ const schema = {
       </div>
     </div>
   </section>
+
+  <LiveCounters />
+
+  <BubbleChart />
+
+  <IndicatorBoard />
 
   <section class="section section-rule">
     <div class="container">

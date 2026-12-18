@@ -1,0 +1,77 @@
+---
+import { getIndicatorBoard, getIndicatorHref, getRankingRows } from "../lib/dashboard";
+import { formatValue } from "../lib/format";
+import { withBase } from "../lib/urls";
+
+const rows = getIndicatorBoard().map(row => ({
+  ...row,
+  highest: getRankingRows(row.indicator.code, "desc", 1)[0],
+  lowest: getRankingRows(row.indicator.code, "asc", 1)[0]
+}));
+---
+<section class="section section-rule board-section" id="indicator-board" aria-labelledby="board-heading">
+  <div class="container">
+    <div class="section-head">
+      <div>
+        <p class="eyebrow">Indicator board</p>
+        <h2 id="board-heading">Every indicator, one board.</h2>
+      </div>
+      <a class="button button-secondary button-small" href={withBase("/indicators/")}>Open the indicator catalogue</a>
+    </div>
+    <p class="lede board-lede">
+      The latest world figure for each of the {rows.length} indicators, with the method behind it and the highest and lowest
+      reporting countries. Every row links to the definition, world trend and full ranking.
+    </p>
+    <div class="table-wrap board-table-wrap">
+      <table class="board-table">
+        <caption>
+          World summaries use each country's latest available value; years can differ by country. Highest and lowest are
+          descriptive and use each country's latest available value, which may come from a different year.
+        </caption>
+        <thead>
+          <tr>
+            <th scope="col">Indicator</th>
+            <th scope="col">Category</th>
+            <th scope="col" class="num">World</th>
+            <th scope="col" class="num">Median year</th>
+            <th scope="col">Method</th>
+            <th scope="col">Highest country</th>
+            <th scope="col">Lowest country</th>
+          </tr>
+        </thead>
+        <tbody>
+          {rows.map(row => (
+            <tr data-board-row>
+              <th scope="row"><a href={withBase(getIndicatorHref(row.indicator))}>{row.indicator.name}</a></th>
+              <td>{row.indicator.category}</td>
+              <td class="num">{formatValue(row.indicator, row.value, { compact: true, withUnit: true })}</td>
+              <td class="num">{row.year ?? "—"}</td>
+              <td>{row.method}</td>
+              <td>
+                {row.highest ? (
+                  <>
+                    <a href={withBase(`/countries/${row.highest.country.slug}/`)}>{row.highest.country.name}</a>
+                    <span class="board-sub">{formatValue(row.indicator, row.highest.point[1], { compact: true, withUnit: true })} · {row.highest.point[0]}</span>
+                  </>
+                ) : "—"}
+              </td>
+              <td>
+                {row.lowest ? (
+                  <>
+                    <a href={withBase(`/countries/${row.lowest.country.slug}/`)}>{row.lowest.country.name}</a>
+                    <span class="board-sub">{formatValue(row.indicator, row.lowest.point[1], { compact: true, withUnit: true })} · {row.lowest.point[0]}</span>
+                  </>
+                ) : "—"}
+              </td>
+            </tr>
+          ))}
+        </tbody>
+      </table>
+    </div>
+    <p class="tiny" style="margin-top: 0.8rem;">
+      CO₂ emissions come from the archived WDI series and are shown as published; see the
+      <a href={withBase("/indicators/co2-emissions-per-capita/")}>per-capita indicator page</a> for the metadata caveat.
+      “Highest” and “lowest” are not judgments: for some indicators a low value is the desirable one.
+    </p>
+  </div>
+</section>

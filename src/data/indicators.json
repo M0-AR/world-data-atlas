@@ -125,7 +125,8 @@
     "coverage": 217,
     "coveragePct": 100,
     "medianLatestYear": 2024,
-    "maxYear": 2024
+    "maxYear": 2024,
+    "aggregation": "weighted"
   },
   {
     "code": "SP.DYN.CDRT.IN",
@@ -143,7 +144,8 @@
     "coverage": 217,
     "coveragePct": 100,
     "medianLatestYear": 2024,
-    "maxYear": 2024
+    "maxYear": 2024,
+    "aggregation": "weighted"
   },
   {
     "code": "SP.DYN.TFRT.IN",

@@ -129,10 +129,113 @@ const resumed = await clock.textContent();
 const resumedLabel = await page.locator("[data-clock-toggle]").textContent();
 check("clock resumes", resumedLabel === "Pause clock" && resumed !== paused, `${paused} -> ${resumed} (${resumedLabel})`);
 
+// Live counters
+const liveToggle = page.locator("[data-live-toggle]");
+const liveCounter = page.locator('[data-live-counter][data-live-kind="today"][data-live-format="usd"]').first();
+await liveCounter.scrollIntoViewIfNeeded();
+const liveBefore = await liveCounter.textContent();
+await page.waitForTimeout(1150);
+const liveAfter = await liveCounter.textContent();
+check("live counters tick", Boolean(liveBefore?.startsWith("$")) && liveAfter !== liveBefore, `${liveBefore} -> ${liveAfter}`);
+await liveToggle.click();
+const livePausedLabel = (await liveToggle.textContent())?.trim();
+const livePausedValue = await liveCounter.textContent();
+await page.waitForTimeout(1150);
+const livePausedAfter = await liveCounter.textContent();
+check("live counters pause", livePausedLabel === "Resume live counters" && livePausedAfter === livePausedValue, `${livePausedValue} -> ${livePausedAfter} (${livePausedLabel})`);
+await liveToggle.click();
+await page.waitForTimeout(1150);
+const liveResumedValue = await liveCounter.textContent();
+check("live counters resume", (await liveToggle.textContent())?.trim() === "Pause live counters" && liveResumedValue !== livePausedValue, `${livePausedValue} -> ${liveResumedValue}`);
+
+// Bubble chart
+const bubble = page.locator("#countries-in-motion");
+await bubble.scrollIntoViewIfNeeded();
+const pointCount2024 = await bubble.locator("[data-bubble-points] .bubble-point").count();
+const tableRows2024 = await bubble.locator("[data-bubble-tbody] tr").count();
+const plotLinks = await bubble.locator("[data-bubble-points] a").count();
+const pointHidden = await bubble.locator("[data-bubble-points] .bubble-point").first().getAttribute("aria-hidden");
+check("bubble chart keeps plot decorative and table accessible", pointCount2024 === 200 && tableRows2024 === 200 && plotLinks === 0 && pointHidden === "true", `${pointCount2024} points, ${tableRows2024} rows, ${plotLinks} plot links, aria-hidden=${pointHidden}`);
+
+const lastCircle = bubble.locator("[data-bubble-points] .bubble-point circle").last();
+await lastCircle.hover({ force: true });
+const tooltip = bubble.locator("[data-bubble-tooltip]");
+const tooltipText = ((await tooltip.textContent()) ?? "").replace(/\s+/g, " ").trim();
+check("bubble hover tooltip", (await tooltip.isVisible()) && tooltipText.includes("GDP per capita"), tooltipText.slice(0, 80));
+await page.mouse.move(0, 0);
+
+const details = bubble.locator(".bubble-table-details");
+const summary = details.locator("summary");
+const summary2024 = (await summary.textContent())?.trim() ?? "";
+check("bubble table summary names year", summary2024.includes("2024"), summary2024);
+await summary.focus();
+await page.keyboard.press("Enter");
+const openedByKeyboard = await details.evaluate(element => element.open);
+check("bubble data table opens by keyboard", openedByKeyboard, `open=${openedByKeyboard}`);
+
+const yearSlider = bubble.locator("[data-bubble-year]");
+await yearSlider.focus();
+await yearSlider.press("Home");
+await page.waitForTimeout(100);
+const points2014 = await bubble.locator("[data-bubble-points] .bubble-point").count();
+const rows2014 = await bubble.locator("[data-bubble-tbody] tr").count();
+const yearOutput = (await bubble.locator("[data-bubble-year-output]").textContent())?.trim();
+const summaryText = (await summary.textContent())?.trim() ?? "";
+const captionText = (await bubble.locator("[data-bubble-caption]").textContent())?.trim() ?? "";
+check("bubble year slider updates chart and table", yearOutput === "2014" && points2014 === 213 && rows2014 === 213 && summaryText.includes("2014") && captionText.includes("2014"), `${points2014} points, ${rows2014} rows, output=${yearOutput}`);
+
+await bubble.getByLabel("Fertility rate").check();
+const metricLabel = (await bubble.locator("[data-bubble-metric-label]").textContent())?.trim();
+const gridText = (await bubble.locator("[data-bubble-grid]").textContent()) ?? "";
+const bubbleTitle = (await bubble.locator("#bubble-title").textContent()) ?? "";
+check("bubble metric switch updates labels", metricLabel === "Fertility rate" && gridText.includes("Fertility rate (births per woman)") && bubbleTitle.includes("fertility rate"), `${metricLabel} · ${bubbleTitle}`);
+await bubble.getByLabel("Life expectancy").check();
+
+await yearSlider.evaluate(element => {
+  element.value = "2024";
+  element.dispatchEvent(new Event("input", { bubbles: true }));
+});
+const playButton = bubble.locator("[data-bubble-play]");
+const playLabelBefore = (await playButton.textContent())?.trim();
+await playButton.click();
+const playLabelPlaying = (await playButton.textContent())?.trim();
+const playYearStart = (await bubble.locator("[data-bubble-year-output]").textContent())?.trim();
+await page.waitForTimeout(1050);
+const playYearNext = (await bubble.locator("[data-bubble-year-output]").textContent())?.trim();
+await playButton.click();
+const playLabelPaused = (await playButton.textContent())?.trim();
+const playPressed = await playButton.getAttribute("aria-pressed");
+check("bubble play and pause animation", playLabelBefore === "Replay 2014–2024" && playLabelPlaying === "Pause animation" && playYearStart === "2014" && playYearNext === "2015" && playLabelPaused === "Play 2014–2024" && playPressed === "false", `${playLabelBefore} -> ${playLabelPlaying}/${playYearStart} -> ${playYearNext} -> ${playLabelPaused}`);
+
+const lastBubbleCircle = bubble.locator("[data-bubble-points] .bubble-point circle").last();
+await Promise.all([
+  page.waitForURL(/\/countries\//),
+  lastBubbleCircle.click({ force: true })
+]);
+check("bubble point click opens country profile", page.url().includes("/countries/"), page.url());
+
+// Indicator board
+await page.goto(`${base}/`, { waitUntil: "networkidle" });
+const board = page.locator("#indicator-board");
+const boardRowCount = await board.locator("[data-board-row]").count();
+const boardIndicatorLinks = await board.locator("tbody th a").count();
+const boardHighestLinks = await board.locator("tbody td:nth-child(6) a").count();
+const boardLowestLinks = await board.locator("tbody td:nth-child(7) a").count();
+const boardText = (await board.locator(".board-table").textContent()) ?? "";
+check("indicator board lists all indicators", boardRowCount === 50 && boardIndicatorLinks === 50 && boardHighestLinks === 50 && boardLowestLinks === 50, `${boardRowCount} rows, ${boardIndicatorLinks} indicator links, ${boardHighestLinks} highest, ${boardLowestLinks} lowest`);
+check("indicator board has no missing placeholders", !/NaN|undefined|Infinity/.test(boardText), `${boardText.length} characters`);
+
 // Mobile menu
 const mobile = await browser.newContext({ viewport: { width: 390, height: 844 } });
 const mpage = await mobile.newPage();
 await mpage.goto(`${base}/`, { waitUntil: "networkidle" });
+const mobileWidths = await mpage.evaluate(() => ({
+  scroll: document.documentElement.scrollWidth,
+  client: document.documentElement.clientWidth
+}));
+check("mobile home has no document overflow", mobileWidths.scroll <= mobileWidths.client + 1, `${mobileWidths.scroll}/${mobileWidths.client}`);
+const chartWrapTabIndex = await mpage.locator(".bubble-chart-wrap").getAttribute("tabindex");
+check("mobile bubble chart wrapper is keyboard focusable", chartWrapTabIndex === "0", `tabindex=${chartWrapTabIndex}`);
 await mpage.locator("[data-menu-toggle]").click();
 const openExpanded = await mpage.locator("[data-menu-toggle]").getAttribute("aria-expanded");
 const navVisible = await mpage.locator("[data-site-nav]").isVisible();
@@ -145,6 +248,21 @@ await mpage.locator("[data-menu-toggle]").click();
 await mpage.locator("[data-site-nav] a[href='/countries/']").click();
 await mpage.waitForURL(/\/countries\//);
 check("mobile nav link navigates", mpage.url().includes("/countries/"), mpage.url());
+
+// Reduced motion
+const reduced = await browser.newContext({ viewport: { width: 1440, height: 900 }, reducedMotion: "reduce" });
+const reducedPage = await reduced.newPage();
+await reducedPage.goto(`${base}/`, { waitUntil: "networkidle" });
+const reducedToggle = reducedPage.locator("[data-live-toggle]");
+const reducedToggleLabel = (await reducedToggle.textContent())?.trim();
+const reducedTogglePressed = await reducedToggle.getAttribute("aria-pressed");
+const reducedPlay = reducedPage.locator("[data-bubble-play]");
+const reducedPlayLabel = (await reducedPlay.textContent())?.trim();
+const reducedPlayPressed = await reducedPlay.getAttribute("aria-pressed");
+const reducedYear = (await reducedPage.locator("[data-bubble-year-output]").textContent())?.trim();
+check("reduced motion starts live counters paused", reducedToggleLabel === "Resume live counters" && reducedTogglePressed === "true", `${reducedToggleLabel}, pressed=${reducedTogglePressed}`);
+check("reduced motion does not autoplay bubble chart", reducedPlayLabel !== "Pause animation" && reducedPlayPressed === "false" && reducedYear === "2024", `${reducedPlayLabel}, pressed=${reducedPlayPressed}, year=${reducedYear}`);
+await reduced.close();
 
 // Endpoints and headers
 for (const [path, type] of [

@@ -124,6 +124,25 @@ try {
       console.log(`✓ ${viewport.name} ${label}`);
     }
     await interactionPage.close();
+
+    const detailsPage = await context.newPage();
+    await detailsPage.goto(`${BASE_URL}/`, { waitUntil: "networkidle" });
+    await detailsPage.locator(".bubble-table-details summary").click();
+    await detailsPage.waitForSelector(".bubble-table-details[open]");
+    const detailsResults = await new AxeBuilder({ page: detailsPage }).withTags(TAGS).analyze();
+    checks += 1;
+    const detailsLabel = "Home with bubble table open";
+    if (detailsResults.violations.length) {
+      failures += 1;
+      console.error(`\n✗ ${viewport.name} ${detailsLabel}`);
+      for (const violation of summarize(detailsResults.violations)) {
+        console.error(`  - ${violation.id} [${violation.impact}] ${violation.help}`);
+        console.error(`    ${violation.nodes} node(s): ${violation.targets.join(" | ")}`);
+      }
+    } else {
+      console.log(`✓ ${viewport.name} ${detailsLabel}`);
+    }
+    await detailsPage.close();
     await context.close();
   }
 } finally {
