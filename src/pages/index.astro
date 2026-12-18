@@ -2,6 +2,7 @@
 import BaseLayout from "../layouts/BaseLayout.astro";
 import WorldClock from "../components/WorldClock.astro";
 import Globe3D from "../components/Globe3D.astro";
+import PopulationGlobe from "../components/PopulationGlobe.astro";
 import LiveCounters from "../components/LiveCounters.astro";
 import BubbleChart from "../components/BubbleChart.astro";
 import IndicatorBoard from "../components/IndicatorBoard.astro";
@@ -110,6 +111,8 @@ const schema = {
       </p>
     </div>
   </section>
+
+  <PopulationGlobe />
 
   <section class="section section-rule globe-section">
     <div class="container">

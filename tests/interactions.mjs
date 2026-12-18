@@ -128,6 +128,26 @@ await page.waitForTimeout(2200);
 const resumed = await clock.textContent();
 const resumedLabel = await page.locator("[data-clock-toggle]").textContent();
 check("clock resumes", resumedLabel === "Pause clock" && resumed !== paused, `${paused} -> ${resumed} (${resumedLabel})`);
+const clockFits = [];
+for (const width of [1440, 1180, 1024, 981, 820, 390, 320]) {
+  await page.setViewportSize({ width, height: 900 });
+  const fit = await page.evaluate(() => {
+    const card = document.querySelector(".clock-card");
+    const value = document.querySelector("[data-clock-value]");
+    if (!card || !value) return null;
+    const c = card.getBoundingClientRect();
+    const style = getComputedStyle(card);
+    const contentRight = c.right - parseFloat(style.paddingRight) - parseFloat(style.borderRightWidth);
+    const range = document.createRange();
+    range.selectNodeContents(value);
+    const textRight = range.getBoundingClientRect().right;
+    return { overflow: value.scrollWidth - value.clientWidth, gap: +(contentRight - textRight).toFixed(1) };
+  });
+  clockFits.push({ width, ...fit });
+}
+await page.setViewportSize({ width: 1440, height: 900 });
+const clockFitOk = clockFits.every(f => f && f.overflow <= 1 && f.gap >= 6);
+check("clock value fits inside card across widths", clockFitOk, clockFits.map(f => `${f.width}:${f?.overflow}/${f?.gap}`).join(" "));
 
 // Live counters
 const liveToggle = page.locator("[data-live-toggle]");
@@ -225,6 +245,72 @@ const boardText = (await board.locator(".board-table").textContent()) ?? "";
 check("indicator board lists all indicators", boardRowCount === 50 && boardIndicatorLinks === 50 && boardHighestLinks === 50 && boardLowestLinks === 50, `${boardRowCount} rows, ${boardIndicatorLinks} indicator links, ${boardHighestLinks} highest, ${boardLowestLinks} lowest`);
 check("indicator board has no missing placeholders", !/NaN|undefined|Infinity/.test(boardText), `${boardText.length} characters`);
 
+// Population globe
+await page.goto(`${base}/`, { waitUntil: "networkidle" });
+const globe = page.locator("[data-population-globe]");
+await globe.scrollIntoViewIfNeeded();
+await page.waitForFunction(() => document.querySelector("[data-population-globe]")?.dataset.ready === "ready", null, { timeout: 10000 });
+const globeLoaded = await globe.evaluate(element => ({
+  ready: element.dataset.ready,
+  rotating: element.dataset.rotating,
+  rotation: element.dataset.rotation,
+  tilt: element.dataset.tilt,
+  zoom: element.dataset.zoom,
+  size: Number(element.dataset.size),
+  docOverflow: document.documentElement.scrollWidth - document.documentElement.clientWidth
+}));
+check("population globe loads with all countries", globeLoaded.ready === "ready" && globeLoaded.rotating === "true" && Number.isFinite(Number(globeLoaded.rotation)) && globeLoaded.tilt === "16.0" && globeLoaded.zoom === "1.00" && globeLoaded.size >= 400 && globeLoaded.docOverflow <= 1, `${globeLoaded.ready} rot=${globeLoaded.rotation} tilt=${globeLoaded.tilt} zoom=${globeLoaded.zoom} size=${globeLoaded.size} overflow=${globeLoaded.docOverflow}`);
+
+await globe.getByRole("button", { name: "Pause rotation" }).click();
+await page.waitForTimeout(150);
+const globePaused = await globe.getAttribute("data-rotation");
+await page.waitForTimeout(550);
+const globePausedLater = await globe.getAttribute("data-rotation");
+check("population globe pause holds rotation", globePaused === globePausedLater, `${globePaused} -> ${globePausedLater}`);
+await globe.getByRole("button", { name: "Play rotation" }).click();
+await page.waitForTimeout(550);
+const globePlayed = await globe.getAttribute("data-rotation");
+check("population globe play resumes rotation", globePlayed !== globePausedLater, `${globePausedLater} -> ${globePlayed}`);
+await globe.getByRole("button", { name: "Pause rotation" }).click();
+await globe.getByRole("button", { name: "Reset view" }).click();
+await page.waitForTimeout(100);
+const globeReset = await globe.evaluate(element => ({ rotation: element.dataset.rotation, tilt: element.dataset.tilt, zoom: element.dataset.zoom, active: element.dataset.active }));
+check("population globe reset restores the initial view", globeReset.rotation === "-100.0" && globeReset.tilt === "16.0" && globeReset.zoom === "1.00" && globeReset.active === "", JSON.stringify(globeReset));
+
+await globe.locator("[data-pop-globe-zoom-in]").click();
+await page.waitForTimeout(100);
+const globeZoomedIn = await globe.getAttribute("data-zoom");
+await globe.locator("[data-pop-globe-zoom-out]").click();
+await page.waitForTimeout(100);
+const globeZoomedOut = await globe.getAttribute("data-zoom");
+check("population globe zoom buttons change zoom", globeZoomedIn === "1.25" && globeZoomedOut === "1.00", `${globeZoomedIn} -> ${globeZoomedOut}`);
+
+const globeCanvas = globe.locator("[data-pop-globe-canvas]");
+await globeCanvas.focus();
+await page.keyboard.press("ArrowRight");
+await page.waitForTimeout(100);
+const globeKeyRotation = await globe.getAttribute("data-rotation");
+await page.waitForTimeout(500);
+const globeKeyRotationLater = await globe.getAttribute("data-rotation");
+check("population globe keyboard rotation holds while focused", globeKeyRotation === "-112.0" && globeKeyRotationLater === globeKeyRotation, `${globeKeyRotation} -> ${globeKeyRotationLater}`);
+await page.keyboard.press("Home");
+await page.waitForTimeout(100);
+const globeHome = await globe.evaluate(element => ({ rotation: element.dataset.rotation, tilt: element.dataset.tilt, zoom: element.dataset.zoom }));
+check("population globe Home resets view", globeHome.rotation === "-100.0" && globeHome.tilt === "16.0" && globeHome.zoom === "1.00", JSON.stringify(globeHome));
+await globeCanvas.evaluate(element => element.blur());
+
+const globeCanvasBox = await globeCanvas.boundingBox();
+await globeCanvas.hover({ position: { x: globeCanvasBox.width * 0.5, y: globeCanvasBox.height * 0.35 } });
+await page.waitForTimeout(120);
+const globeHoverActive = await globe.getAttribute("data-active");
+const globeHoverCaption = ((await globe.locator("[data-pop-globe-caption]").textContent()) ?? "").replace(/\s+/g, " ").trim();
+check("population globe hover names the country and value", globeHoverActive === "USA" && globeHoverCaption === "United States — 341,784,857 people (2025)", `${globeHoverActive}: ${globeHoverCaption}`);
+await Promise.all([
+  page.waitForURL(/\/countries\/united-states\//),
+  globeCanvas.click({ position: { x: globeCanvasBox.width * 0.5, y: globeCanvasBox.height * 0.35 } })
+]);
+check("population globe click opens the country profile", page.url().includes("/countries/united-states/"), page.url());
+
 // Mobile menu
 const mobile = await browser.newContext({ viewport: { width: 390, height: 844 } });
 const mpage = await mobile.newPage();
@@ -249,6 +335,50 @@ await mpage.locator("[data-site-nav] a[href='/countries/']").click();
 await mpage.waitForURL(/\/countries\//);
 check("mobile nav link navigates", mpage.url().includes("/countries/"), mpage.url());
 
+// Touch population globe
+const touch = await browser.newContext({ viewport: { width: 390, height: 844 }, hasTouch: true, isMobile: true, deviceScaleFactor: 2 });
+const touchPage = await touch.newPage();
+await touchPage.goto(`${base}/`, { waitUntil: "networkidle" });
+const touchGlobe = touchPage.locator("[data-population-globe]");
+await touchGlobe.scrollIntoViewIfNeeded();
+await touchPage.waitForFunction(() => document.querySelector("[data-population-globe]")?.dataset.ready === "ready", null, { timeout: 10000 });
+const touchSummary = touchGlobe.locator("summary");
+await touchSummary.tap();
+await touchPage.waitForSelector("[data-population-globe] details[open]");
+await touchPage.waitForTimeout(100);
+const touchTable = await touchGlobe.evaluate(element => ({
+  rows: element.querySelectorAll("tbody tr").length,
+  scrollWidth: element.querySelector(".pop-globe-table-scroll").scrollWidth,
+  clientWidth: element.querySelector(".pop-globe-table-scroll").clientWidth,
+  docOverflow: document.documentElement.scrollWidth - document.documentElement.clientWidth
+}));
+check("mobile population globe table lists all countries without page overflow", touchTable.rows === 217 && touchTable.scrollWidth <= touchTable.clientWidth + 1 && touchTable.docOverflow <= 1, JSON.stringify(touchTable));
+await touchSummary.tap();
+await touchGlobe.getByRole("button", { name: "Pause rotation" }).tap();
+await touchGlobe.getByRole("button", { name: "Reset view" }).tap();
+await touchPage.waitForTimeout(120);
+const touchCanvas = touchGlobe.locator("[data-pop-globe-canvas]");
+await touchCanvas.scrollIntoViewIfNeeded();
+let touchBox = await touchCanvas.boundingBox();
+await touchPage.touchscreen.tap(touchBox.x + touchBox.width * 0.5245, touchBox.y + touchBox.height * 0.3478);
+await touchPage.waitForTimeout(180);
+const touchSelected = await touchGlobe.getAttribute("data-active");
+const touchCaption = ((await touchGlobe.locator("[data-pop-globe-caption]").textContent()) ?? "").replace(/\s+/g, " ").trim();
+const touchLink = await touchGlobe.locator("[data-pop-globe-caption] a").getAttribute("href");
+check("touch first tap selects a country and exposes its link", touchSelected === "USA" && touchCaption.includes("United States — 341,784,857 people (2025)") && touchCaption.includes("open its data") && touchLink === "/countries/united-states/", `${touchSelected}: ${touchCaption} | ${touchLink}`);
+await touchGlobe.getByRole("button", { name: "Play rotation" }).tap();
+await touchPage.waitForTimeout(3000);
+const touchHeld = await touchGlobe.evaluate(element => ({ rotating: element.dataset.rotating, rotation: element.dataset.rotation }));
+check("selected country holds globe rotation", touchHeld.rotating === "true" && touchHeld.rotation === "-100.0", JSON.stringify(touchHeld));
+await touchCanvas.scrollIntoViewIfNeeded();
+touchBox = await touchCanvas.boundingBox();
+await Promise.all([
+  touchPage.waitForURL(/\/countries\/united-states\//),
+  touchPage.touchscreen.tap(touchBox.x + touchBox.width * 0.5245, touchBox.y + touchBox.height * 0.3478)
+]);
+check("touch second tap opens the selected country", touchPage.url().includes("/countries/united-states/"), touchPage.url());
+await touch.close();
+
 // Reduced motion
 const reduced = await browser.newContext({ viewport: { width: 1440, height: 900 }, reducedMotion: "reduce" });
 const reducedPage = await reduced.newPage();
@@ -262,6 +392,14 @@ const reducedPlayPressed = await reducedPlay.getAttribute("aria-pressed");
 const reducedYear = (await reducedPage.locator("[data-bubble-year-output]").textContent())?.trim();
 check("reduced motion starts live counters paused", reducedToggleLabel === "Resume live counters" && reducedTogglePressed === "true", `${reducedToggleLabel}, pressed=${reducedTogglePressed}`);
 check("reduced motion does not autoplay bubble chart", reducedPlayLabel !== "Pause animation" && reducedPlayPressed === "false" && reducedYear === "2024", `${reducedPlayLabel}, pressed=${reducedPlayPressed}, year=${reducedYear}`);
+const reducedGlobe = reducedPage.locator("[data-population-globe]");
+await reducedGlobe.scrollIntoViewIfNeeded();
+await reducedPage.waitForFunction(() => document.querySelector("[data-population-globe]")?.dataset.ready === "ready", null, { timeout: 10000 });
+await reducedPage.waitForTimeout(300);
+const reducedGlobeBefore = await reducedGlobe.evaluate(element => ({ rotating: element.dataset.rotating, rotation: element.dataset.rotation, label: element.querySelector("[data-pop-globe-rotate]")?.textContent.trim() }));
+await reducedPage.waitForTimeout(500);
+const reducedGlobeAfter = await reducedGlobe.evaluate(element => ({ rotation: element.dataset.rotation }));
+check("reduced motion starts population globe paused", reducedGlobeBefore.rotating === "false" && reducedGlobeBefore.label === "Play rotation" && reducedGlobeBefore.rotation === "-100.0" && reducedGlobeAfter.rotation === reducedGlobeBefore.rotation, `${JSON.stringify(reducedGlobeBefore)} -> ${reducedGlobeAfter.rotation}`);
 await reduced.close();
 
 // Endpoints and headers

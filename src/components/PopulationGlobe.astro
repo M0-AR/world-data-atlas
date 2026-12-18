@@ -1,0 +1,113 @@
+---
+import { countries, getIndicatorByCode, getLatest } from "../lib/data";
+import { formatNumber } from "../lib/format";
+import { withBase } from "../lib/urls";
+
+const indicator = getIndicatorByCode("SP.POP.TOTL")!;
+const rows = countries.map(country => {
+  const point = getLatest("SP.POP.TOTL", country.code);
+  return {
+    code: country.code,
+    name: country.name,
+    slug: country.slug,
+    value: point?.[1] ?? null,
+    year: point?.[0] ?? null,
+    href: withBase(`/countries/${country.slug}/`)
+  };
+});
+const reported = rows.filter((row): row is typeof row & { value: number } => row.value !== null);
+const min = reported.length ? Math.min(...reported.map(row => row.value)) : 1;
+const max = reported.length ? Math.max(...reported.map(row => row.value)) : 1;
+const newestYear = reported.reduce<number | null>((latest, row) => (latest === null || (row.year ?? 0) > latest ? row.year : latest), null);
+const sortedRows = [...rows].sort((a, b) => (b.value ?? -Infinity) - (a.value ?? -Infinity));
+const globeData = { min, max, countries: rows };
+---
+<section class="section section-rule pop-globe-section" id="explore-world" aria-labelledby="pop-globe-heading">
+  <div class="container">
+    <div class="section-head">
+      <div>
+        <p class="eyebrow">Population globe</p>
+        <h2 id="pop-globe-heading">Explore the world.</h2>
+      </div>
+      <p class="section-note">Shading shows the latest population for each country. Drag to spin, zoom in, and open a country profile.</p>
+    </div>
+
+    <div
+      class="pop-globe-card"
+      data-population-globe
+      data-ready="loading"
+      data-rotating="false"
+      data-zoom="1"
+      data-rotation="-100"
+      data-tilt="16"
+      data-active=""
+    >
+      <div class="pop-globe-panel">
+        <div class="pop-globe-wrap" data-pop-globe-wrap>
+          <canvas
+            class="pop-globe-canvas"
+            width="560"
+            height="560"
+            tabindex="0"
+            role="application"
+            aria-label="Interactive globe showing every country shaded by population. Use the arrow keys to spin and tilt, plus and minus to zoom, Home to reset, or use the country table below."
+            data-pop-globe-canvas></canvas>
+          <p class="pop-globe-fallback" data-pop-globe-fallback hidden></p>
+        </div>
+        <div class="pop-globe-legend">
+          <span class="tiny">{formatNumber(min, 0, true)}</span>
+          <span class="pop-globe-ramp" aria-hidden="true"></span>
+          <span class="tiny">{formatNumber(max, 0, true)}</span>
+          <span class="tiny pop-globe-legend-label">people, log scale</span>
+        </div>
+      </div>
+
+      <div class="pop-globe-copy">
+        <div class="pop-globe-controls" role="group" aria-label="Globe controls">
+          <button class="button button-secondary button-small" type="button" data-pop-globe-zoom-in disabled>Zoom in</button>
+          <button class="button button-secondary button-small" type="button" data-pop-globe-zoom-out disabled>Zoom out</button>
+          <button class="button button-secondary button-small" type="button" data-pop-globe-reset disabled>Reset view</button>
+          <button class="button button-secondary button-small" type="button" data-pop-globe-rotate disabled>Pause rotation</button>
+        </div>
+        <p class="pop-globe-caption" data-pop-globe-caption>Drag to spin · zoom with the + / − buttons · click a country to open its data</p>
+        <p class="tiny pop-globe-note">
+          Countries are shaded by population on a logarithmic scale; small island countries appear as dots.
+          Figures are the World Bank&rsquo;s latest published totals ({newestYear ?? "latest year"} for the most recent reporting countries; some countries report earlier years).
+          Outlines are Natural Earth data. <a href={withBase("/sources/#methodology")}>Read the method</a>.
+        </p>
+        <p class="sr-only" data-pop-globe-status role="status" aria-live="polite"></p>
+      </div>
+
+      <details class="pop-globe-table">
+        <summary>Browse all {rows.length} countries ({indicator.shortName.toLowerCase()})</summary>
+        <div class="pop-globe-table-scroll">
+          <table>
+            <caption>Latest population by country, highest first</caption>
+            <thead>
+              <tr>
+                <th scope="col">Country</th>
+                <th scope="col" class="num">Population</th>
+                <th scope="col" class="num">Year</th>
+              </tr>
+            </thead>
+            <tbody>
+              {sortedRows.map(row => (
+                <tr>
+                  <th scope="row"><a href={row.href}>{row.name}</a></th>
+                  <td class="num">{formatNumber(row.value)}</td>
+                  <td class="num">{row.year ?? "—"}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+      </details>
+
+      <script is:inline type="application/json" data-pop-globe-data set:html={JSON.stringify(globeData)}></script>
+    </div>
+  </div>
+</section>
+
+<script>
+  import "../scripts/population-globe";
+</script>

@@ -19,7 +19,7 @@ World Data Atlas makes official development data usable in a meeting, a classroo
 | Coverage | 217 economies, 50 indicators, yearly series from 2014 onward plus the latest available value per country and indicator |
 | Data snapshot | World Bank WDI bulk downloads dated 2026-12-16, generated 2026-12-17 (committed in `src/data/` and `public/datapackage.json`) |
 | Trust | Definitions, units, years, coverage, source links, method notes and the CO₂ archive caveat on the page where they apply |
-| Interaction | Live counters, year-by-year bubble chart, 50-indicator board, live product tour, WebGL 3D explorer with keyboard controls, 3D mission game, Academy quiz, compare tool, search |
+| Interaction | Live counters, year-by-year bubble chart, 50-indicator board, population globe, live product tour, WebGL 3D explorer with keyboard controls, 3D mission game, Academy quiz, compare tool, search |
 | Accessibility | WCAG 2.2 AA target, keyboard patterns, reduced-motion support, text fallback when WebGL is unavailable, axe-core checks on desktop and mobile |
 | Runtime | Static files only, no servers, accounts, analytics, remote fonts or third-party scripts |
 | Output | 275 static pages plus JSON, CSV, Frictionless `datapackage.json`, `search-index.json`, sitemap and `robots.txt` |
@@ -71,6 +71,14 @@ World Data Atlas makes official development data usable in a meeting, a classroo
 - A poster and a “Launch interactive demo” fallback for every tab, an “Open full screen” link, a caption and an accessible tab list with arrow-key navigation.
 - A 3D data-literacy mission and a twelve-question Academy quiz built into the same page.
 - The tour uses relative URLs so it works from a domain root, a GitHub Pages subpath or a local file server after `npm run build`.
+
+### Population globe on the home page
+
+- A canvas globe at `#explore-world` shades all 217 countries by their latest World Bank population on a logarithmic scale; small economies and territories appear as dots, with labels for major countries.
+- Drag to spin or tilt, zoom with the buttons, double-click, pinch or Ctrl/⌘-wheel, and reset to the starting view. Pause or play auto-rotation, which starts paused for reduced-motion visitors.
+- Hovering on desktop shows a country's name, value and year; clicking opens its profile. On touch screens, the first tap selects a country and exposes an “open its data” link, the second tap opens the profile, and a selected country holds auto-rotation.
+- Keyboard controls on the focused canvas: arrows rotate and tilt, `+`/`-` zoom, `Home` or `0` resets and `Escape` clears selection. A 217-row expandable data table mirrors every value, and remains available if the geometry fails to load.
+- Geometry loads locally from `public/assets/world-population-geometry.json`, derived from Natural Earth public-domain outlines and keyed by World Bank economy codes. No map library or third-party request is used. The section sits before the existing 3D explorer.
 
 ### 3D explorer on the home page
 
@@ -150,8 +158,8 @@ Progress is stored in the browser with `localStorage` under `wda-preview-mission
 ### Accessibility, performance and security
 
 - Semantic landmarks, skip link, visible focus, keyboard navigation for tabs, menus, search, compare, quiz and the 3D views.
-- Text alternatives and tables for charts and globe data; a working fallback when WebGL is unavailable.
-- `prefers-reduced-motion` support across animations, the globe, the mission and the clock.
+- Text alternatives and tables for charts and globe data; a working fallback when WebGL is unavailable or population-globe geometry fails to load.
+- `prefers-reduced-motion` support across animations, both globes, the mission and the clock.
 - Light and dark themes, responsive layout, print styles and high-contrast text.
 - Static output with content-hashed assets, cache headers and a Content Security Policy in `public/_headers` for hosts that read that file, including Cloudflare Pages.
 - No third-party runtime requests, cookies or tracking; the only browser storage is the optional mission progress key.
@@ -326,11 +334,11 @@ WDI bulk ZIPs
        + committed docs/ copy published by GitHub Pages
 ```
 
-- **Pages and components:** `src/pages/` defines every route; `src/components/` holds the header, footer, cards, charts, directory, compare tool, world clock, `LiveCounters.astro`, `BubbleChart.astro`, `IndicatorBoard.astro` and `Globe3D.astro`.
+- **Pages and components:** `src/pages/` defines every route; `src/components/` holds the header, footer, cards, charts, directory, compare tool, world clock, `LiveCounters.astro`, `BubbleChart.astro`, `IndicatorBoard.astro`, `PopulationGlobe.astro` and `Globe3D.astro`.
 - **Static endpoints:** `src/pages/data/*.ts` and `src/pages/search-index.json.ts` emit data during build.
 - **Base-path support:** `src/lib/urls.ts` exposes `BASE_PATH` and `withBase()`; `astro.config.mjs` reads `SITE_URL` and `BASE_PATH`. Internal links, assets, data fetches, canonical URLs, favicon, `robots.txt`, sitemap and preview iframe URLs respect the configured base.
 - **3D engine:** `public/assets/atlas-3d.js` exposes `window.Atlas3D.createGlobe(canvas, options)` with node/link rendering, labels, selection, zoom, pause, reset, reduced-motion handling, a text fallback and debug state. `assets/atlas-3d.js` is the matching copy used by the standalone preview; keep both files identical.
-- **Main-site controller:** `src/scripts/globe.ts` loads the engine, maps the six featured indicators to nodes, manages legend/caption/controls and handles fallback.
+- **Main-site controller:** `src/scripts/globe.ts` loads the engine, maps the six featured indicators to nodes, manages legend/caption/controls and handles fallback. `src/components/PopulationGlobe.astro` renders the population section and its 217-row table, while `src/scripts/population-globe.ts` draws the Natural Earth geometry from `public/assets/world-population-geometry.json` on canvas.
 - **Home data panels:** `src/lib/dashboard.ts` computes the world snapshot and matched-year totals for the live counters and indicator board; `src/scripts/live-counters.ts` and `src/scripts/bubble-chart.ts` drive the two interactive home sections.
 - **Interactive tour:** root `preview.html` is a standalone page with relative URLs in `assets/preview.css`, `assets/preview.js`, `assets/atlas-3d.js` and `assets/demo/`. `scripts/postbuild.mjs` copies `preview.html` and `assets/` into `dist/`, so the tour is served by the same static host.
 - **Preview tabs:** `assets/preview.js` lazy-loads each tab's real page into an iframe, resets the iframe when switching tabs, and keeps an accessible tab list, poster fallback, overlay, and full-screen link.
@@ -347,14 +355,14 @@ assets/         preview HTML assets, synced 3D engine, demo posters, GIFs and MP
 docs/           published GitHub Pages build (generated from dist/ with base path)
 preview.html    standalone interactive tour, copied into dist/ by postbuild
 src/
-  components/   header, footer, cards, charts, directory, compare, clock, live counters, bubble chart, indicator board, Globe3D
+  components/   header, footer, cards, charts, directory, compare, clock, live counters, bubble chart, indicator board, PopulationGlobe, Globe3D
   data/         generated JSON data (committed)
   layouts/      BaseLayout with SEO, Open Graph, JSON-LD
   lib/          data helpers, dashboard summaries, number formatting, site config, URL/base helpers
   pages/        routes, data endpoints, robots.txt, sitemap sources
-  scripts/      client-side search, menu, filters, compare, clock, home globe, live counters, bubble chart
+  scripts/      client-side search, menu, filters, compare, clock, population globe, home globe, live counters, bubble chart
   styles/       global CSS (light/dark, responsive, print)
-public/         favicon, OG image, _headers, datapackage.json, assets/atlas-3d.js
+public/         favicon, OG image, _headers, datapackage.json, assets/atlas-3d.js, assets/world-population-geometry.json
 scripts/        World Bank fetch, validation, indicator metadata, postbuild
 tests/          Playwright accessibility, interaction and preview suites
 data/raw/       cached source ZIPs (gitignored)
@@ -394,8 +402,8 @@ BASE_PATH=/world-data-atlas npm run test:preview
 
 ## Testing
 
-- **`tests/a11y.mjs`** runs axe-core with WCAG 2.2 A/AA tags across desktop and mobile viewports on the main pages, interactive states such as open search, mobile menu and the open bubble data table, and the interactive tour. It also checks that the tour and rendered states introduce no new violations.
-- **`tests/interactions.mjs`** covers header search, directory filters, compare deep links, swap and CSV export, world clock pause and resume, live counter pause and resume, bubble chart year/metric/play/table/navigation behavior, the 50-row indicator board, reduced-motion startup, mobile navigation and overflow, generated endpoints, `robots.txt`, security headers and 404 handling.
+- **`tests/a11y.mjs`** runs axe-core with WCAG 2.2 A/AA tags across desktop and mobile viewports on the main pages, interactive states such as open search, mobile menu, the open bubble data table and the open population data table, and the interactive tour. It also checks that the tour and rendered states introduce no new violations.
+- **`tests/interactions.mjs`** covers header search, directory filters, compare deep links, swap and CSV export, world clock pause/resume and card-width fit, live counter pause and resume, bubble chart year/metric/play/table/navigation behavior, the 50-row indicator board, population globe load/rotation/zoom/reset/hover/click/keyboard/touch/table behavior, reduced-motion startup, mobile navigation and overflow, generated endpoints, `robots.txt`, security headers and 404 handling.
 - **`tests/preview.mjs`** executes 35 checks against the tour and base path: tab switching and lazy iframe loading, poster fallback, mission progress, score, persistence, reload restore, restart, pause/reset controls, quiz feedback, scoring titles, restart, reduced motion, mobile layout, WebGL fallback and axe checks. It runs Chromium and can disable WebGL for the fallback checks.
 - **CI:** `.github/workflows/ci.yml` installs dependencies and Chromium, builds, and runs all three suites on pushes to `main` and on pull requests.
 

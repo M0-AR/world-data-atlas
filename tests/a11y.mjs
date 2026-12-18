@@ -143,6 +143,27 @@ try {
       console.log(`✓ ${viewport.name} ${detailsLabel}`);
     }
     await detailsPage.close();
+
+    const populationPage = await context.newPage();
+    await populationPage.goto(`${BASE_URL}/`, { waitUntil: "networkidle" });
+    await populationPage.locator("[data-population-globe]").scrollIntoViewIfNeeded();
+    await populationPage.waitForFunction(() => document.querySelector("[data-population-globe]")?.dataset.ready === "ready", null, { timeout: 10000 });
+    await populationPage.locator("[data-population-globe] summary").click();
+    await populationPage.waitForSelector("[data-population-globe] details[open]");
+    const populationResults = await new AxeBuilder({ page: populationPage }).withTags(TAGS).analyze();
+    checks += 1;
+    const populationLabel = "Home with population table open";
+    if (populationResults.violations.length) {
+      failures += 1;
+      console.error(`\n✗ ${viewport.name} ${populationLabel}`);
+      for (const violation of summarize(populationResults.violations)) {
+        console.error(`  - ${violation.id} [${violation.impact}] ${violation.help}`);
+        console.error(`    ${violation.nodes} node(s): ${violation.targets.join(" | ")}`);
+      }
+    } else {
+      console.log(`✓ ${viewport.name} ${populationLabel}`);
+    }
+    await populationPage.close();
     await context.close();
   }
 } finally {
